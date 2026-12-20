@@ -65,3 +65,30 @@ def test_rank_sectors_and_rotation():
     yesterday = [{"nom": "Japon"}, {"nom": "semi-conducteurs"}]
     assert sectors.rotation(ranked, yesterday, top=2) == ["services publics US entre dans le top 2", "Japon sort du top 2"]
     assert sectors.rotation(ranked, None) == []
+
+
+def test_rank_sectors_ignores_nan_rows():
+    closes = [100.0] * 60 + [float("nan")] + [110.0] * 10
+    bench = pd.Series([100.0] * 69 + [float("nan")] * 2)
+    ranked = sectors.rank_sectors({"EXV1.DE": df_series(closes)}, {"EU": bench})
+    assert ranked[0]["score"] == ranked[0]["score"]  # pas NaN
+    assert ranked[0]["score"] > 0
+
+
+def test_summarize_sparse_data_no_zero_high():
+    df = df_series([5658.0])
+    df["high"] = 0.0
+    df["low"] = 0.0
+    s = markets.summarize(markets.clean(df), date(2026, 12, 21))
+    assert s["dernier"] == 5658.0
+    assert s["haut_52s"] is None and s["bas_52s"] is None
+    assert s["var_jour_pct"] is None
+
+
+def test_ttf_already_in_eur(monkeypatch):
+    def hist(t, period="1y"):
+        return df_series([1.25] * 5) if t == "EURUSD=X" else df_series([40.0] * 30)
+    monkeypatch.setattr(markets, "history", hist)
+    out = commodities.get_commodities(date(2026, 12, 21))
+    assert out["énergie"]["gaz européen TTF"]["dernier_eur"] == 40.0
+    assert out["énergie"]["Brent"]["dernier_eur"] == 32.0

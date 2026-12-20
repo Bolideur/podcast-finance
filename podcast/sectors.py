@@ -32,6 +32,7 @@ HORIZONS = {"1s": 5, "1m": 21, "3m": 63}
 
 
 def _perf(close: pd.Series, n: int) -> float | None:
+    close = close.dropna()
     return float(close.iloc[-1] / close.iloc[-1 - n] - 1) if len(close) > n else None
 
 

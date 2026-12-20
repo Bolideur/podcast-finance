@@ -13,6 +13,7 @@ BASKET = {
 RANGED = {"GC=F", "BZ=F", "HG=F", "ZW=F"}
 # Kg par boisseau CBOT ; cours CBOT en cents US par boisseau.
 BUSHEL_KG = {"ZW=F": 27.2155, "ZC=F": 25.4012, "ZS=F": 27.2155}
+EUR_NATIVE = {"TTF=F"}  # déjà coté en euros (€/MWh)
 NO_EUR = {"BDRY", "DX-Y.NYB", "EURUSD=X", "CNY=X", "^TNX"}
 
 
@@ -34,6 +35,8 @@ def get_commodities(today: date) -> dict:
             s = markets.summarize(df, today, ticker in RANGED)
             if eurusd and ticker in BUSHEL_KG:
                 s["eur_par_tonne"] = cents_per_bushel_to_eur_per_tonne(s["dernier"], BUSHEL_KG[ticker], eurusd)
+            elif ticker in EUR_NATIVE:
+                s["dernier_eur"] = s["dernier"]
             elif eurusd and ticker not in NO_EUR:
                 s["dernier_eur"] = round(s["dernier"] / eurusd, 4)
             out[theme][name] = s

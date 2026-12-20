@@ -27,7 +27,19 @@ def history(ticker: str, period: str = "1y") -> pd.DataFrame | None:
         return None
     df = df.rename(columns=str.lower)
     df["date"] = [d.date() for d in df.index]
-    return df.reset_index(drop=True)
+    df = clean(df.reset_index(drop=True))
+    return df if not df.empty else None
+
+
+def clean(df: pd.DataFrame) -> pd.DataFrame:
+    """Yahoo renvoie parfois des lignes sans clôture (jours fériés Xetra) ou des haut/bas à 0 (cacao)."""
+    df = df.dropna(subset=["close"]).reset_index(drop=True)
+    df[["high", "low"]] = df[["high", "low"]].where(df[["high", "low"]] > 0)
+    return df
+
+
+def _num(x) -> float | None:
+    return None if pd.isna(x) else round(float(x), 4)
 
 
 def _pct(close: pd.Series, n: int) -> float | None:
@@ -43,11 +55,11 @@ def summarize(df: pd.DataFrame, today: date, with_ranges: bool = False) -> dict:
         "var_jour_pct": _pct(close, 1),
         "var_semaine_pct": _pct(close, 5),
         "var_mois_pct": _pct(close, 21),
-        "haut_52s": round(float(df["high"].tail(252).max()), 4),
-        "bas_52s": round(float(df["low"].tail(252).min()), 4),
+        "haut_52s": _num(df["high"].tail(252).max()),
+        "bas_52s": _num(df["low"].tail(252).min()),
         "seances_recentes": recent_sessions(df),
     }
-    if with_ranges and len(df) > 15:
+    if with_ranges and len(df) > 15 and df[["high", "low"]].tail(15).notna().all().all():
         out["ranges"] = compute_ranges(df)
     return out
 
