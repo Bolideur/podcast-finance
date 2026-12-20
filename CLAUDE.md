@@ -1,0 +1,60 @@
+# Podcast finance quotidien — specs V0
+
+## Problème
+Erwan veut un point marché complet (crypto, BTC en priorité, et bourses US/Europe) sans lire d'écran.
+Il l'écoute en voiture, sur un trajet de 20-25 min par jour.
+
+## Pour qui
+Un seul auditeur : Erwan. Français. Écoute via une appli podcast (Android Auto / CarPlay).
+
+## Ce que fait le V0
+Chaque jour, un épisode audio en français est disponible à **11h00 heure de Paris** dans un flux podcast RSS personnel.
+
+Contenu, dans cet ordre :
+1. **BTC** (priorité)
+   - Prix, variation 24h / 7j, localisation du prix : supports/résistances, plus haut/plus bas récents, moyennes mobiles.
+   - Futures : funding rate, open interest, base/premium, liquidations si dispo.
+   - Range attendu du jour et de la semaine (volatilité réalisée, ATR, DVOL Deribit).
+   - Actus crypto marquantes (RSS).
+2. **Polymarket** : probabilités des marchés pertinents (prix BTC, Fed/BCE, macro) et variation 24h.
+3. **Bourses US** : S&P 500, Nasdaq 100, VIX. À 11h Wall Street est fermée : clôture de la veille + futures (ES, NQ).
+   Range jour/semaine.
+4. **Bourses Europe** : CAC 40, DAX, Euro Stoxx 50 (séance en cours à 11h). Range jour/semaine.
+5. **Agenda** : événements macro du jour/semaine si dispo.
+6. **Bilan des ranges** : comparaison des ranges annoncés la veille avec le réel.
+
+Règles éditoriales :
+- Durée **variable** selon la quantité d'infos pertinentes : court si marché calme, ~20 min max si chargé.
+- Pas de redite : le script de la veille est fourni au LLM. Il ne rappelle un sujet précédent que s'il a évolué ou reste pertinent.
+- Ton radio, phrases courtes, chiffres arrondis à l'oral. Pas de conseil d'investissement.
+
+## Critères de réussite
+- Un nouvel épisode apparaît dans l'appli podcast chaque jour avant 11h00 Paris, sans action manuelle.
+- Le MP3 se lit en voiture (Android Auto / CarPlay) avec titre et date.
+- Chaque chiffre cité vient des données récupérées le jour même (pas inventé par le LLM).
+- Les ranges jour/semaine sont annoncés pour BTC, S&P 500, Nasdaq 100, CAC 40, DAX.
+- Si une source de données tombe, l'épisode sort quand même et le dit.
+- Coût de fonctionnement < 1 €/jour.
+
+## Contraintes
+- Exécution : GitHub Actions (cron). Le cron est en UTC et peut avoir 10-20 min de retard :
+  deux déclenchements (08:40 et 09:40 UTC), le script ne génère que si l'heure de Paris est 10h (gère l'heure d'été).
+- Données : sources gratuites sans compte si possible. Les runners GitHub sont aux US :
+  Binance et Bybit bloquent les IP US, prévoir OKX / Deribit / Coinbase / Kraken.
+  Indices via Yahoo Finance (`yfinance`). Polymarket via l'API publique Gamma. Actus via RSS.
+- Rédaction : API Claude (clé `ANTHROPIC_API_KEY` en secret GitHub).
+- Voix : `edge-tts`, voix neuronale française gratuite.
+- Hébergement du flux et des MP3 : GitHub Pages (choix public/privé à valider, voir plan).
+- Python 3.12+, minimum de dépendances.
+- Les épisodes de plus de 30 jours sont supprimés du flux et du repo (taille du repo).
+
+## Hors scope (V0)
+- Analyse détaillée des altcoins (seulement mention si mouvement majeur).
+- Alertes de prix, notifications, trading, conseils d'achat/vente.
+- Voix premium payante, musique/jingles.
+- Interface web, dashboard.
+- Données payantes ou nécessitant un compte (hors clé Claude).
+- Autre langue que le français.
+
+## Commandes
+À compléter au scaffold (lancer, vérifier, réparer, builder).

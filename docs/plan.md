@@ -1,0 +1,93 @@
+# Podcast finance quotidien — plan d'implémentation V0
+
+**But :** générer chaque jour avant 11h00 (Paris) un épisode audio français sur le BTC, Polymarket et les bourses US/Europe, publié dans un flux podcast RSS.
+
+**Architecture :** un script Python lancé par GitHub Actions. Il collecte les données (une fonction par source), calcule les ranges, fait rédiger le script parlé par Claude, le lit avec `edge-tts`, puis régénère `feed.xml`. Les MP3 et le flux sont servis par GitHub Pages depuis `docs/`.
+
+**Stack :** Python 3.12, `requests`, `yfinance`, `feedparser`, `anthropic`, `edge-tts`, `pytest`.
+
+**Specs :** `CLAUDE.md`.
+
+## Contraintes globales
+- Heure cible : épisode publié avant 11:00 Europe/Paris, tous les jours (week-end : crypto + bilan, pas de séance actions).
+- Chaque chiffre du script vient des données collectées. Le prompt l'impose et passe les données en JSON.
+- Une source en échec ne bloque pas l'épisode : la fonction renvoie `None`, le script le signale à l'oral.
+- Aucun secret dans le repo. `ANTHROPIC_API_KEY` en secret GitHub.
+- Épisodes de plus de 30 jours supprimés.
+
+## Points de vigilance (testés dans les tâches)
+1. Heure d'été/hiver : le garde-fou horaire doit marcher en CET et CEST (tâche 7).
+2. Source indisponible ou réponse vide : l'épisode sort quand même (tâches 2, 3, 4, 7).
+3. Week-end / jour férié : pas de séance, ne pas inventer une variation du jour (tâche 3).
+4. Texte long pour `edge-tts` : découpage en morceaux, MP3 unique (tâche 6).
+5. Caractères spéciaux (`&`, `<`) dans les titres : RSS valide (tâche 7).
+
+## Arborescence
+```
+podcast/
+  crypto.py       # BTC spot + futures (OKX, Deribit)
+  markets.py      # indices via yfinance
+  polymarket.py   # API Gamma
+  news.py         # flux RSS
+  ranges.py       # ranges jour/semaine
+  script.py       # prompt + appel Claude
+  tts.py          # edge-tts -> MP3
+  feed.py         # feed.xml + purge 30 jours
+  main.py         # orchestration + garde-fou horaire
+tests/
+docs/             # GitHub Pages : feed.xml, episodes/*.mp3, episodes/*.txt
+.github/workflows/daily.yml
+requirements.txt
+```
+
+## Tâches
+
+### 0. Scaffold et choix d'hébergement
+- Créer le repo GitHub, `requirements.txt`, `pytest` qui tourne à vide, commandes dans `CLAUDE.md`.
+- **Vérif :** `pip install -r requirements.txt && pytest` passe (0 test).
+
+### 1. Ranges — `podcast/ranges.py`
+- `compute_ranges(df: pandas.DataFrame) -> dict` (colonnes `high`, `low`, `close`, quotidien) renvoie `{"day": (low, high), "week": (low, high), "atr14": float}`.
+  Range jour = dernier close ± ATR14 ; semaine = ± ATR14 × √5 (actions) ou √7 (crypto, paramètre `days_per_week`).
+- `check_ranges(previous: dict, actual_high: float, actual_low: float) -> str` : `"dans le range"`, `"cassé à la hausse"`, `"cassé à la baisse"`.
+- **Vérif :** tests sur un DataFrame synthétique (ATR connu), et les trois cas de `check_ranges`.
+
+### 2. BTC — `podcast/crypto.py`
+- `get_btc() -> dict | None` : prix, variation 24h/7j, plus haut/bas 30j, MM50/MM200, funding et open interest (OKX public), DVOL (Deribit public), historique quotidien 200j pour `compute_ranges`.
+- Chaque sous-appel en échec met sa clé à `None` sans lever d'exception.
+- **Vérif :** test avec réponses HTTP simulées (dont une 451/timeout) ; un appel réel lancé à la main depuis le runner GitHub (`workflow_dispatch`) pour confirmer que les API répondent depuis les US.
+
+### 3. Indices — `podcast/markets.py`
+- `get_markets() -> dict` pour `^GSPC`, `^NDX`, `^VIX`, `ES=F`, `NQ=F`, `^FCHI`, `^GDAXI`, `^STOXX50E` : dernier cours, variation vs clôture précédente, date de la dernière séance, ranges (tâche 1).
+- Si la dernière séance n'est pas aujourd'hui, `"seance_du_jour": False` (le script dira « clôture de vendredi »).
+- **Vérif :** test avec données `yfinance` simulées un samedi ; test avec un ticker vide.
+
+### 4. Polymarket et actus — `podcast/polymarket.py`, `podcast/news.py`
+- `get_polymarket(keywords: list[str]) -> list[dict]` : marchés actifs dont le titre contient un mot-clé (`bitcoin`, `fed`, `ecb`, `recession`, `inflation`), probabilité et variation 24h, top 8 par volume.
+- `get_news(feeds: list[str], since_hours: int = 24) -> list[dict]` : titre, source, date, résumé court ; dédoublonnage par titre.
+- **Vérif :** tests sur JSON/XML d'exemple enregistrés dans `tests/fixtures/` ; flux injoignable -> liste vide.
+
+### 5. Script parlé — `podcast/script.py`
+- `write_script(data: dict, previous_script: str | None, today: date) -> str` : appelle Claude avec un prompt système fixe (ordre des rubriques du CLAUDE.md, ton radio, pas de conseil, durée selon l'actualité : 1 300 à 3 000 mots, pas de redite de `previous_script`).
+- **Vérif :** test avec client Claude simulé (le JSON des données est bien dans le message, le script précédent aussi) ; un essai réel relu à la main.
+
+### 6. Voix — `podcast/tts.py`
+- `synthesize(text: str, out_path: Path, voice: str = "fr-FR-HenriNeural") -> float` (durée en secondes).
+  Découpage par paragraphes en morceaux de moins de 3 000 caractères, concaténation en un MP3.
+- **Vérif :** test sur un texte de 10 000 caractères -> un seul fichier MP3 lisible ; écoute d'un extrait.
+
+### 7. Flux et orchestration — `podcast/feed.py`, `podcast/main.py`
+- `build_feed(episodes_dir: Path, base_url: str) -> str` : RSS 2.0 + balises iTunes, un `<item>` par MP3 (titre « Point marché du JJ/MM/AAAA », `enclosure` avec taille, `pubDate`). Échappe le XML.
+- `prune(episodes_dir: Path, keep_days: int = 30) -> None`.
+- `should_run(now_utc: datetime) -> bool` : vrai si l'heure Europe/Paris est 10h et qu'aucun épisode du jour n'existe.
+- `main()` : `should_run` -> collecte -> `write_script` -> `synthesize` -> sauvegarde `.mp3` + `.txt` -> `prune` -> `build_feed`.
+- **Vérif :** tests `should_run` en janvier et en juillet ; `build_feed` produit un XML valide avec un titre contenant `&` ; `main` de bout en bout avec tout simulé.
+
+### 8. Automatisation — `.github/workflows/daily.yml`
+- Cron `40 8 * * *` et `40 9 * * *` + `workflow_dispatch`. Installe, lance `python -m podcast.main`, commit/push `docs/`.
+- Activer GitHub Pages sur `docs/`.
+- **Vérif :** lancement manuel -> épisode visible sur l'URL Pages ; `feed.xml` validé (podcast validator) ; abonnement dans l'appli podcast d'Erwan sur Android, lecture via Android Auto.
+
+### 9. Rodage
+- Laisser tourner 3 jours, relire les scripts, ajuster le prompt.
+- **Vérif :** 3 épisodes consécutifs publiés avant 11h00, aucun chiffre non sourcé repéré.
