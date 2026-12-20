@@ -26,9 +26,14 @@ Contenu, dans cet ordre :
    Version française/européenne : prix en euros (conversion EUR/USD), TTF et Brent comme références européennes,
    blé/maïs/colza Euronext (MATIF) si une source gratuite fiable existe, sinon CBOT converti en €/tonne.
    Range jour/semaine pour or, Brent, cuivre, blé.
-4. **Secteurs porteurs** : classement des secteurs par fonction (tech, semi-conducteurs, santé, industrie, défense, énergie, finance,
-   consommation, matériaux, immobilier, services publics), US et Europe, selon leur performance relative à l'indice sur 1 semaine, 1 mois et 3 mois.
-   On annonce les 3 plus forts et les 3 plus faibles, et ce qui a changé depuis la veille (rotation).
+4. **Marchés porteurs** : on suit un large univers de segments, pas seulement les 11 secteurs classiques, puis on ne parle que des plus pertinents du moment.
+   - Secteurs classiques US et Europe (tech, santé, industrie, énergie, finance, consommation, matériaux, immobilier, services publics…).
+   - Thématiques : IA, semi-conducteurs, cloud/data centers, cybersécurité, robotique, spatial, défense US et européenne,
+     nucléaire/uranium, énergies propres, solaire, batteries/lithium, terres rares, mines d'or et de cuivre, infrastructures, eau,
+     biotech, medtech, agriculture, transport maritime, aérien, immobilier résidentiel, banques régionales, fintech, mineurs crypto, luxe.
+   - Zones : Chine tech, Inde, Japon, émergents, petites capitalisations US.
+   Classement par performance relative à l'indice sur 1 semaine, 1 mois et 3 mois, avec le volume.
+   On annonce les plus forts, les plus faibles et les rotations depuis la veille, et on explique leur moteur (actu, politique, cycle) quand les actus le permettent.
 5. **Polymarket** : probabilités des marchés pertinents (prix BTC, Fed/BCE, macro) et variation 24h.
 6. **Bourses US** : S&P 500, Nasdaq 100, VIX. À 11h Wall Street est fermée : clôture de la veille + futures (ES, NQ).
    Range jour/semaine.
