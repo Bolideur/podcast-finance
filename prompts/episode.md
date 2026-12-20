@@ -19,8 +19,11 @@ Si `docs/episodes/<date du jour>.mp3` existe déjà, arrête-toi : l'épisode es
 Si ces outils ne sont pas disponibles, saute cette étape sans le mentionner à l'antenne.
 Ouvre chaque page avec `browse(url)`, puis lis-la avec `browser_find` (pas de `browser_snapshot` complet). Au plus 15 pages.
 - **Toujours, céréales Euronext (MATIF)** : blé `https://live.euronext.com/fr/product/commodities-futures/EBM-DPAR`,
-  maïs `…/EMA-DPAR`, colza `…/ECO-DPAR`. `browser_find` avec la regex `/20(26|27|28)/` : la 1re ligne du tableau
-  « Cours » donne l'échéance la plus proche, son « Dernier » (en €/t) et sa variation « +/- ». Annonce-les comme cours Euronext, avec la date du tableau.
+  maïs `…/EMA-DPAR`, colza `…/ECO-DPAR`. Sur cette page, `browser_find` avec la regex `/20(26|27|28)/` : la 1re ligne du tableau
+  « Cours » donne l'échéance la plus proche et son « Dernier » (en €/t). **La colonne « +/- » de ce tableau n'a pas de signe : ne l'utilise pas.**
+  Pour la variation, ouvre le lien de cette échéance (page `…/instrument?…`) et `browser_find` le texte `Depuis veille` :
+  il donne la variation signée (ex. « +3,50 (+1,51%) »). Si le signe n'est pas lisible, annonce le prix sans direction
+  (« le blé Euronext cote deux cent trente-cinq euros la tonne ») : ne devine jamais une hausse ou une baisse.
 - **Si `erreurs` signale une source en panne ou si `actus` a moins de 15 titres** : lis les titres du jour sur
   `https://www.lesechos.fr/finance-marches`, `https://www.boursorama.com/bourse/actualites/` et `https://www.cnbc.com/markets/`.
 - Si `browse` renvoie `blocked` ou `challenge_failed`, passe à la suite sans insister.

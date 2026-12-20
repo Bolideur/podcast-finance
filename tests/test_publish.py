@@ -130,8 +130,7 @@ def test_mp3_duration_reads_bitrate(tmp_path):
     assert feed.mp3_duration(edge) == pytest.approx(1.0)
 
 
-def test_real_episode_duration():
+def test_published_episodes_have_plausible_duration():
     from pathlib import Path
-    mp3 = Path("docs/episodes/2026-12-20.mp3")
-    if mp3.exists():
-        assert 880 < feed.mp3_duration(mp3) < 960  # épisode régénéré du 20/12 : ~920 s (ffprobe)
+    for mp3 in Path("docs/episodes").glob("*.mp3"):
+        assert 60 < feed.mp3_duration(mp3) < 1800, mp3  # 1 à 30 min
