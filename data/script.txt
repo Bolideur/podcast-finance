@@ -1,131 +1,131 @@
 VIVIENNE : Bonjour Erwan ! On est le dimanche vingt décembre, c'est ton point marchés, et je suis avec Rémy.
 RÉMY : Salut Erwan.
-VIVIENNE : Alors Rémy, si tu devais résumer la situation en trois phrases ?
-RÉMY : Bon, un : le bitcoin fait du surplace autour de quarante-six mille sept cents dollars, toujours très loin de ses moyennes mobiles. Deux : Wall Street a fini la semaine en force, et la peur retombe nettement. Trois : le dollar écrase tout, et l'euro est au plus bas de l'année.
-VIVIENNE : Et une semaine de Noël raccourcie, avec l'inflation américaine mercredi. On est dimanche, donc pas de séance actions aujourd'hui : pour les bourses, on parlera de la clôture de vendredi.
-VIVIENNE : Allez, on commence par le bitcoin. Rémy, où on en est ?
-RÉMY : Le bitcoin se traite autour de quarante-six mille sept cents dollars. Moins zéro virgule sept pour cent sur vingt-quatre heures, et moins deux pour cent sur sept jours.
-VIVIENNE : Donc pas grand-chose ce week-end, en fait.
-RÉMY : Non, c'est calme. Mais il faut regarder où on se situe. Sur trente jours, le plus haut est à soixante-quatre mille cinq cents dollars, et le plus bas à quarante mille sept cents. On est clairement dans le bas du couloir.
-VIVIENNE : Et les moyennes mobiles, elles disent quoi ?
-RÉMY : Qu'on est très en dessous. La moyenne cinquante jours est vers cinquante-neuf mille six cents dollars. La moyenne deux cents jours, vers soixante-huit mille huit cents.
-VIVIENNE : Ah oui, quand même. Ça fait plus de vingt mille dollars d'écart avec la deux cents jours.
-RÉMY : Exactement. La tendance de fond reste baissière, sans ambiguïté. Ces deux moyennes, ce sont des résistances lointaines, pas des objectifs pour cette semaine.
-VIVIENNE : Et à plus court terme, il y a des niveaux à retenir ?
-RÉMY : Oui, deux. Jeudi, le bitcoin est descendu jusqu'à quarante-trois mille huit cents dollars. Puis vendredi et aujourd'hui, il a buté deux fois sur quarante-sept mille quatre cents.
-VIVIENNE : Donc quarante-sept mille quatre cents en plafond, quarante-trois mille huit cents en plancher.
-RÉMY : Voilà. Et en dessous, il reste le creux du mois, à quarante mille sept cents. Tant qu'on n'a pas cassé l'un des deux bords, on reste dans une petite base.
-VIVIENNE : Côté futures, les spéculateurs, ils font quoi ?
-RÉMY : Pas grand-chose non plus, et c'est intéressant. Le funding sur le perpétuel OKX est à peine positif, zéro virgule zéro zéro cinq pour cent toutes les huit heures.
-VIVIENNE : Ça veut dire quoi, concrètement ?
-RÉMY : Que les acheteurs à levier ne se bousculent pas. Mais personne ne parie massivement à la baisse non plus. L'open interest sur ce contrat est d'environ trente et un mille bitcoins. Un marché attentiste, en somme.
-VIVIENNE : Pourtant, on n'a pas l'impression que les options soient tranquilles.
-RÉMY : Non, justement. Le DVOL de Deribit, la volatilité implicite, est autour de soixante-douze. C'est élevé. Les options paient encore pour de gros mouvements, alors que le prix, lui, fait du surplace.
-VIVIENNE : Bon, alors, le range. À quoi on peut s'attendre aujourd'hui ?
-RÉMY : D'après les options, le bitcoin devrait rester entre quarante-cinq mille et quarante-huit mille quatre cents dollars sur la journée. L'ATR, la volatilité réalisée, donne un peu plus large : de quarante-quatre mille deux cents à quarante-neuf mille cent.
-VIVIENNE : Et sur la semaine ?
-RÉMY : De quarante mille trois cents à cinquante-trois mille cent dollars. Le bas de ce range, tu remarques, c'est quasiment le plus bas du mois.
-VIVIENNE : Et pour le contexte, qu'est-ce qui pèse comme ça sur le bitcoin ?
-RÉMY : Selon Crypto Briefing, il a perdu plus de la moitié de sa valeur depuis le début de l'année. Et le déclencheur récent, c'est la Réserve fédérale, qui a remonté ses taux d'un quart de point le neuf décembre, en annonçant d'autres hausses pour deux mille vingt-sept.
-VIVIENNE : Des taux qui montent, un dollar fort… pas idéal pour un actif risqué.
-RÉMY : Et les gros investisseurs restent prudents. Selon The Block, les ETF bitcoin au comptant ont perdu près de huit cents millions de dollars sur quatre séances, jusqu'à mercredi. Et novembre avait déjà été leur pire mois, avec six milliards de sorties.
-VIVIENNE : Donc pas de gros acheteur pour l'instant. Et à part ça ?
-RÉMY : Dans les actus de fond, un thème revient beaucoup : la menace quantique. Selon Reuters, Microsoft accélère sur le chiffrement post-quantique. Et côté Ethereum, on parle de portefeuilles résistants au quantique dès deux mille vingt-sept, sans avoir à déplacer ses fonds.
-VIVIENNE : Ce n'est pas ça qui fait le prix aujourd'hui, mais c'est un sujet qui monte.
-VIVIENNE : Justement, Ethereum. Rapidement, Rémy ?
-RÉMY : L'ether est à mille cinq cent quarante dollars. Moins un virgule deux pour cent sur vingt-quatre heures, mais plus cinq pour cent sur la semaine.
-VIVIENNE : Tiens, donc il a mieux tenu que le bitcoin sur sept jours.
-RÉMY : Oui, c'est la différence de la semaine. Mais la situation de fond est la même. Sur trente jours, il va de mille deux cent quarante à mille huit cent quarante dollars. Et il reste sous ses deux moyennes, la cinquante jours vers mille sept cent quarante, la deux cents jours vers deux mille quarante.
-VIVIENNE : Et le levier ?
-RÉMY : Funding encore plus faible que sur le bitcoin, quasiment neutre. Et une volatilité implicite un peu plus haute, vers soixante-seize.
-VIVIENNE : Le range ?
-RÉMY : Pour la journée, entre mille quatre cent quatre-vingts et mille six cents dollars selon les options. Sur la semaine, de mille trois cents à mille sept cent quatre-vingts.
-VIVIENNE : Allez, on quitte la crypto. Matières premières et commerce mondial. On commence par l'énergie ?
-RÉMY : Le Brent a fini vendredi à près de quatre-vingt-huit dollars le baril, soit environ quatre-vingt-deux euros.
-VIVIENNE : En baisse vendredi, je crois ?
-RÉMY : Moins deux pour cent sur la séance, oui. Mais plus trois virgule six pour cent sur la semaine.
-VIVIENNE : Donc un pétrole qui reste proche des quatre-vingt-dix dollars.
-RÉMY : Oui, et ça compte. Un pétrole à ce niveau, c'est de l'inflation qui reste dans le paysage. Ça colle avec des banques centrales qui remontent leurs taux. Le WTI américain, lui, est vers quatre-vingt-un dollars.
+VIVIENNE : Bon, Rémy, en deux mots, qu'est-ce qu'il faut retenir ce week-end ?
+RÉMY : Alors, trois choses. Wall Street a signé une très belle semaine, portée par la tech et l'intelligence artificielle, et la peur retombe d'un coup. L'Europe, elle, a beaucoup moins suivi. Et pendant ce temps, le bitcoin fait du surplace, coincé dans le bas de son couloir.
+VIVIENNE : Avec en toile de fond un dollar très fort, et une semaine de Noël raccourcie, avec l'inflation américaine mercredi. Et comme on est dimanche, pour les actions, on parlera de la clôture de vendredi.
+VIVIENNE : Allez, on commence par le bitcoin. Il est où ?
+RÉMY : Autour de quarante-six mille neuf cents dollars. Quasiment stable sur vingt-quatre heures, et moins un et demi pour cent sur la semaine.
+VIVIENNE : Donc un week-end tranquille.
+RÉMY : Très tranquille. Mais il faut regarder où on se situe. Sur un mois, il a oscillé entre quarante mille sept cents et soixante-quatre mille cinq cents dollars. On est clairement dans le bas de la fourchette.
+VIVIENNE : Et par rapport aux moyennes mobiles ?
+RÉMY : Loin dessous. La moyenne deux cents jours est vers soixante-huit mille huit cents dollars, plus de vingt mille dollars au-dessus du prix. La tendance de fond reste baissière, il n'y a pas de débat là-dessus.
+VIVIENNE : Et à court terme, il y a des niveaux qui comptent ?
+RÉMY : Oui, deux. En plafond, quarante-sept mille quatre cents dollars : le bitcoin a buté dessus vendredi, et encore aujourd'hui. En plancher, quarante-trois mille huit cents, le creux de jeudi.
+VIVIENNE : Donc tant qu'il reste entre les deux…
+RÉMY : … on est dans une petite base, oui. C'est la sortie de ce couloir qui donnera la direction.
+VIVIENNE : Et du côté des futures, les spéculateurs, ils parient sur quoi ?
+RÉMY : Sur pas grand-chose, en fait. Le funding est tout juste positif, à peine zéro virgule zéro zéro quatre pour cent toutes les huit heures. Les acheteurs à levier ne se bousculent pas, et personne ne charge à la baisse non plus.
+VIVIENNE : Un marché qui attend, quoi.
+RÉMY : Voilà. L'open interest sur le perpétuel OKX tourne autour de trente et un mille bitcoins, sans emballement. Par contre, les options restent nerveuses : le DVOL de Deribit est vers soixante-douze. C'est élevé pour un prix qui ne bouge pas.
+VIVIENNE : Ça veut dire que le calme peut ne pas durer.
+RÉMY : C'est ce que dit le marché des options, oui. Pour aujourd'hui, il anticipe un bitcoin entre quarante-cinq mille et quarante-huit mille six cents dollars. Sur la semaine, le range va de quarante mille cinq cents à cinquante-trois mille trois cents.
+VIVIENNE : Et le bas de ce range de la semaine, c'est quasiment le plus bas du mois.
+RÉMY : Exactement. Ce serait un vrai test.
+VIVIENNE : Et ce qui pèse sur le bitcoin, on le sait ?
+RÉMY : Le contexte, c'est la Réserve fédérale. Le neuf décembre, elle a remonté ses taux d'un quart de point, à quatre, quatre et quart pour cent. Des taux qui montent, un dollar qui grimpe, c'est le pire décor pour un actif risqué sans rendement.
+VIVIENNE : Et dans les actus crypto ?
+RÉMY : Un sujet de fond revient beaucoup : l'informatique quantique. Selon Reuters, relayé par Cointelegraph, Microsoft accélère sur le chiffrement post-quantique. Et côté Ethereum, on parle de portefeuilles résistants au quantique dès deux mille vingt-sept, sans avoir à déplacer ses fonds.
+VIVIENNE : Ça ne fait pas le prix aujourd'hui, mais c'est un thème qui monte.
+VIVIENNE : Justement, Ethereum. Lui, il a mieux tenu, non ?
+RÉMY : Sur la semaine, oui. L'ether est vers mille cinq cent cinquante dollars, en légère baisse sur vingt-quatre heures, mais plus cinq et demi pour cent sur sept jours. Il fait mieux que le bitcoin.
+VIVIENNE : Mais même tendance de fond ?
+RÉMY : La même. Il reste sous ses moyennes mobiles, la deux cents jours est vers deux mille quarante dollars. Le funding est quasi neutre, et la volatilité implicite un peu plus haute que celle du bitcoin, vers soixante-seize.
+VIVIENNE : Son range ?
+RÉMY : Pour la journée, entre mille quatre cent quatre-vingt-dix et mille six cent quinze dollars. Sur la semaine, de mille trois cents à mille sept cent quatre-vingt-dix.
+VIVIENNE : On quitte la crypto. Matières premières et commerce mondial. Et on commence par le pétrole.
+RÉMY : Le Brent a fini vendredi vers quatre-vingt-huit dollars le baril, soit à peu près quatre-vingt-deux euros. Moins deux pour cent sur la séance, mais plus trois et demi sur la semaine.
+VIVIENNE : Un pétrole qui reste près des quatre-vingt-dix dollars, ça raconte quoi ?
+RÉMY : Que l'inflation ne quitte pas le paysage. Et ça colle avec des banques centrales qui serrent la vis. Pour la prochaine séance, le range du Brent va de quatre-vingt-quatre et demi à quatre-vingt-onze dollars, et de quatre-vingt-un à quatre-vingt-quinze sur la semaine.
 VIVIENNE : Et le gaz ?
-RÉMY : Le TTF européen est à environ soixante-douze euros le mégawattheure. En hausse de près de trois pour cent vendredi, mais en baisse de onze pour cent sur un mois.
-VIVIENNE : Et aux États-Unis ?
-RÉMY : Le gaz américain perd dix pour cent sur la semaine. Et le diesel recule de seize pour cent sur un mois.
-VIVIENNE : Le range du Brent ?
-RÉMY : De quatre-vingt-quatre et demi à quatre-vingt-onze dollars pour la prochaine séance. De quatre-vingt-un à quatre-vingt-quinze sur la semaine.
-VIVIENNE : Les refuges, maintenant. Avec tout ce stress, l'or doit s'envoler, non ?
-RÉMY : Eh bien non, et c'est le paradoxe du moment. L'or finit vendredi vers trois mille six cent quatre-vingts dollars l'once, soit trois mille quatre cent cinquante euros. Moins un virgule cinq pour cent sur la séance.
-VIVIENNE : Et par rapport à son sommet de l'année ?
-RÉMY : Très loin. Le plus haut sur un an est vers cinq mille cinq cent quatre-vingt-dix dollars. Quand les taux montent et que le dollar se renforce, l'or souffre, tout simplement. BlackRock le relève d'ailleurs dans ses perspectives deux mille vingt-sept : l'or et le bitcoin n'ont pas joué leur rôle de protection quand les actifs risqués ont été vendus. L'argent, à quarante-trois dollars, n'est d'ailleurs pas loin de son plus bas sur un an.
-VIVIENNE : Le range de l'or ?
-RÉMY : De trois mille cinq cent soixante-dix à trois mille sept cent quatre-vingt-dix dollars pour la prochaine séance. De trois mille quatre cent quarante à trois mille neuf cent vingt sur la semaine.
-VIVIENNE : L'industrie, et donc la Chine.
-RÉMY : Le cuivre tient bon, à cinq virgule quarante-cinq dollars la livre, plus un pour cent sur la semaine. Mais le reste est faible. L'aluminium chute de près de quatre pour cent vendredi, près de son plus bas de l'année.
-VIVIENNE : Et le minerai de fer ?
-RÉMY : À quatre-vingt-neuf dollars et demi la tonne, c'est son plus bas sur un an. Le message est assez clair : la demande chinoise en acier et en matériaux de construction reste molle.
-VIVIENNE : Range du cuivre ?
-RÉMY : De cinq virgule trente-quatre à cinq virgule cinquante-sept dollars pour la prochaine séance. De cinq virgule dix-neuf à cinq virgule soixante et onze sur la semaine.
-VIVIENNE : L'alimentaire. Il se passe quelque chose ?
-RÉMY : Le blé de Chicago, converti, fait environ cent quatre-vingt-dix euros la tonne, plus trois pour cent sur la semaine. Le maïs est vers cent soixante-trois euros la tonne, lui aussi en hausse de trois pour cent.
-VIVIENNE : Et chez nous, sur Euronext ?
-RÉMY : À la clôture de vendredi, sur l'échéance de mars, le blé tendre était à deux cent trente-cinq euros et demi la tonne, et le maïs à deux cent soixante-six euros. Le colza, échéance février, à cinq cent dix-neuf euros et demi. Ce sont les cours affichés par Euronext.
-VIVIENNE : Et le range du blé ?
-RÉMY : De cent quatre-vingt-six à cent quatre-vingt-treize euros la tonne pour la prochaine séance. De cent quatre-vingt-deux à cent quatre-vingt-dix-sept sur la semaine.
-VIVIENNE : Le vrai mouvement, en fait, c'est le riz, non ?
-RÉMY : Oui ! Plus six pour cent vendredi, plus sept pour cent sur la semaine, au plus haut de l'année. À l'inverse, le café perd plus de trois pour cent vendredi. Et pour le cacao, pas de variation exploitable aujourd'hui.
-VIVIENNE : On finit ce tour avec le fret et les devises.
-RÉMY : Le fret maritime en vrac, suivi par l'ETF Baltic Dry, gagne six pour cent sur la semaine et seize pour cent sur un mois.
+RÉMY : Le TTF européen est vers soixante-douze euros le mégawattheure. Il a repris près de trois pour cent vendredi, mais il reste en baisse de onze pour cent sur un mois. Et aux États-Unis, le gaz perd dix pour cent sur la semaine, le diesel seize pour cent sur un mois. Bref, l'hiver ne fait pas flamber l'énergie, à part le brut.
+VIVIENNE : Les refuges, maintenant. Avec une Fed qui monte ses taux, l'or…
+RÉMY : … souffre, tout simplement. Il finit vendredi vers trois mille six cent quatre-vingts dollars l'once, soit trois mille quatre cent cinquante euros. Moins un et demi pour cent, et on est très loin du sommet de l'année, vers cinq mille six cents.
+VIVIENNE : Ah oui, quand même. Et l'argent ?
+RÉMY : Vers quarante-trois dollars, pas loin de son plus bas sur un an. Quand les taux montent et que le dollar se renforce, les métaux précieux n'ont plus la main. Pour l'or, le range de la prochaine séance va de trois mille cinq cent soixante-dix à trois mille sept cent quatre-vingt-dix dollars. Sur la semaine, de trois mille quatre cent quarante à trois mille neuf cent vingt.
+VIVIENNE : L'industrie, donc la Chine.
+RÉMY : Là, le message est assez clair. Le minerai de fer est à son plus bas sur un an, vers quatre-vingt-dix dollars la tonne. Et l'aluminium a chuté de près de quatre pour cent vendredi, lui aussi près de son plus bas annuel.
+VIVIENNE : Donc la demande chinoise pour le bâtiment reste molle.
+RÉMY : Voilà. Seul le cuivre résiste, à cinq dollars quarante-cinq la livre, plus un pour cent sur la semaine. Son range va de cinq dollars trente-quatre à cinq dollars cinquante-sept pour la prochaine séance, et de cinq dollars dix-neuf à cinq dollars soixante et onze sur la semaine.
+VIVIENNE : Et dans les champs ?
+RÉMY : Chez nous, sur Euronext, d'après les cours de vendredi, le blé tendre échéance mars termine à deux cent trente-cinq euros et demi la tonne, en hausse de trois euros et demi. Le maïs gagne quatre euros, à deux cent soixante-six.
+VIVIENNE : Et à Chicago ?
+RÉMY : Le blé américain, converti, fait autour de cent quatre-vingt-dix euros la tonne, plus trois pour cent sur la semaine. Son range va de cent quatre-vingt-six à cent quatre-vingt-treize euros pour la prochaine séance, et de cent quatre-vingt-deux à cent quatre-vingt-dix-sept sur la semaine.
+VIVIENNE : Et la vraie surprise de la semaine, c'est le riz, je crois.
+RÉMY : Oui ! Plus six pour cent vendredi, au plus haut de l'année. À l'inverse, le café perd plus de trois pour cent. Et pour le cacao, on n'a pas de variation exploitable aujourd'hui.
+VIVIENNE : Le fret et les devises pour finir ce tour.
+RÉMY : Le fret maritime en vrac, suivi par l'ETF Baltic Dry, gagne seize pour cent sur un mois.
 VIVIENNE : Attends… les bateaux se remplissent, alors que le fer et l'aluminium plongent ?
-RÉMY : C'est justement le contraste à surveiller. Le transport repart, mais pas encore les métaux de construction.
-VIVIENNE : Et le dollar ?
-RÉMY : Il domine. Le dollar index est à cent six virgule trois, près de son plus haut de l'année. L'euro est à un virgule zéro sept dollar, son plus bas sur un an, en baisse de près de trois pour cent sur un mois.
-VIVIENNE : Et pour nous, en Europe, ça veut dire quoi ?
-RÉMY : Que tout ce qui se paie en dollars, pétrole compris, coûte plus cher en euros. Le yuan, lui, est stable, vers six virgule soixante-dix pour un dollar. Et le taux américain à dix ans est à deux doigts des cinq pour cent.
-VIVIENNE : Passons aux marchés porteurs, mesurés par rapport à l'indice. Qui mène la danse ?
-RÉMY : De loin, la cybersécurité. Elle bat l'indice de six points sur une semaine, et de vingt et un points sur un mois, avec des volumes au-dessus de la normale.
+RÉMY : C'est tout le paradoxe à surveiller. Le transport repart, les métaux de construction pas encore.
+VIVIENNE : Et ce dollar fort dont tu parlais ?
+RÉMY : Il écrase tout. L'euro est tombé à un dollar zéro sept, son plus bas sur un an. Et le taux américain à dix ans est à un cheveu des cinq pour cent.
+VIVIENNE : Concrètement, pour nous ?
+RÉMY : Tout ce qui se paie en dollars, pétrole en tête, coûte plus cher en euros. C'est une source d'inflation importée pour l'Europe.
+VIVIENNE : On passe aux marchés porteurs, mesurés par rapport à leur indice. Qui mène ?
+RÉMY : De loin, la cybersécurité. Elle bat l'indice de six points sur une semaine et de vingt et un points sur un mois, avec des volumes au-dessus de la normale.
 VIVIENNE : Pourquoi un tel engouement ?
-RÉMY : Une note de Bank of America, relayée par MarketWatch, la présente comme un pari gagnant quel que soit le scénario sur l'intelligence artificielle. Que les dépenses en IA accélèrent ou ralentissent, la demande de sécurité tient.
+RÉMY : Une note de Bank of America, citée par MarketWatch, la présente comme un pari gagnant dans tous les scénarios sur l'IA. Que les dépenses accélèrent ou ralentissent, les attaquants, eux, auront toujours des modèles puissants. Donc la demande de protection tient.
 VIVIENNE : Et derrière ?
-RÉMY : Le cloud et les data centers, en avance de six points sur la semaine. Puis la défense européenne, avec treize points d'avance sur un mois. Ensuite la santé européenne, très forte sur trois mois.
-VIVIENNE : Et le cinquième ?
-RÉMY : L'Inde, avec quinze points d'avance sur trois mois, même si elle a cédé du terrain cette semaine. Pas de rotation dans le haut du classement depuis hier.
+RÉMY : Le cloud et les data centers, qui profitent du retour de l'appétit pour l'IA cette semaine. Puis la défense européenne, très forte sur un mois, la santé européenne, et l'Inde, toutes deux solides sur trois mois.
 VIVIENNE : Et en bas du classement ?
-RÉMY : Les banques régionales américaines, en retard de treize points sur un mois, avec des volumes presque deux fois supérieurs à la normale. Des taux qui montent, c'est une pression directe sur leurs bilans.
-VIVIENNE : Ensuite ?
-RÉMY : Les mines de cuivre, en retard de vingt-quatre points sur trois mois. Et tout en bas, les mineurs de bitcoin, qui décrochent de quarante-six points sur trois mois.
-VIVIENNE : Même s'ils ont rebondi cette semaine, je crois.
-RÉMY : Oui, de près de quatorze points. Mais ça ne change pas la tendance.
-VIVIENNE : On regarde ce que disent les parieurs. Polymarket, Rémy ?
-RÉMY : D'abord la Fed. Une baisse de taux en janvier ? Le marché la juge quasi impossible, moins d'un pour cent de chances, et ça ne bouge pas sur vingt-quatre heures.
-VIVIENNE : Et sur le bitcoin ?
-RÉMY : Le marché voit à quatre-vingt-huit pour cent un passage par quarante-sept mille cinq cents dollars d'ici la fin décembre, quasiment stable. Un plongeon à trente-cinq mille avant la fin de l'année n'est coté qu'à six pour cent. Et pour cette semaine, qui se termine cette nuit, un passage à quarante-huit mille ne vaut plus que vingt-sept pour cent, quinze points de moins qu'hier.
-VIVIENNE : Wall Street, maintenant. Clôture de vendredi dix-huit décembre.
-RÉMY : Belle séance. Le S&P cinq cents finit à sept mille trois cents points, plus un virgule cinq pour cent sur la journée, et plus trois virgule trois pour cent sur la semaine.
-VIVIENNE : Et le Nasdaq ?
-RÉMY : Encore mieux. Le Nasdaq cent finit vers vingt-sept mille huit cent trente points. Plus un virgule cinq pour cent vendredi, et presque six pour cent sur la semaine.
-VIVIENNE : Selon MarketWatch, les indices sont même sortis de la zone de correction. Et la peur, elle retombe ?
-RÉMY : Nettement. Le VIX, l'indice de la peur, perd quinze pour cent vendredi, à dix-sept virgule quatre. Sur la semaine, c'est moins vingt-cinq pour cent.
-VIVIENNE : Et les futures ?
-RÉMY : Ils ont fini au-dessus des indices : vers sept mille trois cent soixante-dix pour le S&P, vingt-huit mille cent vingt pour le Nasdaq.
-VIVIENNE : Les ranges ?
-RÉMY : Pour la prochaine séance, le S&P entre sept mille cent quatre-vingts et sept mille quatre cent vingt. Le Nasdaq entre vingt-sept mille deux cents et vingt-huit mille quatre cent soixante.
-VIVIENNE : Et sur la semaine ?
-RÉMY : De sept mille trente à sept mille cinq cent soixante-dix pour le S&P. De vingt-six mille quatre cents à vingt-neuf mille deux cent quarante pour le Nasdaq.
+RÉMY : Les banques régionales américaines, avec des volumes presque doublés. Des taux qui montent, c'est une pression directe sur leurs bilans. Ensuite les mines de cuivre, qui paient la faiblesse des métaux. Et tout en bas, les mineurs de bitcoin, qui décrochent de quarante-six points sur trois mois.
+VIVIENNE : Même s'ils ont rebondi cette semaine…
+RÉMY : De près de quatorze points, oui. Mais un rebond de court terme dans une tendance très dégradée.
+VIVIENNE : Petit tour chez les parieurs. Polymarket, Rémy ?
+RÉMY : D'abord la Fed : une baisse de taux en janvier, le marché n'y croit pas du tout, moins d'un pour cent de chances.
+VIVIENNE : Et le bitcoin ?
+RÉMY : Le pari sur un passage à quarante-huit mille dollars d'ici cette nuit, fin de la semaine de pari, est tombé à trente-deux pour cent, quatorze points de moins qu'hier. Et un plongeon à trente-cinq mille avant la fin de l'année reste marginal, autour de six pour cent.
+VIVIENNE : Wall Street, maintenant. Clôture de vendredi dix-huit décembre, et ça a été une belle semaine.
+RÉMY : Très belle. Le S&P cinq cents finit vers sept mille trois cents points, plus un et demi pour cent vendredi, et plus trois pour cent sur la semaine. Le Nasdaq cent fait encore mieux, presque six pour cent sur la semaine.
+VIVIENNE : Et la peur ?
+RÉMY : Elle s'effondre. Le VIX perd un quart de sa valeur sur la semaine, il revient vers dix-sept. Selon MarketWatch, les indices sont même sortis de la zone de correction.
+VIVIENNE : Mais tout le monde n'est pas convaincu.
+RÉMY : Non. Certains analystes, toujours selon MarketWatch, y voient un piège, une tendance qui resterait baissière. Et il y a un enjeu symbolique : sur le mois de décembre, le S&P est encore très légèrement dans le rouge. Il lui faut un rallye de Noël pour finir le mois à l'équilibre.
+VIVIENNE : Et les futures, ils disent quoi ?
+RÉMY : Ils ont fini un cran au-dessus des indices, ce qui prolonge le mouvement. Le range du S&P pour la prochaine séance va de sept mille cent quatre-vingts à sept mille quatre cent vingt, et de sept mille trente à sept mille cinq cent soixante-dix sur la semaine.
+VIVIENNE : Et celui du Nasdaq ?
+RÉMY : De vingt-sept mille deux cents à vingt-huit mille quatre cent soixante pour la séance. De vingt-six mille quatre cents à vingt-neuf mille deux cent quarante sur la semaine.
+VIVIENNE : Parlons des entreprises. Qui a tiré le marché ?
+RÉMY : La grande histoire de la semaine, c'est Oracle. Plus vingt-quatre pour cent en cinq séances.
+VIVIENNE : Vingt-quatre pour cent ? Pour une entreprise de cette taille ?
+RÉMY : Oui, après ses résultats du quatorze décembre : un chiffre d'affaires en hausse de trente-huit pour cent, porté par le cloud pour l'IA. Mais attention, Oracle brûle du cash, et prévient que ça durera jusqu'au second semestre de son exercice deux mille vingt-huit. L'action reste d'ailleurs très loin de ses records.
+VIVIENNE : Et vendredi, les plus fortes hausses parmi les géantes ?
+RÉMY : Palantir, presque plus cinq pour cent, et plus trente pour cent sur un mois. Puis Tesla, plus quatre et demi, plus treize pour cent sur la semaine. Tesla profite du rallye de l'IA, et elle a demandé à la Californie de tester des voitures sans conducteur de sécurité.
+VIVIENNE : Et les poids lourds ?
+RÉMY : Nvidia a pris presque onze pour cent sur la semaine. Le déclic, c'est le secrétaire au Commerce, qui a calmé le jeu sur les exportations de puces. Microsoft rebondit de trois pour cent vendredi… mais reste en baisse de onze pour cent sur un mois.
+VIVIENNE : Donc un rebond, pas encore une guérison.
+RÉMY : C'est ça. Et Apple suit, presque plus trois pour cent vendredi.
+VIVIENNE : Et à la baisse ?
+RÉMY : Peu de casse vendredi. Salesforce recule d'un pour cent, et lâche dix-sept pour cent sur un mois : le logiciel traditionnel reste à la peine ce mois-ci. Et Eli Lilly perd plus de quatre pour cent sur la semaine.
+VIVIENNE : Des résultats cette semaine ?
+RÉMY : Rien d'attendu parmi les trente géantes avant Noël. Côté semis, par contre, MarketWatch souligne que Micron devrait être l'an prochain l'entreprise du S&P la plus rentable après Nvidia, en résultat d'exploitation.
 VIVIENNE : L'Europe, alors. Elle a suivi ?
-RÉMY : Vendredi, oui. Le CAC quarante finit à huit mille cent cinquante points, plus un pour cent. Le DAX à vingt-cinq mille quatre cent soixante-cinq, plus un virgule un pour cent. Et l'Euro Stoxx cinquante à six mille cent vingt.
-VIVIENNE : Mais sur la semaine ?
-RÉMY : C'est là que ça coince. Le CAC perd près d'un pour cent sur la semaine, et le DAX ne gagne que zéro virgule six. L'Europe a beaucoup moins profité du rebond que Wall Street. Ça va dans le sens de BlackRock, qui, pour deux mille vingt-sept, préfère les actions américaines.
+RÉMY : Vendredi, oui. Le CAC quarante prend un pour cent, vers huit mille cent cinquante points, et trente-cinq valeurs sur quarante finissent dans le vert. Mais sur la semaine, il perd près d'un pour cent. Le DAX, lui, gagne à peine un demi-point.
+VIVIENNE : Donc l'Europe a raté le rebond américain.
+RÉMY : En bonne partie, oui. Et ça va dans le sens de BlackRock, qui, dans ses perspectives deux mille vingt-sept, préfère les actions américaines.
 VIVIENNE : Les ranges européens ?
-RÉMY : Pour la prochaine séance, le CAC entre huit mille soixante et huit mille deux cent cinquante. Le DAX entre vingt-cinq mille cent cinquante et vingt-cinq mille sept cent quatre-vingts.
-VIVIENNE : Et sur la semaine ?
-RÉMY : De sept mille neuf cent quarante à huit mille trois cent soixante-dix pour le CAC. De vingt-quatre mille sept cent cinquante-cinq à vingt-six mille cent soixante-quinze pour le DAX.
+RÉMY : Pour le CAC, de huit mille soixante à huit mille deux cent cinquante sur la prochaine séance, et de sept mille neuf cent quarante à huit mille trois cent soixante-dix sur la semaine. Pour le DAX, de vingt-cinq mille cent cinquante à vingt-cinq mille sept cent quatre-vingts, et de vingt-quatre mille sept cent cinquante à vingt-six mille cent soixante-quinze sur la semaine.
+VIVIENNE : Et les entreprises du CAC ?
+RÉMY : En tête vendredi, Capgemini, presque plus quatre pour cent, et plus dix pour cent sur un mois. Pas d'annonce propre : c'est le rebond mondial de la tech qui la porte. Teleperformance suit, plus trois et demi.
+VIVIENNE : Les banques aussi, non ?
+RÉMY : Oui. Société Générale prend plus de deux pour cent, Crédit Agricole aussi. Dans un marché qui reprend du risque, les banques en profitent.
+VIVIENNE : Et Stellantis, dans le haut du tableau ? Ça m'étonne.
+RÉMY : Plus deux pour cent vendredi, oui… mais moins treize pour cent sur la semaine. Lundi dernier, des informations ont évoqué l'arrêt temporaire de plusieurs usines nord-américaines début deux mille vingt-sept. L'action est tombée sous les trois euros, au plus bas depuis la création du groupe. Vendredi, c'est un petit rebond technique, rien de plus.
+VIVIENNE : Et la lanterne rouge ?
+RÉMY : Kering. Moins un et demi vendredi, moins dix pour cent sur la semaine, et l'action a enfoncé son plus bas d'un an, sous les cent cinquante-deux euros et demi. Le marché doute de la vitesse du redressement du groupe, Oddo BHF s'en inquiétait déjà fin novembre.
+VIVIENNE : Et le reste du luxe ?
+RÉMY : LVMH rebondit vendredi, mais perd cinq pour cent sur la semaine, et Hermès presque autant. EssilorLuxottica recule aussi, plus de sept pour cent sur la semaine. Le luxe reste le grand malade du CAC en ce mois de décembre.
+VIVIENNE : Et un poids lourd qui va bien ?
+RÉMY : Sanofi, presque plus seize pour cent sur un mois. Et TotalEnergies a pris près de deux pour cent vendredi. Pas de résultats attendus parmi les quarante valeurs cette semaine.
 VIVIENNE : Côté agenda, une semaine raccourcie par Noël.
-RÉMY : Oui. Le gros rendez-vous, c'est mercredi vingt-trois : l'inflation PCE de novembre, la mesure préférée de la Fed, avec une nouvelle estimation du PIB américain du troisième trimestre. Jeudi, Wall Street ferme plus tôt, et vendredi vingt-cinq, tout est fermé pour Noël.
+RÉMY : Le grand rendez-vous, c'est mercredi vingt-trois : l'inflation PCE de novembre, la mesure préférée de la Fed. Les économistes interrogés par Reuters attendent l'inflation sous-jacente à trois virgule trois pour cent sur un an. Le même jour, la dernière estimation du PIB américain du troisième trimestre.
+VIVIENNE : Et ensuite, la trêve.
+RÉMY : Voilà. Jeudi, Wall Street ferme plus tôt, et vendredi vingt-cinq, tout est fermé pour Noël.
 VIVIENNE : Et ce PCE, il peut bouger quoi ?
-RÉMY : Le dollar, les taux… et donc le bitcoin. Avec une Fed qui vient de monter ses taux, un chiffre chaud relancerait la pression.
-VIVIENNE : Pas de bilan des ranges aujourd'hui, Erwan : on n'a pas encore d'épisode de la veille à comparer. On le fera dès demain.
+RÉMY : Les taux, le dollar… et donc le bitcoin. BlackRock le rappelle : l'inflation reste tenace, et la Fed a peu de marge pour baisser. Un chiffre chaud relancerait la crainte d'un nouveau tour de vis.
+VIVIENNE : Pas de bilan des ranges aujourd'hui, Erwan : on n'a pas encore d'annonces de la veille à comparer. On commence dès demain.
 VIVIENNE : Alors, pour conclure, Rémy, tes trois choses à surveiller ?
-RÉMY : Un : le bitcoin face à quarante-sept mille quatre cents dollars en résistance, avec quarante-trois mille huit cents en support. Deux : l'euro, au plus bas de l'année, et le taux américain à dix ans, tout près des cinq pour cent.
+RÉMY : Un : le bitcoin entre quarante-trois mille huit cents et quarante-sept mille quatre cents dollars. La sortie de ce couloir donnera le ton. Deux : l'euro au plus bas de l'année, et le taux à dix ans américain tout près des cinq pour cent.
 VIVIENNE : Et trois ?
-RÉMY : L'inflation PCE de mercredi. Elle dira si la Fed a encore de la marge pour serrer la vis en janvier.
+RÉMY : Le PCE de mercredi. C'est lui qui dira si le rallye de Noël a de quoi tenir.
 VIVIENNE : Merci Rémy. Et toi Erwan, bonne route, et à demain !
 RÉMY : À demain !

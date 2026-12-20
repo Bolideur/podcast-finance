@@ -134,4 +134,4 @@ def test_real_episode_duration():
     from pathlib import Path
     mp3 = Path("docs/episodes/2026-12-20.mp3")
     if mp3.exists():
-        assert 800 < feed.mp3_duration(mp3) < 900  # épisode Google du 20/12 : ~850 s
+        assert 880 < feed.mp3_duration(mp3) < 960  # épisode régénéré du 20/12 : ~920 s (ffprobe)

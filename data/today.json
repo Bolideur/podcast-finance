@@ -1,14 +1,14 @@
 {
  "date": "2026-12-20",
- "genere_a": "2026-12-20T19:30+01:00",
+ "genere_a": "2026-12-20T19:52+01:00",
  "BTC": {
-  "prix": 46713.6,
-  "var_24h_pct": -0.7,
-  "var_7j_pct": -1.8,
+  "prix": 46872.9,
+  "var_24h_pct": -0.36,
+  "var_7j_pct": -1.47,
   "haut_30j": 64520.3,
   "bas_30j": 40702.6,
-  "mm50": 59606.32,
-  "mm200": 68811.88,
+  "mm50": 59609.5,
+  "mm200": 68812.68,
   "seances_recentes": {
    "2026-12-18": [
     46178.2,
@@ -25,31 +25,31 @@
   },
   "ranges": {
    "day": [
-    44289.6571,
-    49137.5429
+    44448.9571,
+    49296.8429
    ],
    "week": [
-    40300.45,
-    53126.75
+    40459.75,
+    53286.05
    ],
    "atr14": 2423.9429
   },
-  "funding_8h_pct": 0.0047,
-  "open_interest": 30863.010500000102,
-  "dvol": 71.55,
+  "funding_8h_pct": 0.0043,
+  "open_interest": 30683.579600000103,
+  "dvol": 71.81,
   "range_implicite_jour": [
-   44964.13,
-   48463.07
+   45111.08,
+   48634.72
   ]
  },
  "ETH": {
-  "prix": 1543.4,
-  "var_24h_pct": -1.27,
-  "var_7j_pct": 5.05,
+  "prix": 1551.93,
+  "var_24h_pct": -0.72,
+  "var_7j_pct": 5.63,
   "haut_30j": 1843.93,
   "bas_30j": 1240.01,
-  "mm50": 1737.73,
-  "mm200": 2038.21,
+  "mm50": 1737.9,
+  "mm200": 2038.25,
   "seances_recentes": {
    "2026-12-18": [
     1537.63,
@@ -66,21 +66,21 @@
   },
   "ranges": {
    "day": [
-    1453.125,
-    1633.675
+    1461.655,
+    1642.205
    ],
    "week": [
-    1304.5548,
-    1782.2452
+    1313.0848,
+    1790.7752
    ],
    "atr14": 90.275
   },
-  "funding_8h_pct": 0.0022,
-  "open_interest": 702348.9350000012,
-  "dvol": 76.0,
+  "funding_8h_pct": 0.0019,
+  "open_interest": 697682.2270000011,
+  "dvol": 76.45,
   "range_implicite_jour": [
-   1482.0,
-   1604.8
+   1489.83,
+   1614.03
   ]
  },
  "indices": {
@@ -319,6 +319,1022 @@
      6037.41015625
     ]
    }
+  }
+ },
+ "valeurs_phares": {
+  "CAC 40": {
+   "top_hausses": [
+    {
+     "nom": "Capgemini",
+     "ticker": "CAP.PA",
+     "dernier": 127.9,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 3.81,
+     "var_semaine_pct": 2.36,
+     "var_mois_pct": 10.21
+    },
+    {
+     "nom": "Teleperformance",
+     "ticker": "TEP.PA",
+     "dernier": 60.98,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 3.46,
+     "var_semaine_pct": -1.55,
+     "var_mois_pct": -7.91
+    },
+    {
+     "nom": "Société Générale",
+     "ticker": "GLE.PA",
+     "dernier": 67.37,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.34,
+     "var_semaine_pct": 2.08,
+     "var_mois_pct": 5.09
+    },
+    {
+     "nom": "Stellantis",
+     "ticker": "STLAP.PA",
+     "dernier": 2.6875,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.23,
+     "var_semaine_pct": -13.35,
+     "var_mois_pct": -16.99
+    },
+    {
+     "nom": "Crédit Agricole",
+     "ticker": "ACA.PA",
+     "dernier": 15.235,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.18,
+     "var_semaine_pct": -1.65,
+     "var_mois_pct": -1.49
+    }
+   ],
+   "top_baisses": [
+    {
+     "nom": "Kering",
+     "ticker": "KER.PA",
+     "dernier": 149.96,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": -1.67,
+     "var_semaine_pct": -10.48,
+     "var_mois_pct": -16.37
+    },
+    {
+     "nom": "EssilorLuxottica",
+     "ticker": "EL.PA",
+     "dernier": 157.4,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": -1.22,
+     "var_semaine_pct": -7.38,
+     "var_mois_pct": -10.97
+    },
+    {
+     "nom": "Bureau Veritas",
+     "ticker": "BVI.PA",
+     "dernier": 32.13,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": -0.46,
+     "var_semaine_pct": -1.8,
+     "var_mois_pct": 6.67
+    },
+    {
+     "nom": "Pernod Ricard",
+     "ticker": "RI.PA",
+     "dernier": 68.4,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": -0.09,
+     "var_semaine_pct": -3.82,
+     "var_mois_pct": -3.58
+    },
+    {
+     "nom": "Danone",
+     "ticker": "BN.PA",
+     "dernier": 65.7,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": -0.09,
+     "var_semaine_pct": -3.24,
+     "var_mois_pct": -3.07
+    }
+   ],
+   "poids_lourds": [
+    {
+     "nom": "Air Liquide",
+     "ticker": "AI.PA",
+     "dernier": 182.18,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.41,
+     "var_semaine_pct": -1.44,
+     "var_mois_pct": -3.68
+    },
+    {
+     "nom": "Airbus",
+     "ticker": "AIR.PA",
+     "dernier": 199.48,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.35,
+     "var_semaine_pct": -1.54,
+     "var_mois_pct": 0.68
+    },
+    {
+     "nom": "BNP Paribas",
+     "ticker": "BNP.PA",
+     "dernier": 92.29,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.51,
+     "var_semaine_pct": 0.86,
+     "var_mois_pct": 0.26
+    },
+    {
+     "nom": "Hermès",
+     "ticker": "RMS.PA",
+     "dernier": 1172.0,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.69,
+     "var_semaine_pct": -4.72,
+     "var_mois_pct": -7.86
+    },
+    {
+     "nom": "L'Oréal",
+     "ticker": "OR.PA",
+     "dernier": 451.65,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.0,
+     "var_semaine_pct": -2.08,
+     "var_mois_pct": 3.46
+    },
+    {
+     "nom": "LVMH",
+     "ticker": "MC.PA",
+     "dernier": 368.05,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.41,
+     "var_semaine_pct": -5.14,
+     "var_mois_pct": -6.09
+    },
+    {
+     "nom": "Safran",
+     "ticker": "SAF.PA",
+     "dernier": 313.2,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.2,
+     "var_semaine_pct": -3.75,
+     "var_mois_pct": 4.02
+    },
+    {
+     "nom": "Sanofi",
+     "ticker": "SAN.PA",
+     "dernier": 96.92,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.5,
+     "var_semaine_pct": -1.43,
+     "var_mois_pct": 15.67
+    },
+    {
+     "nom": "Schneider Electric",
+     "ticker": "SU.PA",
+     "dernier": 230.8,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.5,
+     "var_semaine_pct": 2.12,
+     "var_mois_pct": -1.89
+    },
+    {
+     "nom": "TotalEnergies",
+     "ticker": "TTE.PA",
+     "dernier": 76.57,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.67,
+     "var_semaine_pct": 0.58,
+     "var_mois_pct": -3.27
+    }
+   ],
+   "resultats_a_venir": [],
+   "toutes": [
+    {
+     "nom": "Accor",
+     "ticker": "AC.PA",
+     "dernier": 49.57,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.02,
+     "var_semaine_pct": -4.12,
+     "var_mois_pct": 1.72
+    },
+    {
+     "nom": "Air Liquide",
+     "ticker": "AI.PA",
+     "dernier": 182.18,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.41,
+     "var_semaine_pct": -1.44,
+     "var_mois_pct": -3.68
+    },
+    {
+     "nom": "Airbus",
+     "ticker": "AIR.PA",
+     "dernier": 199.48,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.35,
+     "var_semaine_pct": -1.54,
+     "var_mois_pct": 0.68
+    },
+    {
+     "nom": "ArcelorMittal",
+     "ticker": "MT.AS",
+     "dernier": 53.4,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.56,
+     "var_semaine_pct": -2.73,
+     "var_mois_pct": -2.63
+    },
+    {
+     "nom": "AXA",
+     "ticker": "CS.PA",
+     "dernier": 47.01,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.34,
+     "var_semaine_pct": 1.45,
+     "var_mois_pct": 3.57
+    },
+    {
+     "nom": "BNP Paribas",
+     "ticker": "BNP.PA",
+     "dernier": 92.29,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.51,
+     "var_semaine_pct": 0.86,
+     "var_mois_pct": 0.26
+    },
+    {
+     "nom": "Bouygues",
+     "ticker": "EN.PA",
+     "dernier": 46.84,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.14,
+     "var_semaine_pct": 2.63,
+     "var_mois_pct": 9.18
+    },
+    {
+     "nom": "Bureau Veritas",
+     "ticker": "BVI.PA",
+     "dernier": 32.13,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": -0.46,
+     "var_semaine_pct": -1.8,
+     "var_mois_pct": 6.67
+    },
+    {
+     "nom": "Capgemini",
+     "ticker": "CAP.PA",
+     "dernier": 127.9,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 3.81,
+     "var_semaine_pct": 2.36,
+     "var_mois_pct": 10.21
+    },
+    {
+     "nom": "Carrefour",
+     "ticker": "CA.PA",
+     "dernier": 13.085,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.77,
+     "var_semaine_pct": -3.43,
+     "var_mois_pct": -3.22
+    },
+    {
+     "nom": "Crédit Agricole",
+     "ticker": "ACA.PA",
+     "dernier": 15.235,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.18,
+     "var_semaine_pct": -1.65,
+     "var_mois_pct": -1.49
+    },
+    {
+     "nom": "Danone",
+     "ticker": "BN.PA",
+     "dernier": 65.7,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": -0.09,
+     "var_semaine_pct": -3.24,
+     "var_mois_pct": -3.07
+    },
+    {
+     "nom": "Dassault Systèmes",
+     "ticker": "DSY.PA",
+     "dernier": 23.43,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.09,
+     "var_semaine_pct": 4.04,
+     "var_mois_pct": 1.47
+    },
+    {
+     "nom": "Edenred",
+     "ticker": "EDEN.PA",
+     "dernier": 25.06,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.75,
+     "var_semaine_pct": 3.38,
+     "var_mois_pct": 3.6
+    },
+    {
+     "nom": "Engie",
+     "ticker": "ENGI.PA",
+     "dernier": 25.94,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.62,
+     "var_semaine_pct": 0.0,
+     "var_mois_pct": 6.53
+    },
+    {
+     "nom": "EssilorLuxottica",
+     "ticker": "EL.PA",
+     "dernier": 157.4,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": -1.22,
+     "var_semaine_pct": -7.38,
+     "var_mois_pct": -10.97
+    },
+    {
+     "nom": "Eurofins",
+     "ticker": "ERF.PA",
+     "dernier": 92.6,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.28,
+     "var_semaine_pct": 2.5,
+     "var_mois_pct": 8.1
+    },
+    {
+     "nom": "Hermès",
+     "ticker": "RMS.PA",
+     "dernier": 1172.0,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.69,
+     "var_semaine_pct": -4.72,
+     "var_mois_pct": -7.86
+    },
+    {
+     "nom": "Kering",
+     "ticker": "KER.PA",
+     "dernier": 149.96,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": -1.67,
+     "var_semaine_pct": -10.48,
+     "var_mois_pct": -16.37
+    },
+    {
+     "nom": "L'Oréal",
+     "ticker": "OR.PA",
+     "dernier": 451.65,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.0,
+     "var_semaine_pct": -2.08,
+     "var_mois_pct": 3.46
+    },
+    {
+     "nom": "Legrand",
+     "ticker": "LR.PA",
+     "dernier": 135.85,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.08,
+     "var_semaine_pct": 3.5,
+     "var_mois_pct": 1.68
+    },
+    {
+     "nom": "LVMH",
+     "ticker": "MC.PA",
+     "dernier": 368.05,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.41,
+     "var_semaine_pct": -5.14,
+     "var_mois_pct": -6.09
+    },
+    {
+     "nom": "Michelin",
+     "ticker": "ML.PA",
+     "dernier": 31.88,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.73,
+     "var_semaine_pct": -0.65,
+     "var_mois_pct": 0.5
+    },
+    {
+     "nom": "Orange",
+     "ticker": "ORA.PA",
+     "dernier": 16.88,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.02,
+     "var_semaine_pct": 6.67,
+     "var_mois_pct": 12.27
+    },
+    {
+     "nom": "Pernod Ricard",
+     "ticker": "RI.PA",
+     "dernier": 68.4,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": -0.09,
+     "var_semaine_pct": -3.82,
+     "var_mois_pct": -3.58
+    },
+    {
+     "nom": "Publicis",
+     "ticker": "PUB.PA",
+     "dernier": 101.7,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.35,
+     "var_semaine_pct": -3.69,
+     "var_mois_pct": 0.94
+    },
+    {
+     "nom": "Renault",
+     "ticker": "RNO.PA",
+     "dernier": 27.06,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.42,
+     "var_semaine_pct": 1.73,
+     "var_mois_pct": -0.37
+    },
+    {
+     "nom": "Safran",
+     "ticker": "SAF.PA",
+     "dernier": 313.2,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.2,
+     "var_semaine_pct": -3.75,
+     "var_mois_pct": 4.02
+    },
+    {
+     "nom": "Saint-Gobain",
+     "ticker": "SGO.PA",
+     "dernier": 71.12,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.48,
+     "var_semaine_pct": -4.61,
+     "var_mois_pct": -2.55
+    },
+    {
+     "nom": "Sanofi",
+     "ticker": "SAN.PA",
+     "dernier": 96.92,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.5,
+     "var_semaine_pct": -1.43,
+     "var_mois_pct": 15.67
+    },
+    {
+     "nom": "Schneider Electric",
+     "ticker": "SU.PA",
+     "dernier": 230.8,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.5,
+     "var_semaine_pct": 2.12,
+     "var_mois_pct": -1.89
+    },
+    {
+     "nom": "Société Générale",
+     "ticker": "GLE.PA",
+     "dernier": 67.37,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.34,
+     "var_semaine_pct": 2.08,
+     "var_mois_pct": 5.09
+    },
+    {
+     "nom": "Stellantis",
+     "ticker": "STLAP.PA",
+     "dernier": 2.6875,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.23,
+     "var_semaine_pct": -13.35,
+     "var_mois_pct": -16.99
+    },
+    {
+     "nom": "STMicroelectronics",
+     "ticker": "STMPA.PA",
+     "dernier": 43.4,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.3,
+     "var_semaine_pct": 13.7,
+     "var_mois_pct": 5.42
+    },
+    {
+     "nom": "Teleperformance",
+     "ticker": "TEP.PA",
+     "dernier": 60.98,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 3.46,
+     "var_semaine_pct": -1.55,
+     "var_mois_pct": -7.91
+    },
+    {
+     "nom": "Thales",
+     "ticker": "HO.PA",
+     "dernier": 268.7,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.51,
+     "var_semaine_pct": -1.76,
+     "var_mois_pct": 18.06
+    },
+    {
+     "nom": "TotalEnergies",
+     "ticker": "TTE.PA",
+     "dernier": 76.57,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.67,
+     "var_semaine_pct": 0.58,
+     "var_mois_pct": -3.27
+    },
+    {
+     "nom": "Unibail-Rodamco-Westfield",
+     "ticker": "URW.PA",
+     "dernier": 95.24,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.02,
+     "var_semaine_pct": 0.59,
+     "var_mois_pct": 4.52
+    },
+    {
+     "nom": "Veolia",
+     "ticker": "VIE.PA",
+     "dernier": 35.86,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.67,
+     "var_semaine_pct": -0.28,
+     "var_mois_pct": 5.56
+    },
+    {
+     "nom": "Vinci",
+     "ticker": "DG.PA",
+     "dernier": 117.4,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.69,
+     "var_semaine_pct": -1.1,
+     "var_mois_pct": 4.73
+    }
+   ],
+   "tickers_invalides": []
+  },
+  "S&P 500": {
+   "top_hausses": [
+    {
+     "nom": "Palantir",
+     "ticker": "PLTR",
+     "dernier": 204.26,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 4.86,
+     "var_semaine_pct": 13.59,
+     "var_mois_pct": 30.38
+    },
+    {
+     "nom": "Tesla",
+     "ticker": "TSLA",
+     "dernier": 393.33,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 4.6,
+     "var_semaine_pct": 12.65,
+     "var_mois_pct": 2.5
+    },
+    {
+     "nom": "Microsoft",
+     "ticker": "MSFT",
+     "dernier": 452.15,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.95,
+     "var_semaine_pct": 2.78,
+     "var_mois_pct": -11.04
+    },
+    {
+     "nom": "ExxonMobil",
+     "ticker": "XOM",
+     "dernier": 154.31,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.78,
+     "var_semaine_pct": 1.16,
+     "var_mois_pct": -3.9
+    },
+    {
+     "nom": "Apple",
+     "ticker": "AAPL",
+     "dernier": 337.76,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.75,
+     "var_semaine_pct": -0.26,
+     "var_mois_pct": -4.17
+    }
+   ],
+   "top_baisses": [
+    {
+     "nom": "Salesforce",
+     "ticker": "CRM",
+     "dernier": 157.66,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": -0.99,
+     "var_semaine_pct": -4.19,
+     "var_mois_pct": -17.2
+    },
+    {
+     "nom": "Eli Lilly",
+     "ticker": "LLY",
+     "dernier": 1315.0,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": -0.75,
+     "var_semaine_pct": -4.35,
+     "var_mois_pct": -4.9
+    },
+    {
+     "nom": "UnitedHealth",
+     "ticker": "UNH",
+     "dernier": 347.28,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": -0.54,
+     "var_semaine_pct": 1.64,
+     "var_mois_pct": -0.75
+    },
+    {
+     "nom": "AbbVie",
+     "ticker": "ABBV",
+     "dernier": 285.17,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.1,
+     "var_semaine_pct": -1.93,
+     "var_mois_pct": -0.29
+    },
+    {
+     "nom": "Oracle",
+     "ticker": "ORCL",
+     "dernier": 120.46,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.37,
+     "var_semaine_pct": 23.96,
+     "var_mois_pct": 5.77
+    }
+   ],
+   "poids_lourds": [
+    {
+     "nom": "Apple",
+     "ticker": "AAPL",
+     "dernier": 337.76,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.75,
+     "var_semaine_pct": -0.26,
+     "var_mois_pct": -4.17
+    },
+    {
+     "nom": "Microsoft",
+     "ticker": "MSFT",
+     "dernier": 452.15,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.95,
+     "var_semaine_pct": 2.78,
+     "var_mois_pct": -11.04
+    },
+    {
+     "nom": "Nvidia",
+     "ticker": "NVDA",
+     "dernier": 141.22,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.5,
+     "var_semaine_pct": 10.73,
+     "var_mois_pct": -6.45
+    },
+    {
+     "nom": "Amazon",
+     "ticker": "AMZN",
+     "dernier": 264.38,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.91,
+     "var_semaine_pct": 4.75,
+     "var_mois_pct": -1.25
+    },
+    {
+     "nom": "Alphabet",
+     "ticker": "GOOGL",
+     "dernier": 282.49,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.92,
+     "var_semaine_pct": 5.07,
+     "var_mois_pct": 0.02
+    },
+    {
+     "nom": "Meta",
+     "ticker": "META",
+     "dernier": 712.46,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.23,
+     "var_semaine_pct": 3.65,
+     "var_mois_pct": 15.59
+    },
+    {
+     "nom": "Broadcom",
+     "ticker": "AVGO",
+     "dernier": 391.05,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.51,
+     "var_semaine_pct": 11.47,
+     "var_mois_pct": 10.45
+    },
+    {
+     "nom": "Tesla",
+     "ticker": "TSLA",
+     "dernier": 393.33,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 4.6,
+     "var_semaine_pct": 12.65,
+     "var_mois_pct": 2.5
+    },
+    {
+     "nom": "Berkshire Hathaway",
+     "ticker": "BRK-B",
+     "dernier": 576.17,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.69,
+     "var_semaine_pct": 2.76,
+     "var_mois_pct": 0.27
+    },
+    {
+     "nom": "JPMorgan",
+     "ticker": "JPM",
+     "dernier": 304.23,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.11,
+     "var_semaine_pct": 0.44,
+     "var_mois_pct": -6.13
+    }
+   ],
+   "resultats_a_venir": [],
+   "toutes": [
+    {
+     "nom": "Apple",
+     "ticker": "AAPL",
+     "dernier": 337.76,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.75,
+     "var_semaine_pct": -0.26,
+     "var_mois_pct": -4.17
+    },
+    {
+     "nom": "Microsoft",
+     "ticker": "MSFT",
+     "dernier": 452.15,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.95,
+     "var_semaine_pct": 2.78,
+     "var_mois_pct": -11.04
+    },
+    {
+     "nom": "Nvidia",
+     "ticker": "NVDA",
+     "dernier": 141.22,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.5,
+     "var_semaine_pct": 10.73,
+     "var_mois_pct": -6.45
+    },
+    {
+     "nom": "Amazon",
+     "ticker": "AMZN",
+     "dernier": 264.38,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.91,
+     "var_semaine_pct": 4.75,
+     "var_mois_pct": -1.25
+    },
+    {
+     "nom": "Alphabet",
+     "ticker": "GOOGL",
+     "dernier": 282.49,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.92,
+     "var_semaine_pct": 5.07,
+     "var_mois_pct": 0.02
+    },
+    {
+     "nom": "Meta",
+     "ticker": "META",
+     "dernier": 712.46,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.23,
+     "var_semaine_pct": 3.65,
+     "var_mois_pct": 15.59
+    },
+    {
+     "nom": "Broadcom",
+     "ticker": "AVGO",
+     "dernier": 391.05,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.51,
+     "var_semaine_pct": 11.47,
+     "var_mois_pct": 10.45
+    },
+    {
+     "nom": "Tesla",
+     "ticker": "TSLA",
+     "dernier": 393.33,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 4.6,
+     "var_semaine_pct": 12.65,
+     "var_mois_pct": 2.5
+    },
+    {
+     "nom": "Berkshire Hathaway",
+     "ticker": "BRK-B",
+     "dernier": 576.17,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.69,
+     "var_semaine_pct": 2.76,
+     "var_mois_pct": 0.27
+    },
+    {
+     "nom": "JPMorgan",
+     "ticker": "JPM",
+     "dernier": 304.23,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.11,
+     "var_semaine_pct": 0.44,
+     "var_mois_pct": -6.13
+    },
+    {
+     "nom": "Eli Lilly",
+     "ticker": "LLY",
+     "dernier": 1315.0,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": -0.75,
+     "var_semaine_pct": -4.35,
+     "var_mois_pct": -4.9
+    },
+    {
+     "nom": "Visa",
+     "ticker": "V",
+     "dernier": 428.21,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.08,
+     "var_semaine_pct": -0.28,
+     "var_mois_pct": 3.13
+    },
+    {
+     "nom": "ExxonMobil",
+     "ticker": "XOM",
+     "dernier": 154.31,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.78,
+     "var_semaine_pct": 1.16,
+     "var_mois_pct": -3.9
+    },
+    {
+     "nom": "UnitedHealth",
+     "ticker": "UNH",
+     "dernier": 347.28,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": -0.54,
+     "var_semaine_pct": 1.64,
+     "var_mois_pct": -0.75
+    },
+    {
+     "nom": "Mastercard",
+     "ticker": "MA",
+     "dernier": 654.8,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.4,
+     "var_semaine_pct": -0.99,
+     "var_mois_pct": 1.78
+    },
+    {
+     "nom": "Costco",
+     "ticker": "COST",
+     "dernier": 1041.02,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.09,
+     "var_semaine_pct": -0.75,
+     "var_mois_pct": -5.07
+    },
+    {
+     "nom": "Walmart",
+     "ticker": "WMT",
+     "dernier": 121.78,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.38,
+     "var_semaine_pct": -1.92,
+     "var_mois_pct": -4.38
+    },
+    {
+     "nom": "Netflix",
+     "ticker": "NFLX",
+     "dernier": 61.53,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.74,
+     "var_semaine_pct": -0.58,
+     "var_mois_pct": 2.86
+    },
+    {
+     "nom": "Oracle",
+     "ticker": "ORCL",
+     "dernier": 120.46,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.37,
+     "var_semaine_pct": 23.96,
+     "var_mois_pct": 5.77
+    },
+    {
+     "nom": "Johnson & Johnson",
+     "ticker": "JNJ",
+     "dernier": 254.11,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.47,
+     "var_semaine_pct": -1.69,
+     "var_mois_pct": -6.82
+    },
+    {
+     "nom": "Procter & Gamble",
+     "ticker": "PG",
+     "dernier": 174.28,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.38,
+     "var_semaine_pct": 0.7,
+     "var_mois_pct": 2.34
+    },
+    {
+     "nom": "Home Depot",
+     "ticker": "HD",
+     "dernier": 332.2,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.63,
+     "var_semaine_pct": -3.99,
+     "var_mois_pct": -1.61
+    },
+    {
+     "nom": "Bank of America",
+     "ticker": "BAC",
+     "dernier": 46.56,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.98,
+     "var_semaine_pct": 2.71,
+     "var_mois_pct": -4.8
+    },
+    {
+     "nom": "AbbVie",
+     "ticker": "ABBV",
+     "dernier": 285.17,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.1,
+     "var_semaine_pct": -1.93,
+     "var_mois_pct": -0.29
+    },
+    {
+     "nom": "Palantir",
+     "ticker": "PLTR",
+     "dernier": 204.26,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 4.86,
+     "var_semaine_pct": 13.59,
+     "var_mois_pct": 30.38
+    },
+    {
+     "nom": "AMD",
+     "ticker": "AMD",
+     "dernier": 512.84,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.12,
+     "var_semaine_pct": 22.02,
+     "var_mois_pct": -3.26
+    },
+    {
+     "nom": "Salesforce",
+     "ticker": "CRM",
+     "dernier": 157.66,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": -0.99,
+     "var_semaine_pct": -4.19,
+     "var_mois_pct": -17.2
+    },
+    {
+     "nom": "Coca-Cola",
+     "ticker": "KO",
+     "dernier": 93.38,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 0.64,
+     "var_semaine_pct": -0.85,
+     "var_mois_pct": -4.8
+    },
+    {
+     "nom": "Chevron",
+     "ticker": "CVX",
+     "dernier": 200.57,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 1.95,
+     "var_semaine_pct": 1.06,
+     "var_mois_pct": -2.58
+    },
+    {
+     "nom": "GE Aerospace",
+     "ticker": "GE",
+     "dernier": 339.44,
+     "date_derniere_seance": "2026-12-18",
+     "var_jour_pct": 2.29,
+     "var_semaine_pct": -1.95,
+     "var_mois_pct": 3.46
+    }
+   ],
+   "tickers_invalides": []
   }
  },
  "matieres_premieres": {
@@ -1535,8 +2551,18 @@
     "No": 99.8
    },
    "variation_24h_pts": 0.0,
-   "volume_24h_usd": 128630,
+   "volume_24h_usd": 128316,
    "echeance": "2027-01-01T05:00:00Z"
+  },
+  {
+   "question": "Will Satoshi move any Bitcoin in 2026?",
+   "probabilites": {
+    "Yes": 1.3,
+    "No": 98.7
+   },
+   "variation_24h_pts": -0.1,
+   "volume_24h_usd": 103556,
+   "echeance": "2027-01-01T04:59:00Z"
   },
   {
    "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
@@ -1545,38 +2571,8 @@
     "No": 99.6
    },
    "variation_24h_pts": 0.1,
-   "volume_24h_usd": 126369,
+   "volume_24h_usd": 102606,
    "echeance": "2027-01-28T04:59:00Z"
-  },
-  {
-   "question": "Will Bitcoin reach $47,500 in December?",
-   "probabilites": {
-    "Yes": 88.4,
-    "No": 11.6
-   },
-   "variation_24h_pts": 0.7,
-   "volume_24h_usd": 108077,
-   "echeance": "2027-01-01T05:00:00Z"
-  },
-  {
-   "question": "Will Satoshi move any Bitcoin in 2026?",
-   "probabilites": {
-    "Yes": 1.2,
-    "No": 98.8
-   },
-   "variation_24h_pts": -0.1,
-   "volume_24h_usd": 99703,
-   "echeance": "2027-01-01T04:59:00Z"
-  },
-  {
-   "question": "Will Bitcoin reach $50,000 December 14-20?",
-   "probabilites": {
-    "Yes": 2.5,
-    "No": 97.5
-   },
-   "variation_24h_pts": -4.6,
-   "volume_24h_usd": 91670,
-   "echeance": "2026-12-21T05:00:00Z"
   },
   {
    "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
@@ -1584,9 +2580,19 @@
     "Yes": 5.9,
     "No": 94.2
    },
-   "variation_24h_pts": -0.6,
-   "volume_24h_usd": 91597,
+   "variation_24h_pts": 0.0,
+   "volume_24h_usd": 91584,
    "echeance": "2027-01-01T05:00:00Z"
+  },
+  {
+   "question": "Will Bitcoin reach $50,000 December 14-20?",
+   "probabilites": {
+    "Yes": 2.9,
+    "No": 97.0
+   },
+   "variation_24h_pts": -5.9,
+   "volume_24h_usd": 91108,
+   "echeance": "2026-12-21T05:00:00Z"
   },
   {
    "question": "Will Bitcoin dip to $42,000 December 14-20?",
@@ -1594,18 +2600,28 @@
     "Yes": 0.5,
     "No": 99.5
    },
-   "variation_24h_pts": -2.2,
-   "volume_24h_usd": 83234,
+   "variation_24h_pts": -1.9,
+   "volume_24h_usd": 88428,
    "echeance": "2026-12-21T05:00:00Z"
   },
   {
    "question": "Will Bitcoin reach $48,000 December 14-20?",
    "probabilites": {
-    "Yes": 27.0,
-    "No": 73.0
+    "Yes": 32.0,
+    "No": 68.0
    },
-   "variation_24h_pts": -14.5,
-   "volume_24h_usd": 74186,
+   "variation_24h_pts": -14.0,
+   "volume_24h_usd": 74607,
+   "echeance": "2026-12-21T05:00:00Z"
+  },
+  {
+   "question": "Will Bitcoin dip to $44,000 December 14-20?",
+   "probabilites": {
+    "Yes": 3.2,
+    "No": 96.8
+   },
+   "variation_24h_pts": -7.2,
+   "volume_24h_usd": 73451,
    "echeance": "2026-12-21T05:00:00Z"
   }
  ],
