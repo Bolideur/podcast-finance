@@ -26,6 +26,12 @@ Ouvre chaque page avec `browse(url)`, puis lis-la avec `browser_find` (pas de `b
 - Si `browse` renvoie `blocked` ou `challenge_failed`, passe à la suite sans insister.
 - Un chiffre lu sur ces pages peut être cité : dis d'où il vient.
 
+## 2c. Vues institutionnelles
+- Lis `context/vues_institutionnelles.md` (BlackRock 2027). Sers-t'en pour mettre un mouvement en perspective
+  (« ça va dans le sens de BlackRock, qui… » ou « à rebours de… »), au plus deux fois par épisode, sans tout réciter.
+- Le lundi : cherche le dernier « Weekly Commentary » de BlackRock (recherche web ou navigateur). Si une vue a changé,
+  mets à jour le fichier (date et source) et parle du changement à l'antenne.
+
 ## 3. Écrire `data/script.txt`
 Texte brut en français, lu par deux voix de synthèse. Pas de Markdown, pas de listes, pas d'emoji, pas de titres.
 
@@ -68,7 +74,7 @@ Règles :
 ## 4. Publier
 ```bash
 python -m podcast.publish
-git add docs data
+git add docs data context
 git commit -m "épisode du $(date +%F)"
 git push origin HEAD:main
 ```
