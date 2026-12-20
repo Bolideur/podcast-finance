@@ -16,12 +16,16 @@ Contenu, dans cet ordre :
    - Futures : funding rate, open interest, base/premium, liquidations si dispo.
    - Range attendu du jour et de la semaine (volatilité réalisée, ATR, DVOL Deribit).
    - Actus crypto marquantes (RSS).
-2. **Polymarket** : probabilités des marchés pertinents (prix BTC, Fed/BCE, macro) et variation 24h.
-3. **Bourses US** : S&P 500, Nasdaq 100, VIX. À 11h Wall Street est fermée : clôture de la veille + futures (ES, NQ).
+2. **ETH** : prix, variations, localisation du prix, funding/OI, range jour/semaine (version plus courte que le BTC).
+3. **Matières premières** : or, argent, cuivre, pétrole (Brent, WTI), gaz naturel, céréales (blé, maïs, soja).
+   Version française/européenne quand elle existe : prix en euros (conversion EUR/USD), Brent, et blé/maïs/colza Euronext (MATIF)
+   si une source gratuite fiable est trouvée, sinon CBOT converti en €/t. Range jour/semaine pour or, Brent, blé.
+4. **Polymarket** : probabilités des marchés pertinents (prix BTC, Fed/BCE, macro) et variation 24h.
+5. **Bourses US** : S&P 500, Nasdaq 100, VIX. À 11h Wall Street est fermée : clôture de la veille + futures (ES, NQ).
    Range jour/semaine.
-4. **Bourses Europe** : CAC 40, DAX, Euro Stoxx 50 (séance en cours à 11h). Range jour/semaine.
-5. **Agenda** : événements macro du jour/semaine si dispo.
-6. **Bilan des ranges** : comparaison des ranges annoncés la veille avec le réel.
+6. **Bourses Europe** : CAC 40, DAX, Euro Stoxx 50 (séance en cours à 11h). Range jour/semaine.
+7. **Agenda** : événements macro du jour/semaine si dispo.
+8. **Bilan des ranges** : comparaison des ranges annoncés la veille avec le réel.
 
 Règles éditoriales :
 - Durée **variable** selon la quantité d'infos pertinentes : court si marché calme, ~20 min max si chargé.
@@ -32,7 +36,7 @@ Règles éditoriales :
 - Un nouvel épisode apparaît dans l'appli podcast chaque jour avant 11h00 Paris, sans action manuelle.
 - Le MP3 se lit en voiture (Android Auto / CarPlay) avec titre et date.
 - Chaque chiffre cité vient des données récupérées le jour même (pas inventé par le LLM).
-- Les ranges jour/semaine sont annoncés pour BTC, S&P 500, Nasdaq 100, CAC 40, DAX.
+- Les ranges jour/semaine sont annoncés pour BTC, ETH, S&P 500, Nasdaq 100, CAC 40, DAX, or, Brent, blé.
 - Si une source de données tombe, l'épisode sort quand même et le dit.
 - Coût de fonctionnement < 1 €/jour.
 

@@ -1,6 +1,6 @@
 # Podcast finance quotidien — plan d'implémentation V0
 
-**But :** générer chaque jour avant 11h00 (Paris) un épisode audio français sur le BTC, Polymarket et les bourses US/Europe, publié dans un flux podcast RSS.
+**But :** générer chaque jour avant 11h00 (Paris) un épisode audio français sur le BTC, l'ETH, les matières premières, Polymarket et les bourses US/Europe, publié dans un flux podcast RSS.
 
 **Architecture :** un script Python lancé par GitHub Actions. Il collecte les données (une fonction par source), calcule les ranges, fait rédiger le script parlé par Claude, le lit avec `edge-tts`, puis régénère `feed.xml`. Les MP3 et le flux sont servis par GitHub Pages depuis `docs/`.
 
@@ -25,7 +25,8 @@
 ## Arborescence
 ```
 podcast/
-  crypto.py       # BTC spot + futures (OKX, Deribit)
+  crypto.py       # BTC/ETH spot + futures (OKX, Deribit)
+  commodities.py  # or, pétrole, céréales (+ €)
   markets.py      # indices via yfinance
   polymarket.py   # API Gamma
   news.py         # flux RSS
@@ -52,8 +53,8 @@ requirements.txt
 - `check_ranges(previous: dict, actual_high: float, actual_low: float) -> str` : `"dans le range"`, `"cassé à la hausse"`, `"cassé à la baisse"`.
 - **Vérif :** tests sur un DataFrame synthétique (ATR connu), et les trois cas de `check_ranges`.
 
-### 2. BTC — `podcast/crypto.py`
-- `get_btc() -> dict | None` : prix, variation 24h/7j, plus haut/bas 30j, MM50/MM200, funding et open interest (OKX public), DVOL (Deribit public), historique quotidien 200j pour `compute_ranges`.
+### 2. BTC et ETH — `podcast/crypto.py`
+- `get_crypto(asset: str) -> dict | None` avec `asset` dans `{"BTC", "ETH"}` : prix, variation 24h/7j, plus haut/bas 30j, MM50/MM200, funding et open interest (OKX public), DVOL (Deribit public), historique quotidien 200j pour `compute_ranges`.
 - Chaque sous-appel en échec met sa clé à `None` sans lever d'exception.
 - **Vérif :** test avec réponses HTTP simulées (dont une 451/timeout) ; un appel réel lancé à la main depuis le runner GitHub (`workflow_dispatch`) pour confirmer que les API répondent depuis les US.
 
@@ -61,6 +62,12 @@ requirements.txt
 - `get_markets() -> dict` pour `^GSPC`, `^NDX`, `^VIX`, `ES=F`, `NQ=F`, `^FCHI`, `^GDAXI`, `^STOXX50E` : dernier cours, variation vs clôture précédente, date de la dernière séance, ranges (tâche 1).
 - Si la dernière séance n'est pas aujourd'hui, `"seance_du_jour": False` (le script dira « clôture de vendredi »).
 - **Vérif :** test avec données `yfinance` simulées un samedi ; test avec un ticker vide.
+
+### 3b. Matières premières — `podcast/commodities.py`
+- `get_commodities() -> dict` pour `GC=F`, `SI=F`, `HG=F`, `BZ=F`, `CL=F`, `NG=F`, `ZW=F`, `ZC=F`, `ZS=F` (via `markets.py`), avec prix en € via `EURUSD=X` ; céréales aussi en €/t.
+- Euronext MATIF (blé `EBM`, maïs `EMA`, colza `ECO`) : tester une source gratuite ; si aucune n'est fiable, ne garder que CBOT converti et le noter dans `CLAUDE.md`.
+- Ranges jour/semaine pour or, Brent, blé.
+- **Vérif :** test de conversion €/t (boisseau de blé = 27,2155 kg) ; test avec un ticker vide.
 
 ### 4. Polymarket et actus — `podcast/polymarket.py`, `podcast/news.py`
 - `get_polymarket(keywords: list[str]) -> list[dict]` : marchés actifs dont le titre contient un mot-clé (`bitcoin`, `fed`, `ecb`, `recession`, `inflation`), probabilité et variation 24h, top 8 par volume.
