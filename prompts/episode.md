@@ -10,10 +10,27 @@ python -m podcast.collect
 Si `docs/episodes/<date du jour>.mp3` existe déjà, arrête-toi : l'épisode est déjà publié.
 
 ## 2. Lire
-- `data/today.json` : **seule source autorisée pour les chiffres** (prix, variations, ranges, probabilités).
+- `data/today.json` : **source des chiffres** (prix, variations, ranges, probabilités), avec les compléments de l'étape 2b.
   La clé `erreurs` liste les sources en panne : dis-le en une phrase à l'antenne, sans inventer les chiffres manquants.
 - Le script de l'épisode précédent : le fichier `docs/episodes/*.txt` le plus récent.
 - Tu peux compléter les actus (`actus`) par une recherche web sur les dernières 24 h. Ne reprends que des faits datés et sourcés.
+
+## 2b. Compléments via le navigateur (outils `mcp__PlaywrightMCP__*`)
+Si ces outils ne sont pas disponibles, saute cette étape sans le mentionner à l'antenne.
+Ouvre chaque page avec `browse(url)`, puis lis-la avec `browser_find` (pas de `browser_snapshot` complet). Au plus 15 pages.
+- **Toujours, céréales Euronext (MATIF)** : blé `https://live.euronext.com/fr/product/commodities-futures/EBM-DPAR`,
+  maïs `…/EMA-DPAR`, colza `…/ECO-DPAR`. `browser_find` avec la regex `/20(26|27|28)/` : la 1re ligne du tableau
+  « Cours » donne l'échéance la plus proche, son « Dernier » (en €/t) et sa variation « +/- ». Annonce-les comme cours Euronext, avec la date du tableau.
+- **Si `erreurs` signale une source en panne ou si `actus` a moins de 15 titres** : lis les titres du jour sur
+  `https://www.lesechos.fr/finance-marches`, `https://www.boursorama.com/bourse/actualites/` et `https://www.cnbc.com/markets/`.
+- Si `browse` renvoie `blocked` ou `challenge_failed`, passe à la suite sans insister.
+- Un chiffre lu sur ces pages peut être cité : dis d'où il vient.
+
+## 2c. Vues institutionnelles
+- Lis `context/vues_institutionnelles.md` (BlackRock 2027). Sers-t'en pour mettre un mouvement en perspective
+  (« ça va dans le sens de BlackRock, qui… » ou « à rebours de… »), au plus deux fois par épisode, sans tout réciter.
+- Le lundi : cherche le dernier « Weekly Commentary » de BlackRock (recherche web ou navigateur). Si une vue a changé,
+  mets à jour le fichier (date et source) et parle du changement à l'antenne.
 
 ## 3. Écrire `data/script.txt`
 Texte brut en français, lu par deux voix de synthèse. Pas de Markdown, pas de listes, pas d'emoji, pas de titres.
@@ -57,7 +74,7 @@ Règles :
 ## 4. Publier
 ```bash
 python -m podcast.publish
-git add docs data
+git add docs data context
 git commit -m "épisode du $(date +%F)"
 git push origin HEAD:main
 ```
