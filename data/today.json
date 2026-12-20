@@ -1,14 +1,14 @@
 {
  "date": "2026-12-20",
- "genere_a": "2026-12-20T17:55+01:00",
+ "genere_a": "2026-12-20T19:07+01:00",
  "BTC": {
-  "prix": 46663.8,
-  "var_24h_pct": -0.8,
-  "var_7j_pct": -1.91,
+  "prix": 46718.0,
+  "var_24h_pct": -0.69,
+  "var_7j_pct": -1.79,
   "haut_30j": 64520.3,
   "bas_30j": 40702.6,
-  "mm50": 59605.32,
-  "mm200": 68811.63,
+  "mm50": 59606.41,
+  "mm200": 68811.9,
   "seances_recentes": {
    "2026-12-18": [
     46178.2,
@@ -25,31 +25,31 @@
   },
   "ranges": {
    "day": [
-    44239.8571,
-    49087.7429
+    44294.0571,
+    49141.9429
    ],
    "week": [
-    40250.65,
-    53076.95
+    40304.85,
+    53131.15
    ],
    "atr14": 2423.9429
   },
-  "funding_8h_pct": 0.0047,
-  "open_interest": 30806.45980000009,
-  "dvol": 69.85,
+  "funding_8h_pct": 0.0049,
+  "open_interest": 30879.644700000103,
+  "dvol": 71.71,
   "range_implicite_jour": [
-   44957.72,
-   48369.88
+   44964.45,
+   48471.55
   ]
  },
  "ETH": {
-  "prix": 1541.13,
-  "var_24h_pct": -1.41,
-  "var_7j_pct": 4.9,
+  "prix": 1544.19,
+  "var_24h_pct": -1.22,
+  "var_7j_pct": 5.11,
   "haut_30j": 1843.93,
   "bas_30j": 1240.01,
-  "mm50": 1737.68,
-  "mm200": 2038.2,
+  "mm50": 1737.75,
+  "mm200": 2038.22,
   "seances_recentes": {
    "2026-12-18": [
     1537.63,
@@ -66,21 +66,21 @@
   },
   "ranges": {
    "day": [
-    1450.855,
-    1631.405
+    1453.915,
+    1634.465
    ],
    "week": [
-    1302.2848,
-    1779.9752
+    1305.3448,
+    1783.0352
    ],
    "atr14": 90.275
   },
-  "funding_8h_pct": 0.0025,
-  "open_interest": 701599.1260000014,
-  "dvol": 75.73,
+  "funding_8h_pct": 0.0028,
+  "open_interest": 700853.2030000011,
+  "dvol": 76.29,
   "range_implicite_jour": [
-   1480.04,
-   1602.22
+   1482.53,
+   1605.85
   ]
  },
  "indices": {
@@ -1525,67 +1525,18 @@
    }
   ],
   "tickers_invalides": [],
-  "rotations": [
-   "cybersécurité entre dans le top 5",
-   "cloud et data centers entre dans le top 5",
-   "défense européenne entre dans le top 5",
-   "Inde entre dans le top 5",
-   "banques européennes sort du top 5",
-   "tech européenne sort du top 5",
-   "automobile européenne sort du top 5",
-   "ressources de base européennes sort du top 5"
-  ]
+  "rotations": []
  },
  "polymarket": [
   {
-   "question": "Will the price of Bitcoin be above $48,000 on December 20?",
+   "question": "Will Bitcoin dip to $20,000 by December 31, 2026?",
    "probabilites": {
-    "Yes": 0.1,
-    "No": 100.0
+    "Yes": 0.2,
+    "No": 99.8
    },
-   "variation_24h_pts": -23.4,
-   "volume_24h_usd": 247264,
-   "echeance": "2026-12-20T17:00:00Z"
-  },
-  {
-   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-   "probabilites": {
-    "Yes": 84.5,
-    "No": 15.5
-   },
-   "variation_24h_pts": 2.0,
-   "volume_24h_usd": 143742,
-   "echeance": "2027-01-28T04:59:00Z"
-  },
-  {
-   "question": "Will Bitcoin reach $47,500 in December?",
-   "probabilites": {
-    "Yes": 88.0,
-    "No": 12.0
-   },
-   "variation_24h_pts": -5.9,
-   "volume_24h_usd": 139571,
+   "variation_24h_pts": 0.0,
+   "volume_24h_usd": 128630,
    "echeance": "2027-01-01T05:00:00Z"
-  },
-  {
-   "question": "Will the price of Bitcoin be above $46,000 on December 20?",
-   "probabilites": {
-    "Yes": 100.0,
-    "No": 0.1
-   },
-   "variation_24h_pts": 15.4,
-   "volume_24h_usd": 130672,
-   "echeance": "2026-12-20T17:00:00Z"
-  },
-  {
-   "question": "Will the price of Bitcoin be above $50,000 on December 20?",
-   "probabilites": {
-    "Yes": 0.1,
-    "No": 100.0
-   },
-   "variation_24h_pts": -3.5,
-   "volume_24h_usd": 130660,
-   "echeance": "2026-12-20T17:00:00Z"
   },
   {
    "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
@@ -1594,18 +1545,18 @@
     "No": 99.6
    },
    "variation_24h_pts": 0.1,
-   "volume_24h_usd": 128863,
+   "volume_24h_usd": 120369,
    "echeance": "2027-01-28T04:59:00Z"
   },
   {
-   "question": "Will the price of Bitcoin be above $44,000 on December 20?",
+   "question": "Will Bitcoin reach $47,500 in December?",
    "probabilites": {
-    "Yes": 100.0,
-    "No": 0.1
+    "Yes": 87.5,
+    "No": 12.6
    },
-   "variation_24h_pts": 1.8,
-   "volume_24h_usd": 97846,
-   "echeance": "2026-12-20T17:00:00Z"
+   "variation_24h_pts": -0.3,
+   "volume_24h_usd": 108101,
+   "echeance": "2027-01-01T05:00:00Z"
   },
   {
    "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
@@ -1613,12 +1564,58 @@
     "Yes": 5.9,
     "No": 94.2
    },
-   "variation_24h_pts": -0.2,
-   "volume_24h_usd": 96645,
+   "variation_24h_pts": -0.6,
+   "volume_24h_usd": 93205,
    "echeance": "2027-01-01T05:00:00Z"
+  },
+  {
+   "question": "Will Bitcoin reach $50,000 December 14-20?",
+   "probabilites": {
+    "Yes": 2.1,
+    "No": 98.0
+   },
+   "variation_24h_pts": -5.1,
+   "volume_24h_usd": 91702,
+   "echeance": "2026-12-21T05:00:00Z"
+  },
+  {
+   "question": "Will Bitcoin dip to $42,000 December 14-20?",
+   "probabilites": {
+    "Yes": 0.8,
+    "No": 99.2
+   },
+   "variation_24h_pts": -2.0,
+   "volume_24h_usd": 84370,
+   "echeance": "2026-12-21T05:00:00Z"
+  },
+  {
+   "question": "Will Bitcoin reach $48,000 December 14-20?",
+   "probabilites": {
+    "Yes": 26.5,
+    "No": 73.5
+   },
+   "variation_24h_pts": -15.0,
+   "volume_24h_usd": 78045,
+   "echeance": "2026-12-21T05:00:00Z"
+  },
+  {
+   "question": "Will Bitcoin dip to $44,000 December 14-20?",
+   "probabilites": {
+    "Yes": 4.5,
+    "No": 95.5
+   },
+   "variation_24h_pts": -7.0,
+   "volume_24h_usd": 71978,
+   "echeance": "2026-12-21T05:00:00Z"
   }
  ],
  "actus": [
+  {
+   "titre": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1797786300,
+   "resume": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
+  },
   {
    "titre": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "source": "MarketWatch.com - Top Stories",
@@ -1648,12 +1645,6 @@
    "source": "MarketWatch.com - Top Stories",
    "date_utc": 1797775200,
    "resume": "“I cannot get my head around spending.”"
-  },
-  {
-   "titre": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1797773400,
-   "resume": "“I’m referring to banks and other institutions being cyber attacked.”"
   },
   {
    "titre": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",

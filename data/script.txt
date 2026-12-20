@@ -1,10 +1,10 @@
 VIVIENNE : Bonjour Erwan ! On est le dimanche vingt décembre, c'est ton point marchés, et je suis avec Rémy.
 RÉMY : Salut Erwan.
 VIVIENNE : Alors Rémy, si tu devais résumer la situation en trois phrases ?
-RÉMY : Bon, un : le bitcoin fait du surplace autour de quarante-six mille sept cents dollars, toujours très loin de ses moyennes mobiles. Deux : Wall Street a fini la semaine en force, et la peur retombe nettement. Trois : le marché est maintenant presque sûr que la Fed va encore remonter ses taux en janvier.
-VIVIENNE : Et avec ça, un euro au plus bas de l'année face au dollar. On est dimanche, donc pas de séance actions aujourd'hui : pour les bourses, on parlera de la clôture de vendredi.
+RÉMY : Bon, un : le bitcoin fait du surplace autour de quarante-six mille sept cents dollars, toujours très loin de ses moyennes mobiles. Deux : Wall Street a fini la semaine en force, et la peur retombe nettement. Trois : le dollar écrase tout, et l'euro est au plus bas de l'année.
+VIVIENNE : Et une semaine de Noël raccourcie, avec l'inflation américaine mercredi. On est dimanche, donc pas de séance actions aujourd'hui : pour les bourses, on parlera de la clôture de vendredi.
 VIVIENNE : Allez, on commence par le bitcoin. Rémy, où on en est ?
-RÉMY : Le bitcoin se traite autour de quarante-six mille sept cents dollars. Moins zéro virgule huit pour cent sur vingt-quatre heures, et moins deux pour cent sur sept jours.
+RÉMY : Le bitcoin se traite autour de quarante-six mille sept cents dollars. Moins zéro virgule sept pour cent sur vingt-quatre heures, et moins deux pour cent sur sept jours.
 VIVIENNE : Donc pas grand-chose ce week-end, en fait.
 RÉMY : Non, c'est calme. Mais il faut regarder où on se situe. Sur trente jours, le plus haut est à soixante-quatre mille cinq cents dollars, et le plus bas à quarante mille sept cents. On est clairement dans le bas du couloir.
 VIVIENNE : Et les moyennes mobiles, elles disent quoi ?
@@ -20,7 +20,7 @@ RÉMY : Pas grand-chose non plus, et c'est intéressant. Le funding sur le perp�
 VIVIENNE : Ça veut dire quoi, concrètement ?
 RÉMY : Que les acheteurs à levier ne se bousculent pas. Mais personne ne parie massivement à la baisse non plus. L'open interest sur ce contrat est d'environ trente et un mille bitcoins. Un marché attentiste, en somme.
 VIVIENNE : Pourtant, on n'a pas l'impression que les options soient tranquilles.
-RÉMY : Non, justement. Le DVOL de Deribit, la volatilité implicite, est autour de soixante-dix. C'est élevé. Les options paient encore pour de gros mouvements, alors que le prix, lui, fait du surplace.
+RÉMY : Non, justement. Le DVOL de Deribit, la volatilité implicite, est autour de soixante-douze. C'est élevé. Les options paient encore pour de gros mouvements, alors que le prix, lui, fait du surplace.
 VIVIENNE : Bon, alors, le range. À quoi on peut s'attendre aujourd'hui ?
 RÉMY : D'après les options, le bitcoin devrait rester entre quarante-cinq mille et quarante-huit mille quatre cents dollars sur la journée. L'ATR, la volatilité réalisée, donne un peu plus large : de quarante-quatre mille deux cents à quarante-neuf mille cent.
 VIVIENNE : Et sur la semaine ?
@@ -28,14 +28,15 @@ RÉMY : De quarante mille trois cents à cinquante-trois mille cent dollars. Le 
 VIVIENNE : Et pour le contexte, qu'est-ce qui pèse comme ça sur le bitcoin ?
 RÉMY : Selon la presse crypto, il a perdu plus de vingt pour cent en décembre, et environ la moitié de sa valeur depuis le début de l'année. Le déclencheur récent, c'est la Réserve fédérale, qui a remonté ses taux d'un quart de point le neuf décembre.
 VIVIENNE : Des taux qui montent, un dollar fort… pas idéal pour un actif risqué.
+RÉMY : Et les gros investisseurs ne reviennent pas. Selon CryptoSlate, les ETF bitcoin au comptant ont enchaîné six séances de sorties jusqu'à jeudi, environ neuf cents millions de dollars sur la semaine.
 RÉMY : C'est ça. Et dans les actus de fond, un thème revient beaucoup : la menace quantique. Selon Reuters, Microsoft accélère sur le chiffrement post-quantique. Et côté Ethereum, on parle de portefeuilles résistants au quantique dès deux mille vingt-sept, sans avoir à déplacer ses fonds.
 VIVIENNE : Ce n'est pas ça qui fait le prix aujourd'hui, mais c'est un sujet qui monte.
 VIVIENNE : Justement, Ethereum. Rapidement, Rémy ?
-RÉMY : L'ether est à mille cinq cent quarante dollars. Moins un virgule quatre pour cent sur vingt-quatre heures, mais plus cinq pour cent sur la semaine.
+RÉMY : L'ether est à mille cinq cent quarante-cinq dollars. Moins un virgule deux pour cent sur vingt-quatre heures, mais plus cinq pour cent sur la semaine.
 VIVIENNE : Tiens, donc il a mieux tenu que le bitcoin sur sept jours.
 RÉMY : Oui, c'est la différence de la semaine. Mais la situation de fond est la même. Sur trente jours, il va de mille deux cent quarante à mille huit cent quarante dollars. Et il reste sous ses deux moyennes, la cinquante jours vers mille sept cent quarante, la deux cents jours vers deux mille quarante.
 VIVIENNE : Et le levier ?
-RÉMY : Funding encore plus faible que sur le bitcoin, quasiment neutre. Et une volatilité implicite un peu plus haute, vers soixante-seize.
+RÉMY : Funding encore plus faible que sur le bitcoin, quasiment neutre. Et selon CryptoSlate, les ETF ether ont, eux, retrouvé un peu d'entrées jeudi. Et une volatilité implicite un peu plus haute, vers soixante-seize.
 VIVIENNE : Le range ?
 RÉMY : Pour la journée, entre mille quatre cent quatre-vingts et mille six cents dollars selon les options. Sur la semaine, de mille trois cents à mille sept cent quatre-vingts.
 VIVIENNE : Allez, on quitte la crypto. Matières premières et commerce mondial. On commence par l'énergie ?
@@ -83,24 +84,23 @@ RÉMY : Une note de Bank of America, relayée par MarketWatch, la présente comm
 VIVIENNE : Et derrière ?
 RÉMY : Le cloud et les data centers, en avance de six points sur la semaine. Puis la défense européenne, avec treize points d'avance sur un mois. Ensuite la santé européenne, très forte sur trois mois.
 VIVIENNE : Et le cinquième ?
-RÉMY : L'Inde, avec quinze points d'avance sur trois mois, même si elle a cédé du terrain cette semaine. À noter, la cybersécurité, le cloud, la défense européenne et l'Inde sont toutes nouvelles dans le top cinq. Les banques européennes, la tech européenne et l'automobile européenne en sortent.
-VIVIENNE : Une vraie rotation, donc. Et en bas du classement ?
+RÉMY : L'Inde, avec quinze points d'avance sur trois mois, même si elle a cédé du terrain cette semaine. Pas de rotation dans le haut du classement depuis hier.
+VIVIENNE : Et en bas du classement ?
 RÉMY : Les banques régionales américaines, en retard de treize points sur un mois, avec des volumes presque deux fois supérieurs à la normale. Des taux qui montent, c'est une pression directe sur leurs bilans.
 VIVIENNE : Ensuite ?
 RÉMY : Les mines de cuivre, en retard de vingt-quatre points sur trois mois. Et tout en bas, les mineurs de bitcoin, qui décrochent de quarante-six points sur trois mois.
 VIVIENNE : Même s'ils ont rebondi cette semaine, je crois.
 RÉMY : Oui, de près de quatorze points. Mais ça ne change pas la tendance.
 VIVIENNE : On regarde ce que disent les parieurs. Polymarket, Rémy ?
-RÉMY : Le chiffre qui compte, c'est la Fed. Le marché donne quatre-vingt-quatre pour cent de chances à une nouvelle hausse d'un quart de point en janvier. C'est deux points de plus en vingt-quatre heures.
-VIVIENNE : Et une baisse ?
-RÉMY : Quasi impossible, moins d'un pour cent.
+RÉMY : D'abord la Fed. Une baisse de taux en janvier ? Le marché la juge quasi impossible, moins d'un pour cent de chances, et ça ne bouge pas sur vingt-quatre heures.
 VIVIENNE : Et sur le bitcoin ?
-RÉMY : Le marché voit à quatre-vingt-huit pour cent un passage par quarante-sept mille cinq cents dollars d'ici la fin décembre. C'est six points de moins qu'hier. Et un plongeon à trente-cinq mille avant la fin de l'année n'est coté qu'à six pour cent.
+RÉMY : Le marché voit à quatre-vingt-sept pour cent un passage par quarante-sept mille cinq cents dollars d'ici la fin décembre, quasiment stable. Un plongeon à trente-cinq mille avant la fin de l'année n'est coté qu'à six pour cent. Et pour cette semaine, qui se termine cette nuit, un passage à quarante-huit mille ne vaut plus que vingt-six pour cent, quinze points de moins qu'hier.
 VIVIENNE : Wall Street, maintenant. Clôture de vendredi dix-huit décembre.
 RÉMY : Belle séance. Le S&P cinq cents finit à sept mille trois cents points, plus un virgule cinq pour cent sur la journée, et plus trois virgule trois pour cent sur la semaine.
 VIVIENNE : Et le Nasdaq ?
 RÉMY : Encore mieux. Le Nasdaq cent finit vers vingt-sept mille huit cent trente points. Plus un virgule cinq pour cent vendredi, et presque six pour cent sur la semaine.
 VIVIENNE : Selon MarketWatch, les indices sont même sortis de la zone de correction.
+RÉMY : Et selon TheStreet, c'est la première fois depuis avril deux mille vingt-cinq que le S&P enchaîne trois séances à plus d'un pour cent. Le tout un jour d'échéance d'options record.
 RÉMY : Et le VIX, l'indice de la peur, perd quinze pour cent vendredi, à dix-sept virgule quatre. Sur la semaine, c'est moins vingt-cinq pour cent.
 VIVIENNE : Et les futures ?
 RÉMY : Ils ont fini au-dessus des indices : vers sept mille trois cent soixante-dix pour le S&P, vingt-huit mille cent vingt pour le Nasdaq.
@@ -117,11 +117,13 @@ RÉMY : Pour la prochaine séance, le CAC entre huit mille soixante et huit mill
 VIVIENNE : Et sur la semaine ?
 RÉMY : De sept mille neuf cent quarante à huit mille trois cent soixante-dix pour le CAC. De vingt-quatre mille sept cent cinquante-cinq à vingt-six mille cent soixante-quinze pour le DAX.
 VIVIENNE : Côté agenda, une semaine raccourcie par Noël.
-RÉMY : Oui, les marchés seront fermés vendredi vingt-cinq. Et selon Reuters, des chiffres d'inflation américains importants sont attendus cette semaine. Avec une Fed qui vient de monter et un marché qui parie sur une nouvelle hausse, ils pèseront sur le dollar, les taux… et donc sur le bitcoin.
-VIVIENNE : Pas de bilan des ranges aujourd'hui, Erwan : c'est notre premier épisode à deux voix, on n'a pas encore de veille à comparer. On le fera dès demain.
+RÉMY : Oui. Le gros rendez-vous, c'est mercredi vingt-trois : l'inflation PCE de novembre, la mesure préférée de la Fed, avec le PIB américain du troisième trimestre en version finale. Jeudi, les inscriptions au chômage, et Wall Street ferme plus tôt. Vendredi vingt-cinq, tout est fermé.
+VIVIENNE : Et ce PCE, il peut bouger quoi ?
+RÉMY : Le dollar, les taux… et donc le bitcoin. Avec une Fed qui vient de monter ses taux, un chiffre chaud relancerait la pression.
+VIVIENNE : Pas de bilan des ranges aujourd'hui, Erwan : on n'a pas encore d'épisode de la veille à comparer. On le fera dès demain.
 VIVIENNE : Alors, pour conclure, Rémy, tes trois choses à surveiller ?
 RÉMY : Un : le bitcoin face à quarante-sept mille quatre cents dollars en résistance, avec quarante-trois mille huit cents en support. Deux : l'euro, au plus bas de l'année, et le taux américain à dix ans, tout près des cinq pour cent.
 VIVIENNE : Et trois ?
-RÉMY : Les chiffres d'inflation américains de la semaine. Ils diront si le pari d'une hausse de la Fed en janvier se confirme.
+RÉMY : L'inflation PCE de mercredi. Elle dira si la Fed a encore de la marge pour serrer la vis en janvier.
 VIVIENNE : Merci Rémy. Et toi Erwan, bonne route, et à demain !
 RÉMY : À demain !
