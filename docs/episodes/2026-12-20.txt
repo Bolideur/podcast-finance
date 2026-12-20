@@ -55,7 +55,7 @@ RÉMY : De quatre-vingt-quatre et demi à quatre-vingt-onze dollars pour la proc
 VIVIENNE : Les refuges, maintenant. Avec tout ce stress, l'or doit s'envoler, non ?
 RÉMY : Eh bien non, et c'est le paradoxe du moment. L'or finit vendredi vers trois mille six cent quatre-vingts dollars l'once, soit trois mille quatre cent cinquante euros. Moins un virgule cinq pour cent sur la séance.
 VIVIENNE : Et par rapport à son sommet de l'année ?
-RÉMY : Très loin. Le plus haut sur un an est vers cinq mille cinq cent quatre-vingt-dix dollars. Quand les taux montent et que le dollar se renforce, l'or souffre, tout simplement. L'argent, à quarante-trois dollars, n'est d'ailleurs pas loin de son plus bas sur un an.
+RÉMY : Très loin. Le plus haut sur un an est vers cinq mille cinq cent quatre-vingt-dix dollars. Quand les taux montent et que le dollar se renforce, l'or souffre, tout simplement. BlackRock le relève d'ailleurs dans ses perspectives deux mille vingt-sept : l'or et le bitcoin n'ont pas joué leur rôle de protection quand les actifs risqués ont été vendus. L'argent, à quarante-trois dollars, n'est d'ailleurs pas loin de son plus bas sur un an.
 VIVIENNE : Le range de l'or ?
 RÉMY : De trois mille cinq cent soixante-dix à trois mille sept cent quatre-vingt-dix dollars pour la prochaine séance. De trois mille quatre cent quarante à trois mille neuf cent vingt sur la semaine.
 VIVIENNE : L'industrie, et donc la Chine.
@@ -66,6 +66,8 @@ VIVIENNE : Range du cuivre ?
 RÉMY : De cinq virgule trente-quatre à cinq virgule cinquante-sept dollars pour la prochaine séance. De cinq virgule dix-neuf à cinq virgule soixante et onze sur la semaine.
 VIVIENNE : L'alimentaire. Il se passe quelque chose ?
 RÉMY : Le blé de Chicago, converti, fait environ cent quatre-vingt-dix euros la tonne, plus trois pour cent sur la semaine. Le maïs est vers cent soixante-trois euros la tonne, lui aussi en hausse de trois pour cent.
+VIVIENNE : Et chez nous, sur Euronext ?
+RÉMY : À la clôture de vendredi, sur l'échéance de mars, le blé tendre était à deux cent trente-cinq euros et demi la tonne, et le maïs à deux cent soixante-six euros. Le colza, échéance février, à cinq cent dix-neuf euros et demi. Ce sont les cours affichés par Euronext.
 VIVIENNE : Et le range du blé ?
 RÉMY : De cent quatre-vingt-six à cent quatre-vingt-treize euros la tonne pour la prochaine séance. De cent quatre-vingt-deux à cent quatre-vingt-dix-sept sur la semaine.
 VIVIENNE : Le vrai mouvement, en fait, c'est le riz, non ?
@@ -111,7 +113,7 @@ RÉMY : De sept mille trente à sept mille cinq cent soixante-dix pour le S&P. D
 VIVIENNE : L'Europe, alors. Elle a suivi ?
 RÉMY : Vendredi, oui. Le CAC quarante finit à huit mille cent cinquante points, plus un pour cent. Le DAX à vingt-cinq mille quatre cent soixante-cinq, plus un virgule un pour cent. Et l'Euro Stoxx cinquante à six mille cent vingt.
 VIVIENNE : Mais sur la semaine ?
-RÉMY : C'est là que ça coince. Le CAC perd près d'un pour cent sur la semaine, et le DAX ne gagne que zéro virgule six. L'Europe a beaucoup moins profité du rebond que Wall Street.
+RÉMY : C'est là que ça coince. Le CAC perd près d'un pour cent sur la semaine, et le DAX ne gagne que zéro virgule six. L'Europe a beaucoup moins profité du rebond que Wall Street. Ça va dans le sens de BlackRock, qui, pour deux mille vingt-sept, préfère les actions américaines.
 VIVIENNE : Les ranges européens ?
 RÉMY : Pour la prochaine séance, le CAC entre huit mille soixante et huit mille deux cent cinquante. Le DAX entre vingt-cinq mille cent cinquante et vingt-cinq mille sept cent quatre-vingts.
 VIVIENNE : Et sur la semaine ?
