@@ -78,6 +78,44 @@ def test_synthesize_uses_each_voice(tmp_path, monkeypatch):
         return b"\xff" * 10
 
     monkeypatch.setattr(tts, "_speak", speak)
+    monkeypatch.setattr(tts.requests, "post", lambda *a, **k: GoogleResp(fail=True))
     tts.synthesize("VIVIENNE : Bonjour.\nREMY : Salut.", tmp_path / "a.mp3")
     assert calls == [tts.VOICES["VIVIENNE"], tts.VOICES["RÉMY"]]
     assert (tmp_path / "a.mp3").read_bytes() == b"\xff" * 20
+
+
+class GoogleResp:
+    def __init__(self, fail=False):
+        self.fail = fail
+
+    def raise_for_status(self):
+        if self.fail:
+            raise RuntimeError("403 API key not valid")
+
+    def json(self):
+        import base64
+        return {"audioContent": base64.b64encode(b"GG").decode()}
+
+
+def test_synthesize_google_chirp(tmp_path, monkeypatch):
+    sent = []
+    def post(url, json, headers, timeout):
+        sent.append(json["voice"]["name"])
+        assert len(json["input"]["text"].encode()) <= 5000
+        return GoogleResp()
+    monkeypatch.setattr(tts.requests, "post", post)
+    tts.synthesize("VIVIENNE : Bonjour.\nRÉMY : " + "Phrase longue. " * 400, tmp_path / "a.mp3")
+    assert sent[0] == tts.GOOGLE_VOICES["VIVIENNE"]
+    assert set(sent[1:]) == {tts.GOOGLE_VOICES["RÉMY"]} and len(sent) > 2
+    assert (tmp_path / "a.mp3").read_bytes() == b"GG" * len(sent)
+
+
+def test_synthesize_falls_back_to_edge(tmp_path, monkeypatch):
+    monkeypatch.setattr(tts.requests, "post", lambda *a, **k: GoogleResp(fail=True))
+
+    async def speak(chunk, voice):
+        return b"EE"
+
+    monkeypatch.setattr(tts, "_speak", speak)
+    tts.synthesize("VIVIENNE : Bonjour.\nRÉMY : Salut.", tmp_path / "a.mp3")
+    assert (tmp_path / "a.mp3").read_bytes() == b"EEEE"

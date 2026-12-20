@@ -52,7 +52,7 @@ Règles éditoriales :
 - Chaque chiffre cité vient des données récupérées le jour même (pas inventé par le LLM).
 - Les ranges jour/semaine sont annoncés pour BTC, ETH, S&P 500, Nasdaq 100, CAC 40, DAX, or, Brent, cuivre, blé.
 - Si une source de données tombe, l'épisode sort quand même et le dit.
-- Coût de fonctionnement : 0 € en plus de l'abonnement Claude.
+- Coût de fonctionnement : 0 € en plus de l'abonnement Claude (voix dans le quota gratuit Google).
 
 ## Contraintes
 - Exécution : **tâche planifiée Claude Code** (cloud, abonnement Claude d'Erwan, aucune clé API payante).
@@ -64,7 +64,9 @@ Règles éditoriales :
   Binance et Bybit bloquent certaines IP (US) : prévoir OKX / Deribit / Coinbase / Kraken.
   Indices via Yahoo Finance (`yfinance`). Polymarket via l'API publique Gamma. Actus via RSS.
 - Rédaction : la session Claude elle-même (pas d'appel API). Elle peut compléter les actus RSS par une recherche web.
-- Voix : `edge-tts`, voix françaises gratuites `fr-FR-VivienneMultilingualNeural` et `fr-FR-RemyMultilingualNeural`.
+- Voix : Google Cloud Text-to-Speech Chirp 3 HD (`fr-FR-Chirp3-HD-Aoede` pour Vivienne, `fr-FR-Chirp3-HD-Charon` pour Rémy), quota gratuit 1 M caractères/mois (~465 000 utilisés).
+  Clé en secret réseau de l'environnement (hôte `texttospeech.googleapis.com`, en-tête `X-Goog-Api-Key`). Repli automatique sur `edge-tts` si Google échoue.
+  Pas d'imitation de voix de personnes réelles.
 - Hébergement du flux et des MP3 : GitHub Pages sur repo **public** (choix d'Erwan). Aucun secret nécessaire.
 - Python 3.12+, minimum de dépendances.
 - Les épisodes de plus de 30 jours sont supprimés du flux et du repo (taille du repo).
