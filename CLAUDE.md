@@ -24,7 +24,7 @@ Contenu, dans cet ordre :
    - Alimentaire / mer Noire et climat : blé, maïs, soja, riz, sucre, café, cacao.
    - Fret et devises du commerce : Baltic Dry (via ETF `BDRY`), dollar index, EUR/USD, USD/CNY, taux US 10 ans.
    Version française/européenne : prix en euros (conversion EUR/USD), TTF et Brent comme références européennes,
-   blé/maïs/colza Euronext (MATIF) si une source gratuite fiable existe, sinon CBOT converti en €/tonne.
+   blé/maïs/colza Euronext (MATIF) lus sur live.euronext.com via le navigateur PlaywrightMCP, plus CBOT converti en €/tonne.
    Range jour/semaine pour or, Brent, cuivre, blé.
 4. **Marchés porteurs** : on suit un large univers de segments, pas seulement les 11 secteurs classiques, puis on ne parle que des plus pertinents du moment.
    - Secteurs classiques US et Europe (tech, santé, industrie, énergie, finance, consommation, matériaux, immobilier, services publics…).
@@ -63,7 +63,7 @@ Règles éditoriales :
 - Données : sources gratuites sans compte. L'environnement cloud doit autoriser leurs domaines (réseau).
   Binance et Bybit bloquent certaines IP (US) : prévoir OKX / Deribit / Coinbase / Kraken.
   Indices via Yahoo Finance (`yfinance`). Polymarket via l'API publique Gamma. Actus via RSS.
-- Rédaction : la session Claude elle-même (pas d'appel API). Elle peut compléter les actus RSS par une recherche web.
+- Rédaction : la session Claude elle-même (pas d'appel API). Elle complète par recherche web et par le navigateur PlaywrightMCP (MATIF, sources bloquées), voir `prompts/episode.md` étape 2b.
 - Voix : Google Cloud Text-to-Speech Chirp 3 HD (`fr-FR-Chirp3-HD-Aoede` pour Vivienne, `fr-FR-Chirp3-HD-Charon` pour Rémy), quota gratuit 1 M caractères/mois (~465 000 utilisés).
   Clé en secret réseau de l'environnement (hôte `texttospeech.googleapis.com`, en-tête `X-Goog-Api-Key`). Repli automatique sur `edge-tts` si Google échoue.
   Pas d'imitation de voix de personnes réelles.
