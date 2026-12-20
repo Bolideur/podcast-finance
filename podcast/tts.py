@@ -11,6 +11,8 @@ import edge_tts
 import edge_tts.network
 import requests
 
+from podcast.feed import mp3_duration
+
 log = logging.getLogger(__name__)
 
 # edge-tts ne fait confiance qu'à certifi : on ajoute le CA du proxy de l'environnement cloud s'il existe.
@@ -24,7 +26,6 @@ VOICES = {"VIVIENNE": "fr-FR-VivienneMultilingualNeural", "RÉMY": "fr-FR-RemyMu
 GOOGLE_URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
 GOOGLE_VOICES = {"VIVIENNE": "fr-FR-Chirp3-HD-Aoede", "RÉMY": "fr-FR-Chirp3-HD-Charon"}
 _SPEAKER = re.compile(r"^\s*(VIVIENNE|R[ÉE]MY)\s*:\s*(.*)$", re.IGNORECASE)
-BITRATE = 48_000  # format par défaut d'edge-tts : audio-24khz-48kbitrate-mono-mp3
 
 
 def split_text(text: str, max_chars: int = 3000) -> list[str]:
@@ -96,5 +97,4 @@ def synthesize(text: str, out_path: Path) -> float:
     if not audio:
         raise RuntimeError("aucun son généré")
     out_path.write_bytes(audio)
-    # shortcut: durée estimée au débit edge-tts (48 kb/s), fausse pour Google ; lire l'en-tête MP3 si l'appli l'affiche mal.
-    return len(audio) * 8 / BITRATE
+    return mp3_duration(out_path)

@@ -25,7 +25,31 @@ def prune(episodes_dir: Path, keep_days: int = 30, today: date | None = None) ->
             p.unlink()
 
 
-def build_feed(episodes_dir: Path, base_url: str, durations: dict[str, float] | None = None) -> str:
+# Débits MP3 couche III (kb/s) par index : MPEG-1, puis MPEG-2/2.5 (24 kHz pour Google et edge-tts).
+_KBPS = {
+    3: [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320],
+    2: [0, 8, 16, 24, 32, 40, 48, 56, 64, 80, 96, 112, 128, 144, 160],
+}
+
+
+def mp3_duration(path: Path) -> float:
+    """Durée d'un MP3 à débit constant : taille / débit lu dans l'en-tête de la première trame."""
+    data = path.read_bytes()
+    start = 0
+    if data[:3] == b"ID3":  # taille de l'étiquette ID3 en entiers « syncsafe » (7 bits par octet)
+        start = 10 + ((data[6] << 21) | (data[7] << 14) | (data[8] << 7) | data[9])
+    i = data.find(b"\xff", start)
+    while i != -1 and i + 2 < len(data):
+        b1, b2 = data[i + 1], data[i + 2]
+        if b1 & 0xE0 == 0xE0 and (b1 >> 1) & 0x3 == 1:  # synchro + couche III
+            kbps = _KBPS[3 if (b1 >> 3) & 0x3 == 3 else 2][b2 >> 4]
+            if kbps:
+                return (len(data) - start) * 8 / (kbps * 1000)
+        i = data.find(b"\xff", i + 1)
+    return len(data) * 8 / 48_000  # en-tête illisible : débit d'edge-tts par défaut
+
+
+def build_feed(episodes_dir: Path, base_url: str) -> str:
     ET.register_namespace("itunes", ITUNES)
     rss = ET.Element("rss", {"version": "2.0"})
     ch = ET.SubElement(rss, "channel")
@@ -46,6 +70,5 @@ def build_feed(episodes_dir: Path, base_url: str, durations: dict[str, float] | 
         ET.SubElement(item, "guid", {"isPermaLink": "false"}).text = f"podcast-finance-{d.isoformat()}"
         ET.SubElement(item, "pubDate").text = format_datetime(datetime.combine(d, time(11, 0), PARIS))
         ET.SubElement(item, "enclosure", {"url": f"{base_url}/episodes/{mp3.name}", "length": str(mp3.stat().st_size), "type": "audio/mpeg"})
-        secs = (durations or {}).get(mp3.name) or mp3.stat().st_size * 8 / 48_000
-        ET.SubElement(item, f"{{{ITUNES}}}duration").text = str(int(secs))
+        ET.SubElement(item, f"{{{ITUNES}}}duration").text = str(int(mp3_duration(mp3)))
     return '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(rss, encoding="unicode")

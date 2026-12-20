@@ -119,3 +119,19 @@ def test_synthesize_falls_back_to_edge(tmp_path, monkeypatch):
     monkeypatch.setattr(tts, "_speak", speak)
     tts.synthesize("VIVIENNE : Bonjour.\nRÉMY : Salut.", tmp_path / "a.mp3")
     assert (tmp_path / "a.mp3").read_bytes() == b"EEEE"
+
+
+def test_mp3_duration_reads_bitrate(tmp_path):
+    google = tmp_path / "g.mp3"
+    google.write_bytes(b"\xff\xf3\x44\xc4" + b"\x00" * 3996)  # MPEG-2 couche III, 32 kb/s : 4 000 octets = 1 s
+    assert feed.mp3_duration(google) == pytest.approx(1.0)
+    edge = tmp_path / "e.mp3"
+    edge.write_bytes(b"ID3\x03\x00\x00\x00\x00\x00\x0a" + b"\x00" * 10 + b"\xff\xf3\x64\xc4" + b"\x00" * 5996)  # 48 kb/s
+    assert feed.mp3_duration(edge) == pytest.approx(1.0)
+
+
+def test_real_episode_duration():
+    from pathlib import Path
+    mp3 = Path("docs/episodes/2026-12-20.mp3")
+    if mp3.exists():
+        assert 800 < feed.mp3_duration(mp3) < 900  # épisode Google du 20/12 : ~850 s
