@@ -2,6 +2,5 @@ requests
 pandas
 yfinance
 feedparser
-anthropic
 edge-tts
 pytest

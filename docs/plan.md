@@ -2,22 +2,22 @@
 
 **But :** générer chaque jour avant 11h00 (Paris) un épisode audio français sur le BTC, l'ETH, les matières premières, Polymarket et les bourses US/Europe, publié dans un flux podcast RSS.
 
-**Architecture :** un script Python lancé par GitHub Actions. Il collecte les données (une fonction par source), calcule les ranges, fait rédiger le script parlé par Claude, le lit avec `edge-tts`, puis régénère `feed.xml`. Les MP3 et le flux sont servis par GitHub Pages depuis `docs/`.
+**Architecture :** une tâche planifiée Claude Code (abonnement, pas d'API) ouvre chaque jour une session sur le repo. Python collecte les données dans `data/today.json` ; la session rédige le script en suivant `prompts/episode.md` ; Python le lit avec `edge-tts` et régénère `feed.xml`. Les MP3 et le flux sont servis par GitHub Pages depuis `docs/`.
 
-**Stack :** Python 3.12, `requests`, `yfinance`, `feedparser`, `anthropic`, `edge-tts`, `pytest`.
+**Stack :** Python 3.12, `requests`, `yfinance`, `feedparser`, `edge-tts`, `pytest`. Tâche planifiée Claude Code.
 
 **Specs :** `CLAUDE.md`.
 
 ## Contraintes globales
 - Heure cible : épisode publié avant 11:00 Europe/Paris, tous les jours (week-end : crypto + bilan, pas de séance actions).
-- Chaque chiffre du script vient des données collectées. Le prompt l'impose et passe les données en JSON.
+- Chaque chiffre du script vient de `data/today.json`. `prompts/episode.md` l'impose.
 - Une source en échec ne bloque pas l'épisode : la fonction renvoie `None`, le script le signale à l'oral.
-- Aucun secret dans le repo. `ANTHROPIC_API_KEY` en secret GitHub.
+- Aucune clé API payante. Aucun secret dans le repo.
 - Épisodes de plus de 30 jours supprimés.
 
 ## Points de vigilance (testés dans les tâches)
-1. Heure d'été/hiver : le garde-fou horaire doit marcher en CET et CEST (tâche 7).
-2. Source indisponible ou réponse vide : l'épisode sort quand même (tâches 2, 3, 4, 7).
+1. Heure d'été/hiver : gérée par `CRON_TZ=Europe/Paris` ; `publish` refuse de republier un épisode du jour déjà présent (tâche 7).
+2. Source indisponible ou réponse vide : l'épisode sort quand même (tâches 2, 3, 4, 5).
 3. Week-end / jour férié : pas de séance, ne pas inventer une variation du jour (tâche 3).
 4. Texte long pour `edge-tts` : découpage en morceaux, MP3 unique (tâche 6).
 5. Caractères spéciaux (`&`, `<`) dans les titres : RSS valide (tâche 7).
@@ -32,13 +32,13 @@ podcast/
   polymarket.py   # API Gamma
   news.py         # flux RSS
   ranges.py       # ranges jour/semaine
-  script.py       # prompt + appel Claude
   tts.py          # edge-tts -> MP3
   feed.py         # feed.xml + purge 30 jours
-  main.py         # orchestration + garde-fou horaire
+  collect.py      # toutes les sources -> data/today.json
+  publish.py      # data/script.txt -> MP3 + feed
+prompts/episode.md  # consignes de rédaction pour la session Claude
 tests/
 docs/             # GitHub Pages : feed.xml, episodes/*.mp3, episodes/*.txt
-.github/workflows/daily.yml
 requirements.txt
 ```
 
@@ -90,26 +90,27 @@ requirements.txt
 - `get_news(feeds: list[str], since_hours: int = 24) -> list[dict]` : titre, source, date, résumé court ; dédoublonnage par titre.
 - **Vérif :** tests sur JSON/XML d'exemple enregistrés dans `tests/fixtures/` ; flux injoignable -> liste vide.
 
-### 5. Script parlé — `podcast/script.py`
-- `write_script(data: dict, previous_script: str | None, today: date) -> str` : appelle Claude avec un prompt système fixe (ordre des rubriques du CLAUDE.md, ton radio, pas de conseil, durée selon l'actualité : 1 300 à 3 000 mots, pas de redite de `previous_script`).
-- **Vérif :** test avec client Claude simulé (le JSON des données est bien dans le message, le script précédent aussi) ; un essai réel relu à la main.
+### 5. Collecte et consignes — `podcast/collect.py`, `prompts/episode.md`
+- `collect(today: date) -> dict` : appelle toutes les sources, ajoute ranges, secteurs, bilan des ranges de la veille (`data/ranges_history.json`), écrit `data/today.json`. Une source en échec = clé `None` + entrée dans `"erreurs"`.
+- `prompts/episode.md` : ordre des rubriques du `CLAUDE.md`, ton radio, pas de conseil, chiffres uniquement depuis `data/today.json`, durée selon l'actu (1 300 à 3 000 mots), lire le script de la veille (`docs/episodes/*.txt` le plus récent) pour éviter les redites, actus complétables par recherche web, écrire dans `data/script.txt`.
+- **Vérif :** test `collect` avec toutes les sources simulées (dont une en échec) -> JSON complet ; essai réel : une session suit `prompts/episode.md` et produit un script relu à la main.
 
 ### 6. Voix — `podcast/tts.py`
 - `synthesize(text: str, out_path: Path, voice: str = "fr-FR-HenriNeural") -> float` (durée en secondes).
   Découpage par paragraphes en morceaux de moins de 3 000 caractères, concaténation en un MP3.
 - **Vérif :** test sur un texte de 10 000 caractères -> un seul fichier MP3 lisible ; écoute d'un extrait.
 
-### 7. Flux et orchestration — `podcast/feed.py`, `podcast/main.py`
+### 7. Flux et publication — `podcast/feed.py`, `podcast/publish.py`
 - `build_feed(episodes_dir: Path, base_url: str) -> str` : RSS 2.0 + balises iTunes, un `<item>` par MP3 (titre « Point marché du JJ/MM/AAAA », `enclosure` avec taille, `pubDate`). Échappe le XML.
 - `prune(episodes_dir: Path, keep_days: int = 30) -> None`.
-- `should_run(now_utc: datetime) -> bool` : vrai si l'heure Europe/Paris est 10h et qu'aucun épisode du jour n'existe.
-- `main()` : `should_run` -> collecte -> `write_script` -> `synthesize` -> sauvegarde `.mp3` + `.txt` -> `prune` -> `build_feed`.
-- **Vérif :** tests `should_run` en janvier et en juillet ; `build_feed` produit un XML valide avec un titre contenant `&` ; `main` de bout en bout avec tout simulé.
+- `publish(today: date) -> Path` : refuse si l'épisode du jour existe déjà ; lit `data/script.txt` -> `synthesize` -> `docs/episodes/AAAA-MM-JJ.mp3` + `.txt` -> `prune` -> `docs/feed.xml`.
+- **Vérif :** `build_feed` produit un XML valide avec un titre contenant `&` ; `publish` refuse un doublon ; `publish` de bout en bout avec TTS simulé.
 
-### 8. Automatisation — `.github/workflows/daily.yml`
-- Cron `40 8 * * *` et `40 9 * * *` + `workflow_dispatch`. Installe, lance `python -m podcast.main`, commit/push `docs/`.
-- Activer GitHub Pages sur `docs/`.
-- **Vérif :** lancement manuel -> épisode visible sur l'URL Pages ; `feed.xml` validé (podcast validator) ; abonnement dans l'appli podcast d'Erwan sur Android, lecture via Android Auto.
+### 8. Automatisation — tâche planifiée Claude Code
+- Vérifier que l'environnement cloud autorise les domaines des sources et d'`edge-tts` (`speech.platform.bing.com`).
+- Erwan passe le repo en public et active GitHub Pages sur `docs/` (branche `main`).
+- Créer la tâche planifiée : `CRON_TZ=Europe/Paris 5 10 * * *`, nouvelle session à chaque déclenchement, consigne : suivre `prompts/episode.md` puis pousser sur `main`.
+- **Vérif :** lancement manuel -> épisode visible sur l'URL Pages ; `feed.xml` validé ; abonnement dans l'appli podcast d'Erwan, lecture via Android Auto.
 
 ### 9. Rodage
 - Laisser tourner 3 jours, relire les scripts, ajuster le prompt.

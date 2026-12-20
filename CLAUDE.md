@@ -52,17 +52,20 @@ Règles éditoriales :
 - Chaque chiffre cité vient des données récupérées le jour même (pas inventé par le LLM).
 - Les ranges jour/semaine sont annoncés pour BTC, ETH, S&P 500, Nasdaq 100, CAC 40, DAX, or, Brent, cuivre, blé.
 - Si une source de données tombe, l'épisode sort quand même et le dit.
-- Coût de fonctionnement < 1 €/jour.
+- Coût de fonctionnement : 0 € en plus de l'abonnement Claude.
 
 ## Contraintes
-- Exécution : GitHub Actions (cron). Le cron est en UTC et peut avoir 10-20 min de retard :
-  deux déclenchements (08:40 et 09:40 UTC), le script ne génère que si l'heure de Paris est 10h (gère l'heure d'été).
-- Données : sources gratuites sans compte si possible. Les runners GitHub sont aux US :
-  Binance et Bybit bloquent les IP US, prévoir OKX / Deribit / Coinbase / Kraken.
+- Exécution : **tâche planifiée Claude Code** (cloud, abonnement Claude d'Erwan, aucune clé API payante).
+  Cron `CRON_TZ=Europe/Paris` vers 10h05, nouvelle session à chaque déclenchement, sur ce repo.
+  La session : 1) lance `python -m podcast.collect` (données -> `data/today.json`), 2) rédige elle-même le script parlé
+  en suivant `prompts/episode.md`, 3) lance `python -m podcast.publish` (voix + flux), 4) commit et push.
+  Consomme le quota de l'abonnement (une session par jour).
+- Données : sources gratuites sans compte. L'environnement cloud doit autoriser leurs domaines (réseau).
+  Binance et Bybit bloquent certaines IP (US) : prévoir OKX / Deribit / Coinbase / Kraken.
   Indices via Yahoo Finance (`yfinance`). Polymarket via l'API publique Gamma. Actus via RSS.
-- Rédaction : API Claude (clé `ANTHROPIC_API_KEY` en secret GitHub).
+- Rédaction : la session Claude elle-même (pas d'appel API). Elle peut compléter les actus RSS par une recherche web.
 - Voix : `edge-tts`, voix neuronale française gratuite.
-- Hébergement du flux et des MP3 : GitHub Pages sur repo **public** (choix d'Erwan). Aucun secret dans le code.
+- Hébergement du flux et des MP3 : GitHub Pages sur repo **public** (choix d'Erwan). Aucun secret nécessaire.
 - Python 3.12+, minimum de dépendances.
 - Les épisodes de plus de 30 jours sont supprimés du flux et du repo (taille du repo).
 
@@ -71,12 +74,14 @@ Règles éditoriales :
 - Alertes de prix, notifications, trading, conseils d'achat/vente.
 - Voix premium payante, musique/jingles.
 - Interface web, dashboard.
-- Données payantes ou nécessitant un compte (hors clé Claude).
+- Données payantes ou nécessitant un compte.
+- Clé API Anthropic payante.
 - Autre langue que le français.
 
 ## Commandes
 - Installer : `python -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt`
 - Vérifier (tests) : `pytest -q`
 - Réparer : relancer un test précis `pytest -q tests/test_x.py::test_nom`, lire le log du workflow (`Actions` sur GitHub)
-- Lancer un épisode en local (forcé, ignore l'heure) : `ANTHROPIC_API_KEY=... python -m podcast.main --force`
-- Build/publication : workflow `.github/workflows/daily.yml` (cron + lancement manuel), publie dans `docs/`
+- Collecter les données : `python -m podcast.collect` (écrit `data/today.json`)
+- Publier un épisode à partir de `data/script.txt` : `python -m podcast.publish`
+- Build/publication : tâche planifiée Claude Code quotidienne (voir `prompts/episode.md`), publie dans `docs/`
