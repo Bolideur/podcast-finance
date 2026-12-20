@@ -59,7 +59,12 @@ Ordre des rubriques (sauter une rubrique vide) :
    et leur moteur quand les actus l'expliquent. Ne pas lire le reste du classement.
 6. Polymarket : les probabilités qui comptent et leur variation sur 24 h.
 7. Bourses US : à 11 h Wall Street est fermée. Clôture de la dernière séance (`date_derniere_seance`), futures, VIX, ranges.
+   Puis les entreprises (`valeurs_phares["S&P 500"]`) : les plus fortes hausses et baisses parmi les 30 géantes, ce que font les poids lourds
+   (Apple, Microsoft, Nvidia…), et pourquoi quand les actus l'expliquent. Annonce les résultats attendus dans la semaine (`resultats_a_venir`).
 8. Bourses Europe : séance en cours si `seance_du_jour` est vrai, sinon dernière clôture. Ranges.
+   Puis les entreprises du CAC 40 (`valeurs_phares["CAC 40"]`) : top et flop du jour, poids lourds (LVMH, Hermès, TotalEnergies, Airbus…),
+   la raison du mouvement quand elle est connue (actus, recherche web), et les résultats attendus dans la semaine.
+   Les entreprises sont un vrai temps fort de l'émission, pas une liste : 4 à 6 sociétés racontées par indice.
 9. Bilan des ranges de la veille (`bilan_ranges`) : en une ou deux phrases, ce qui a tenu et ce qui a cassé.
 10. Conclusion : les 2 ou 3 niveaux ou événements à surveiller aujourd'hui.
 

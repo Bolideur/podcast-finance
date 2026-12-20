@@ -6,7 +6,7 @@ from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from podcast import commodities, crypto, markets, news, polymarket, sectors
+from podcast import commodities, crypto, markets, news, polymarket, sectors, stocks
 from podcast.ranges import check_ranges
 
 log = logging.getLogger(__name__)
@@ -72,6 +72,7 @@ def collect(today: date, data_dir: Path = DATA) -> dict:
         "BTC": _safe(errors, "BTC", crypto.get_crypto, "BTC"),
         "ETH": _safe(errors, "ETH", crypto.get_crypto, "ETH"),
         "indices": _safe(errors, "indices", markets.get_markets, today),
+        "valeurs_phares": _safe(errors, "valeurs phares", stocks.get_stocks, today),
         "matieres_premieres": _safe(errors, "matières premières", commodities.get_commodities, today),
         "marches_porteurs": _safe(errors, "marchés porteurs", _sectors),
         "polymarket": _safe(errors, "Polymarket", polymarket.get_polymarket),

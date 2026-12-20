@@ -36,8 +36,9 @@ Contenu, dans cet ordre :
    On annonce les plus forts, les plus faibles et les rotations depuis la veille, et on explique leur moteur (actu, politique, cycle) quand les actus le permettent.
 5. **Polymarket** : probabilités des marchés pertinents (prix BTC, Fed/BCE, macro) et variation 24h.
 6. **Bourses US** : S&P 500, Nasdaq 100, VIX. À 11h Wall Street est fermée : clôture de la veille + futures (ES, NQ).
-   Range jour/semaine.
+   Range jour/semaine. Entreprises : top/flop et poids lourds parmi les 30 plus grosses du S&P 500, résultats de la semaine.
 7. **Bourses Europe** : CAC 40, DAX, Euro Stoxx 50 (séance en cours à 11h). Range jour/semaine.
+   Entreprises : top/flop et poids lourds des 40 valeurs du CAC 40, résultats de la semaine.
 8. **Agenda** : événements macro du jour/semaine si dispo.
 9. **Bilan des ranges** : comparaison des ranges annoncés la veille avec le réel.
 

@@ -17,6 +17,7 @@ def patch_sources(monkeypatch, btc_fails=False):
     monkeypatch.setattr(c.markets, "get_markets", lambda today: {"CAC 40": summary("2026-12-20", 101, 99), "VIX": None})
     monkeypatch.setattr(c.commodities, "get_commodities", lambda today: {"refuges": {"or": summary("2026-12-20", 104, 94)}})
     monkeypatch.setattr(c, "_sectors", lambda: {"classement": [{"nom": "Japon"}], "tickers_invalides": []})
+    monkeypatch.setattr(c.stocks, "get_stocks", lambda today: {"CAC 40": {}})
     monkeypatch.setattr(c.polymarket, "get_polymarket", lambda: [])
     monkeypatch.setattr(c.news, "get_news", lambda: [{"titre": "x"}])
 
