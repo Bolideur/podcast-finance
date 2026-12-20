@@ -1,5 +1,6 @@
 """Synthèse vocale française gratuite avec edge-tts ; les morceaux MP3 sont concaténés en un seul fichier."""
 import asyncio
+import re
 import os
 from pathlib import Path
 
@@ -10,7 +11,10 @@ import edge_tts.network
 if os.environ.get("SSL_CERT_FILE"):
     edge_tts.network.SSL_CTX.load_verify_locations(os.environ["SSL_CERT_FILE"])
 
-VOICE = "fr-FR-HenriNeural"
+VOICE = "fr-FR-VivienneMultilingualNeural"
+# Script en dialogue : chaque réplique commence par « VIVIENNE : » ou « RÉMY : ».
+VOICES = {"VIVIENNE": "fr-FR-VivienneMultilingualNeural", "RÉMY": "fr-FR-RemyMultilingualNeural"}
+_SPEAKER = re.compile(r"^\s*(VIVIENNE|R[ÉE]MY)\s*:\s*(.*)$", re.IGNORECASE)
 BITRATE = 48_000  # format par défaut d'edge-tts : audio-24khz-48kbitrate-mono-mp3
 
 
@@ -34,6 +38,21 @@ def split_text(text: str, max_chars: int = 3000) -> list[str]:
     return chunks
 
 
+def parse_turns(text: str) -> list[tuple[str, str]]:
+    """[(voix, texte)] ; une ligne sans nom continue la réplique précédente ; sans aucun nom : une seule voix."""
+    turns: list[list[str]] = []
+    for line in text.splitlines():
+        m = _SPEAKER.match(line)
+        if m:
+            name = m.group(1).upper().replace("REMY", "RÉMY")
+            turns.append([VOICES[name], m.group(2).strip()])
+        elif line.strip():
+            if not turns:
+                turns.append([VOICE, ""])
+            turns[-1][1] = f"{turns[-1][1]}\n{line.strip()}".strip()
+    return [(v, t) for v, t in turns if t]
+
+
 async def _speak(chunk: str, voice: str) -> bytes:
     audio = b""
     async for msg in edge_tts.Communicate(chunk, voice).stream():
@@ -42,9 +61,11 @@ async def _speak(chunk: str, voice: str) -> bytes:
     return audio
 
 
-def synthesize(text: str, out_path: Path, voice: str = VOICE) -> float:
-    """Écrit le MP3 et renvoie sa durée en secondes."""
-    audio = b"".join(asyncio.run(_speak(c, voice)) for c in split_text(text))
+def synthesize(text: str, out_path: Path) -> float:
+    """Écrit le MP3 (une voix par interlocuteur) et renvoie sa durée en secondes."""
+    audio = b"".join(
+        asyncio.run(_speak(c, v)) for v, turn in parse_turns(text) for c in split_text(turn)
+    )
     if not audio:
         raise RuntimeError("edge-tts n'a renvoyé aucun son")
     out_path.write_bytes(audio)

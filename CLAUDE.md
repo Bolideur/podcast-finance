@@ -44,7 +44,7 @@ Contenu, dans cet ordre :
 Règles éditoriales :
 - Durée **variable** selon la quantité d'infos pertinentes : court si marché calme, ~20 min max si chargé.
 - Pas de redite : le script de la veille est fourni au LLM. Il ne rappelle un sujet précédent que s'il a évolué ou reste pertinent.
-- Ton radio, phrases courtes, chiffres arrondis à l'oral. Pas de conseil d'investissement.
+- Format dialogue à deux voix (Vivienne mène, Rémy analyse), ton conversationnel le plus naturel possible, chiffres arrondis à l'oral. Pas de conseil d'investissement.
 
 ## Critères de réussite
 - Un nouvel épisode apparaît dans l'appli podcast chaque jour avant 11h00 Paris, sans action manuelle.
@@ -64,7 +64,7 @@ Règles éditoriales :
   Binance et Bybit bloquent certaines IP (US) : prévoir OKX / Deribit / Coinbase / Kraken.
   Indices via Yahoo Finance (`yfinance`). Polymarket via l'API publique Gamma. Actus via RSS.
 - Rédaction : la session Claude elle-même (pas d'appel API). Elle peut compléter les actus RSS par une recherche web.
-- Voix : `edge-tts`, voix neuronale française gratuite.
+- Voix : `edge-tts`, voix françaises gratuites `fr-FR-VivienneMultilingualNeural` et `fr-FR-RemyMultilingualNeural`.
 - Hébergement du flux et des MP3 : GitHub Pages sur repo **public** (choix d'Erwan). Aucun secret nécessaire.
 - Python 3.12+, minimum de dépendances.
 - Les épisodes de plus de 30 jours sont supprimés du flux et du repo (taille du repo).

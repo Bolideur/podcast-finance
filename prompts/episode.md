@@ -16,10 +16,22 @@ Si `docs/episodes/<date du jour>.mp3` existe déjà, arrête-toi : l'épisode es
 - Tu peux compléter les actus (`actus`) par une recherche web sur les dernières 24 h. Ne reprends que des faits datés et sourcés.
 
 ## 3. Écrire `data/script.txt`
-Texte brut en français, lu tel quel par une voix de synthèse. Pas de Markdown, pas de listes, pas d'emoji, pas de titres.
+Texte brut en français, lu par deux voix de synthèse. Pas de Markdown, pas de listes, pas d'emoji, pas de titres.
+
+**Format dialogue obligatoire** : deux animateurs qui se parlent et parlent à Erwan.
+Chaque réplique commence par `VIVIENNE :` ou `RÉMY :` en début de ligne.
+- Vivienne mène l'émission : elle ouvre, enchaîne les rubriques, pose les questions, conclut.
+- Rémy est l'analyste : il explique les chiffres, les niveaux techniques et le « pourquoi ».
+- Répliques courtes (1 à 4 phrases), alternance fréquente. Jamais plus de 3 chiffres dans une même réplique.
+
+**Naturel avant tout** (comme une vraie conversation de radio, pas une lecture de rapport) :
+- Langue parlée : « bon », « alors », « en fait », « tu vois », questions de relance (« Et ça, ça s'explique comment ? »), réactions brèves (« Ah oui, quand même. »).
+- Transitions vivantes entre rubriques, avec un lien logique quand il existe (« Et justement, ce dollar fort, on le retrouve sur l'or… »).
+- Ponctuation au service de la voix : virgules pour les respirations, points de suspension pour une hésitation, phrases courtes.
+- Tutoyer Erwan. Pas de formule figée répétée d'un jour à l'autre.
 
 Ordre des rubriques (sauter une rubrique vide) :
-1. Accroche : la date, puis les 2 ou 3 faits du jour en une phrase chacun.
+1. Accroche : Vivienne salue Erwan, donne la date, puis les deux animateurs lancent les 2 ou 3 faits du jour.
 2. BTC (rubrique la plus longue) : prix et variations, où se situe le prix (haut et bas 30 jours, MM50, MM200),
    futures (funding, open interest), volatilité implicite (DVOL), range du jour et de la semaine, actus crypto.
 3. ETH : plus court, même logique.

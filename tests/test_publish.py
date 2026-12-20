@@ -20,7 +20,7 @@ def test_split_huge_paragraph():
 
 @pytest.fixture
 def fake_tts(monkeypatch):
-    def synth(text, out, voice=tts.VOICE):
+    def synth(text, out):
         out.write_bytes(b"\xff" * 6000)
         return 1.0
     monkeypatch.setattr(publish.tts, "synthesize", synth)
@@ -55,3 +55,29 @@ def test_feed_orders_newest_first(tmp_path):
     (tmp_path / ".gitkeep").write_text("")
     root = ET.fromstring(feed.build_feed(tmp_path, "https://x"))
     assert [i.find("title").text for i in root.findall("channel/item")] == ["Point marché du 20/12/2026", "Point marché du 19/12/2026"]
+
+
+def test_parse_turns_dialogue():
+    text = "VIVIENNE : Bonjour Erwan.\nRÉMY : Salut !\nLe bitcoin recule.\n\nVIVIENNE: On regarde ça."
+    assert tts.parse_turns(text) == [
+        (tts.VOICES["VIVIENNE"], "Bonjour Erwan."),
+        (tts.VOICES["RÉMY"], "Salut !\nLe bitcoin recule."),
+        (tts.VOICES["VIVIENNE"], "On regarde ça."),
+    ]
+
+
+def test_parse_turns_plain_text_single_voice():
+    assert tts.parse_turns("Bonjour.\nSuite.") == [(tts.VOICE, "Bonjour.\nSuite.")]
+
+
+def test_synthesize_uses_each_voice(tmp_path, monkeypatch):
+    calls = []
+
+    async def speak(chunk, voice):
+        calls.append(voice)
+        return b"\xff" * 10
+
+    monkeypatch.setattr(tts, "_speak", speak)
+    tts.synthesize("VIVIENNE : Bonjour.\nREMY : Salut.", tmp_path / "a.mp3")
+    assert calls == [tts.VOICES["VIVIENNE"], tts.VOICES["RÉMY"]]
+    assert (tmp_path / "a.mp3").read_bytes() == b"\xff" * 20
