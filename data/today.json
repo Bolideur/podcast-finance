@@ -1,14 +1,14 @@
 {
  "date": "2026-12-20",
- "genere_a": "2026-12-20T19:07+01:00",
+ "genere_a": "2026-12-20T19:30+01:00",
  "BTC": {
-  "prix": 46718.0,
-  "var_24h_pct": -0.69,
-  "var_7j_pct": -1.79,
+  "prix": 46713.6,
+  "var_24h_pct": -0.7,
+  "var_7j_pct": -1.8,
   "haut_30j": 64520.3,
   "bas_30j": 40702.6,
-  "mm50": 59606.41,
-  "mm200": 68811.9,
+  "mm50": 59606.32,
+  "mm200": 68811.88,
   "seances_recentes": {
    "2026-12-18": [
     46178.2,
@@ -25,31 +25,31 @@
   },
   "ranges": {
    "day": [
-    44294.0571,
-    49141.9429
+    44289.6571,
+    49137.5429
    ],
    "week": [
-    40304.85,
-    53131.15
+    40300.45,
+    53126.75
    ],
    "atr14": 2423.9429
   },
-  "funding_8h_pct": 0.0049,
-  "open_interest": 30879.644700000103,
-  "dvol": 71.71,
+  "funding_8h_pct": 0.0047,
+  "open_interest": 30863.010500000102,
+  "dvol": 71.55,
   "range_implicite_jour": [
-   44964.45,
-   48471.55
+   44964.13,
+   48463.07
   ]
  },
  "ETH": {
-  "prix": 1544.19,
-  "var_24h_pct": -1.22,
-  "var_7j_pct": 5.11,
+  "prix": 1543.4,
+  "var_24h_pct": -1.27,
+  "var_7j_pct": 5.05,
   "haut_30j": 1843.93,
   "bas_30j": 1240.01,
-  "mm50": 1737.75,
-  "mm200": 2038.22,
+  "mm50": 1737.73,
+  "mm200": 2038.21,
   "seances_recentes": {
    "2026-12-18": [
     1537.63,
@@ -66,21 +66,21 @@
   },
   "ranges": {
    "day": [
-    1453.915,
-    1634.465
+    1453.125,
+    1633.675
    ],
    "week": [
-    1305.3448,
-    1783.0352
+    1304.5548,
+    1782.2452
    ],
    "atr14": 90.275
   },
-  "funding_8h_pct": 0.0028,
-  "open_interest": 700853.2030000011,
-  "dvol": 76.29,
+  "funding_8h_pct": 0.0022,
+  "open_interest": 702348.9350000012,
+  "dvol": 76.0,
   "range_implicite_jour": [
-   1482.53,
-   1605.85
+   1482.0,
+   1604.8
   ]
  },
  "indices": {
@@ -879,7 +879,7 @@
      ],
      "2026-12-20": [
       6.703400135040283,
-      6.702499866485596
+      6.695000171661377
      ]
     }
    },
@@ -1545,18 +1545,38 @@
     "No": 99.6
    },
    "variation_24h_pts": 0.1,
-   "volume_24h_usd": 120369,
+   "volume_24h_usd": 126369,
    "echeance": "2027-01-28T04:59:00Z"
   },
   {
    "question": "Will Bitcoin reach $47,500 in December?",
    "probabilites": {
-    "Yes": 87.5,
-    "No": 12.6
+    "Yes": 88.4,
+    "No": 11.6
    },
-   "variation_24h_pts": -0.3,
-   "volume_24h_usd": 108101,
+   "variation_24h_pts": 0.7,
+   "volume_24h_usd": 108077,
    "echeance": "2027-01-01T05:00:00Z"
+  },
+  {
+   "question": "Will Satoshi move any Bitcoin in 2026?",
+   "probabilites": {
+    "Yes": 1.2,
+    "No": 98.8
+   },
+   "variation_24h_pts": -0.1,
+   "volume_24h_usd": 99703,
+   "echeance": "2027-01-01T04:59:00Z"
+  },
+  {
+   "question": "Will Bitcoin reach $50,000 December 14-20?",
+   "probabilites": {
+    "Yes": 2.5,
+    "No": 97.5
+   },
+   "variation_24h_pts": -4.6,
+   "volume_24h_usd": 91670,
+   "echeance": "2026-12-21T05:00:00Z"
   },
   {
    "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
@@ -1565,47 +1585,27 @@
     "No": 94.2
    },
    "variation_24h_pts": -0.6,
-   "volume_24h_usd": 93205,
+   "volume_24h_usd": 91597,
    "echeance": "2027-01-01T05:00:00Z"
-  },
-  {
-   "question": "Will Bitcoin reach $50,000 December 14-20?",
-   "probabilites": {
-    "Yes": 2.1,
-    "No": 98.0
-   },
-   "variation_24h_pts": -5.1,
-   "volume_24h_usd": 91702,
-   "echeance": "2026-12-21T05:00:00Z"
   },
   {
    "question": "Will Bitcoin dip to $42,000 December 14-20?",
    "probabilites": {
-    "Yes": 0.8,
-    "No": 99.2
+    "Yes": 0.5,
+    "No": 99.5
    },
-   "variation_24h_pts": -2.0,
-   "volume_24h_usd": 84370,
+   "variation_24h_pts": -2.2,
+   "volume_24h_usd": 83234,
    "echeance": "2026-12-21T05:00:00Z"
   },
   {
    "question": "Will Bitcoin reach $48,000 December 14-20?",
    "probabilites": {
-    "Yes": 26.5,
-    "No": 73.5
+    "Yes": 27.0,
+    "No": 73.0
    },
-   "variation_24h_pts": -15.0,
-   "volume_24h_usd": 78045,
-   "echeance": "2026-12-21T05:00:00Z"
-  },
-  {
-   "question": "Will Bitcoin dip to $44,000 December 14-20?",
-   "probabilites": {
-    "Yes": 4.5,
-    "No": 95.5
-   },
-   "variation_24h_pts": -7.0,
-   "volume_24h_usd": 71978,
+   "variation_24h_pts": -14.5,
+   "volume_24h_usd": 74186,
    "echeance": "2026-12-21T05:00:00Z"
   }
  ],

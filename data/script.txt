@@ -26,17 +26,18 @@ RÉMY : D'après les options, le bitcoin devrait rester entre quarante-cinq mill
 VIVIENNE : Et sur la semaine ?
 RÉMY : De quarante mille trois cents à cinquante-trois mille cent dollars. Le bas de ce range, tu remarques, c'est quasiment le plus bas du mois.
 VIVIENNE : Et pour le contexte, qu'est-ce qui pèse comme ça sur le bitcoin ?
-RÉMY : Selon la presse crypto, il a perdu plus de vingt pour cent en décembre, et environ la moitié de sa valeur depuis le début de l'année. Le déclencheur récent, c'est la Réserve fédérale, qui a remonté ses taux d'un quart de point le neuf décembre.
+RÉMY : Selon Crypto Briefing, il a perdu plus de la moitié de sa valeur depuis le début de l'année. Et le déclencheur récent, c'est la Réserve fédérale, qui a remonté ses taux d'un quart de point le neuf décembre, en annonçant d'autres hausses pour deux mille vingt-sept.
 VIVIENNE : Des taux qui montent, un dollar fort… pas idéal pour un actif risqué.
-RÉMY : Et les gros investisseurs ne reviennent pas. Selon CryptoSlate, les ETF bitcoin au comptant ont enchaîné six séances de sorties jusqu'à jeudi, environ neuf cents millions de dollars sur la semaine.
-RÉMY : C'est ça. Et dans les actus de fond, un thème revient beaucoup : la menace quantique. Selon Reuters, Microsoft accélère sur le chiffrement post-quantique. Et côté Ethereum, on parle de portefeuilles résistants au quantique dès deux mille vingt-sept, sans avoir à déplacer ses fonds.
+RÉMY : Et les gros investisseurs restent prudents. Selon The Block, les ETF bitcoin au comptant ont perdu près de huit cents millions de dollars sur quatre séances, jusqu'à mercredi. Et novembre avait déjà été leur pire mois, avec six milliards de sorties.
+VIVIENNE : Donc pas de gros acheteur pour l'instant. Et à part ça ?
+RÉMY : Dans les actus de fond, un thème revient beaucoup : la menace quantique. Selon Reuters, Microsoft accélère sur le chiffrement post-quantique. Et côté Ethereum, on parle de portefeuilles résistants au quantique dès deux mille vingt-sept, sans avoir à déplacer ses fonds.
 VIVIENNE : Ce n'est pas ça qui fait le prix aujourd'hui, mais c'est un sujet qui monte.
 VIVIENNE : Justement, Ethereum. Rapidement, Rémy ?
-RÉMY : L'ether est à mille cinq cent quarante-cinq dollars. Moins un virgule deux pour cent sur vingt-quatre heures, mais plus cinq pour cent sur la semaine.
+RÉMY : L'ether est à mille cinq cent quarante dollars. Moins un virgule deux pour cent sur vingt-quatre heures, mais plus cinq pour cent sur la semaine.
 VIVIENNE : Tiens, donc il a mieux tenu que le bitcoin sur sept jours.
 RÉMY : Oui, c'est la différence de la semaine. Mais la situation de fond est la même. Sur trente jours, il va de mille deux cent quarante à mille huit cent quarante dollars. Et il reste sous ses deux moyennes, la cinquante jours vers mille sept cent quarante, la deux cents jours vers deux mille quarante.
 VIVIENNE : Et le levier ?
-RÉMY : Funding encore plus faible que sur le bitcoin, quasiment neutre. Et selon CryptoSlate, les ETF ether ont, eux, retrouvé un peu d'entrées jeudi. Et une volatilité implicite un peu plus haute, vers soixante-seize.
+RÉMY : Funding encore plus faible que sur le bitcoin, quasiment neutre. Et une volatilité implicite un peu plus haute, vers soixante-seize.
 VIVIENNE : Le range ?
 RÉMY : Pour la journée, entre mille quatre cent quatre-vingts et mille six cents dollars selon les options. Sur la semaine, de mille trois cents à mille sept cent quatre-vingts.
 VIVIENNE : Allez, on quitte la crypto. Matières premières et commerce mondial. On commence par l'énergie ?
@@ -94,14 +95,13 @@ RÉMY : Oui, de près de quatorze points. Mais ça ne change pas la tendance.
 VIVIENNE : On regarde ce que disent les parieurs. Polymarket, Rémy ?
 RÉMY : D'abord la Fed. Une baisse de taux en janvier ? Le marché la juge quasi impossible, moins d'un pour cent de chances, et ça ne bouge pas sur vingt-quatre heures.
 VIVIENNE : Et sur le bitcoin ?
-RÉMY : Le marché voit à quatre-vingt-sept pour cent un passage par quarante-sept mille cinq cents dollars d'ici la fin décembre, quasiment stable. Un plongeon à trente-cinq mille avant la fin de l'année n'est coté qu'à six pour cent. Et pour cette semaine, qui se termine cette nuit, un passage à quarante-huit mille ne vaut plus que vingt-six pour cent, quinze points de moins qu'hier.
+RÉMY : Le marché voit à quatre-vingt-huit pour cent un passage par quarante-sept mille cinq cents dollars d'ici la fin décembre, quasiment stable. Un plongeon à trente-cinq mille avant la fin de l'année n'est coté qu'à six pour cent. Et pour cette semaine, qui se termine cette nuit, un passage à quarante-huit mille ne vaut plus que vingt-sept pour cent, quinze points de moins qu'hier.
 VIVIENNE : Wall Street, maintenant. Clôture de vendredi dix-huit décembre.
 RÉMY : Belle séance. Le S&P cinq cents finit à sept mille trois cents points, plus un virgule cinq pour cent sur la journée, et plus trois virgule trois pour cent sur la semaine.
 VIVIENNE : Et le Nasdaq ?
 RÉMY : Encore mieux. Le Nasdaq cent finit vers vingt-sept mille huit cent trente points. Plus un virgule cinq pour cent vendredi, et presque six pour cent sur la semaine.
-VIVIENNE : Selon MarketWatch, les indices sont même sortis de la zone de correction.
-RÉMY : Et selon TheStreet, c'est la première fois depuis avril deux mille vingt-cinq que le S&P enchaîne trois séances à plus d'un pour cent. Le tout un jour d'échéance d'options record.
-RÉMY : Et le VIX, l'indice de la peur, perd quinze pour cent vendredi, à dix-sept virgule quatre. Sur la semaine, c'est moins vingt-cinq pour cent.
+VIVIENNE : Selon MarketWatch, les indices sont même sortis de la zone de correction. Et la peur, elle retombe ?
+RÉMY : Nettement. Le VIX, l'indice de la peur, perd quinze pour cent vendredi, à dix-sept virgule quatre. Sur la semaine, c'est moins vingt-cinq pour cent.
 VIVIENNE : Et les futures ?
 RÉMY : Ils ont fini au-dessus des indices : vers sept mille trois cent soixante-dix pour le S&P, vingt-huit mille cent vingt pour le Nasdaq.
 VIVIENNE : Les ranges ?
@@ -117,7 +117,7 @@ RÉMY : Pour la prochaine séance, le CAC entre huit mille soixante et huit mill
 VIVIENNE : Et sur la semaine ?
 RÉMY : De sept mille neuf cent quarante à huit mille trois cent soixante-dix pour le CAC. De vingt-quatre mille sept cent cinquante-cinq à vingt-six mille cent soixante-quinze pour le DAX.
 VIVIENNE : Côté agenda, une semaine raccourcie par Noël.
-RÉMY : Oui. Le gros rendez-vous, c'est mercredi vingt-trois : l'inflation PCE de novembre, la mesure préférée de la Fed, avec le PIB américain du troisième trimestre en version finale. Jeudi, les inscriptions au chômage, et Wall Street ferme plus tôt. Vendredi vingt-cinq, tout est fermé.
+RÉMY : Oui. Le gros rendez-vous, c'est mercredi vingt-trois : l'inflation PCE de novembre, la mesure préférée de la Fed, avec une nouvelle estimation du PIB américain du troisième trimestre. Jeudi, Wall Street ferme plus tôt, et vendredi vingt-cinq, tout est fermé pour Noël.
 VIVIENNE : Et ce PCE, il peut bouger quoi ?
 RÉMY : Le dollar, les taux… et donc le bitcoin. Avec une Fed qui vient de monter ses taux, un chiffre chaud relancerait la pression.
 VIVIENNE : Pas de bilan des ranges aujourd'hui, Erwan : on n'a pas encore d'épisode de la veille à comparer. On le fera dès demain.
