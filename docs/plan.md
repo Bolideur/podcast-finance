@@ -64,10 +64,14 @@ requirements.txt
 - **Vérif :** test avec données `yfinance` simulées un samedi ; test avec un ticker vide.
 
 ### 3b. Matières premières — `podcast/commodities.py`
-- `get_commodities() -> dict` pour `GC=F`, `SI=F`, `HG=F`, `BZ=F`, `CL=F`, `NG=F`, `ZW=F`, `ZC=F`, `ZS=F` (via `markets.py`), avec prix en € via `EURUSD=X` ; céréales aussi en €/t.
-- Euronext MATIF (blé `EBM`, maïs `EMA`, colza `ECO`) : tester une source gratuite ; si aucune n'est fiable, ne garder que CBOT converti et le noter dans `CLAUDE.md`.
-- Ranges jour/semaine pour or, Brent, blé.
-- **Vérif :** test de conversion €/t (boisseau de blé = 27,2155 kg) ; test avec un ticker vide.
+- `BASKET: dict[str, list[tuple[str, str]]]` : thème -> (ticker Yahoo, nom parlé).
+  Énergie `BZ=F CL=F TTF=F NG=F HO=F` ; refuges `GC=F SI=F` ; industrie `HG=F ALI=F TIO=F` ;
+  alimentaire `ZW=F ZC=F ZS=F ZR=F SB=F KC=F CC=F` ; fret/devises `BDRY DX-Y.NYB EURUSD=X CNY=X ^TNX`.
+- `get_commodities() -> dict` (via `markets.py`) : par thème, cours, variation jour/semaine/mois, prix en €, céréales en €/t.
+- Ticker vide ou introuvable (`TTF=F`, `ALI=F`, `TIO=F` à vérifier) : retiré sans planter, signalé dans le log.
+- Euronext MATIF (blé `EBM`, maïs `EMA`, colza `ECO`) : tester une source gratuite ; à défaut CBOT converti, noté dans `CLAUDE.md`.
+- Ranges jour/semaine pour or, Brent, cuivre, blé.
+- **Vérif :** test de conversion €/t (boisseau de blé = 27,2155 kg) ; test avec un ticker vide ; un appel réel liste les tickers qui répondent.
 
 ### 4. Polymarket et actus — `podcast/polymarket.py`, `podcast/news.py`
 - `get_polymarket(keywords: list[str]) -> list[dict]` : marchés actifs dont le titre contient un mot-clé (`bitcoin`, `fed`, `ecb`, `recession`, `inflation`), probabilité et variation 24h, top 8 par volume.

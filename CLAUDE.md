@@ -17,9 +17,15 @@ Contenu, dans cet ordre :
    - Range attendu du jour et de la semaine (volatilité réalisée, ATR, DVOL Deribit).
    - Actus crypto marquantes (RSS).
 2. **ETH** : prix, variations, localisation du prix, funding/OI, range jour/semaine (version plus courte que le BTC).
-3. **Matières premières** : or, argent, cuivre, pétrole (Brent, WTI), gaz naturel, céréales (blé, maïs, soja).
-   Version française/européenne quand elle existe : prix en euros (conversion EUR/USD), Brent, et blé/maïs/colza Euronext (MATIF)
-   si une source gratuite fiable est trouvée, sinon CBOT converti en €/t. Range jour/semaine pour or, Brent, blé.
+3. **Matières premières et commerce mondial** : lecture par thème, pas une liste de cours. Chaque thème dit ce que ça raconte (demande chinoise, tensions géopolitiques, inflation, appétit pour le risque).
+   - Énergie : Brent, WTI, gaz européen TTF, gaz US, fioul/diesel (heating oil).
+   - Refuges : or, argent.
+   - Industrie / Chine : cuivre, aluminium, minerai de fer.
+   - Alimentaire / mer Noire et climat : blé, maïs, soja, riz, sucre, café, cacao.
+   - Fret et devises du commerce : Baltic Dry (via ETF `BDRY`), dollar index, EUR/USD, USD/CNY, taux US 10 ans.
+   Version française/européenne : prix en euros (conversion EUR/USD), TTF et Brent comme références européennes,
+   blé/maïs/colza Euronext (MATIF) si une source gratuite fiable existe, sinon CBOT converti en €/tonne.
+   Range jour/semaine pour or, Brent, cuivre, blé.
 4. **Polymarket** : probabilités des marchés pertinents (prix BTC, Fed/BCE, macro) et variation 24h.
 5. **Bourses US** : S&P 500, Nasdaq 100, VIX. À 11h Wall Street est fermée : clôture de la veille + futures (ES, NQ).
    Range jour/semaine.
@@ -36,7 +42,7 @@ Règles éditoriales :
 - Un nouvel épisode apparaît dans l'appli podcast chaque jour avant 11h00 Paris, sans action manuelle.
 - Le MP3 se lit en voiture (Android Auto / CarPlay) avec titre et date.
 - Chaque chiffre cité vient des données récupérées le jour même (pas inventé par le LLM).
-- Les ranges jour/semaine sont annoncés pour BTC, ETH, S&P 500, Nasdaq 100, CAC 40, DAX, or, Brent, blé.
+- Les ranges jour/semaine sont annoncés pour BTC, ETH, S&P 500, Nasdaq 100, CAC 40, DAX, or, Brent, cuivre, blé.
 - Si une source de données tombe, l'épisode sort quand même et le dit.
 - Coût de fonctionnement < 1 €/jour.
 
