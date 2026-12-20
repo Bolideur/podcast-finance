@@ -74,6 +74,9 @@ Règles :
 - Week-end ou jour férié : pas de séance actions, ne pas inventer de variation du jour ; dire « clôture de vendredi ».
 - Ton radio, phrases courtes, chiffres arrondis à l'oral (« quatre-vingt-dix-huit mille cinq cents dollars », « plus un virgule deux pour cent »).
   Écrire « pour cent », « dollars », « euros » en toutes lettres, jamais `%`, `$`, `€`.
+- **Pas d'énumération de cours** : jamais plus de deux niveaux d'indice ou de prix à la suite. Un chiffre doit servir une idée
+  (« le CAC recule de un pour cent, plombé par le luxe »), sinon on le laisse de côté. Préférer le sens du mouvement et son explication
+  au niveau exact ; ranges et niveaux techniques seulement pour les actifs où ils changent la lecture du jour.
 - Aucun conseil d'achat ou de vente. Des niveaux et des scénarios, pas des recommandations.
 
 ## 4. Publier
