@@ -1,14 +1,14 @@
 {
  "date": "2026-12-20",
- "genere_a": "2026-12-20T17:36+01:00",
+ "genere_a": "2026-12-20T17:55+01:00",
  "BTC": {
-  "prix": 46491.2,
-  "var_24h_pct": -1.17,
-  "var_7j_pct": -2.27,
+  "prix": 46663.8,
+  "var_24h_pct": -0.8,
+  "var_7j_pct": -1.91,
   "haut_30j": 64520.3,
   "bas_30j": 40702.6,
-  "mm50": 59601.87,
-  "mm200": 68810.77,
+  "mm50": 59605.32,
+  "mm200": 68811.63,
   "seances_recentes": {
    "2026-12-18": [
     46178.2,
@@ -25,31 +25,31 @@
   },
   "ranges": {
    "day": [
-    44067.2571,
-    48915.1429
+    44239.8571,
+    49087.7429
    ],
    "week": [
-    40078.05,
-    52904.35
+    40250.65,
+    53076.95
    ],
    "atr14": 2423.9429
   },
-  "funding_8h_pct": 0.0044,
-  "open_interest": 30877.936300000103,
-  "dvol": 69.92,
+  "funding_8h_pct": 0.0047,
+  "open_interest": 30806.45980000009,
+  "dvol": 69.85,
   "range_implicite_jour": [
-   44789.72,
-   48192.68
+   44957.72,
+   48369.88
   ]
  },
  "ETH": {
-  "prix": 1538.23,
-  "var_24h_pct": -1.6,
-  "var_7j_pct": 4.7,
+  "prix": 1541.13,
+  "var_24h_pct": -1.41,
+  "var_7j_pct": 4.9,
   "haut_30j": 1843.93,
   "bas_30j": 1240.01,
-  "mm50": 1737.63,
-  "mm200": 2038.19,
+  "mm50": 1737.68,
+  "mm200": 2038.2,
   "seances_recentes": {
    "2026-12-18": [
     1537.63,
@@ -66,21 +66,21 @@
   },
   "ranges": {
    "day": [
-    1447.955,
-    1628.505
+    1450.855,
+    1631.405
    ],
    "week": [
-    1299.3848,
-    1777.0752
+    1302.2848,
+    1779.9752
    ],
    "atr14": 90.275
   },
-  "funding_8h_pct": 0.0022,
-  "open_interest": 704850.9890000013,
-  "dvol": 75.96,
+  "funding_8h_pct": 0.0025,
+  "open_interest": 701599.1260000014,
+  "dvol": 75.73,
   "range_implicite_jour": [
-   1477.07,
-   1599.39
+   1480.04,
+   1602.22
   ]
  },
  "indices": {
@@ -407,7 +407,7 @@
       70.36000061035156
      ]
     },
-    "dernier_eur": 67.1988
+    "dernier_eur": 71.694
    },
    "gaz américain": {
     "dernier": 3.571,
@@ -780,14 +780,9 @@
     "var_jour_pct": null,
     "var_semaine_pct": null,
     "var_mois_pct": null,
-    "haut_52s": 0.0,
-    "bas_52s": 0.0,
-    "seances_recentes": {
-     "2026-12-18": [
-      0.0,
-      0.0
-     ]
-    },
+    "haut_52s": null,
+    "bas_52s": null,
+    "seances_recentes": {},
     "dernier_eur": 5303.2433
    }
   },
@@ -917,102 +912,6 @@
  "marches_porteurs": {
   "classement": [
    {
-    "ticker": "EXV1.DE",
-    "nom": "banques européennes",
-    "famille": "secteur",
-    "relatif_pct": {
-     "1s": NaN,
-     "1m": NaN,
-     "3m": NaN
-    },
-    "score": NaN,
-    "volume_relatif": 0.62
-   },
-   {
-    "ticker": "EXV3.DE",
-    "nom": "tech européenne",
-    "famille": "secteur",
-    "relatif_pct": {
-     "1s": NaN,
-     "1m": NaN,
-     "3m": NaN
-    },
-    "score": NaN,
-    "volume_relatif": 1.28
-   },
-   {
-    "ticker": "EXV4.DE",
-    "nom": "santé européenne",
-    "famille": "secteur",
-    "relatif_pct": {
-     "1s": NaN,
-     "1m": NaN,
-     "3m": NaN
-    },
-    "score": NaN,
-    "volume_relatif": 0.88
-   },
-   {
-    "ticker": "EXV5.DE",
-    "nom": "automobile européenne",
-    "famille": "secteur",
-    "relatif_pct": {
-     "1s": NaN,
-     "1m": NaN,
-     "3m": NaN
-    },
-    "score": NaN,
-    "volume_relatif": 0.49
-   },
-   {
-    "ticker": "EXV6.DE",
-    "nom": "ressources de base européennes",
-    "famille": "secteur",
-    "relatif_pct": {
-     "1s": NaN,
-     "1m": NaN,
-     "3m": NaN
-    },
-    "score": NaN,
-    "volume_relatif": 1.08
-   },
-   {
-    "ticker": "EXH1.DE",
-    "nom": "pétrole et gaz européens",
-    "famille": "secteur",
-    "relatif_pct": {
-     "1s": NaN,
-     "1m": NaN,
-     "3m": NaN
-    },
-    "score": NaN,
-    "volume_relatif": 2.17
-   },
-   {
-    "ticker": "EXH4.DE",
-    "nom": "industrie européenne",
-    "famille": "secteur",
-    "relatif_pct": {
-     "1s": NaN,
-     "1m": NaN,
-     "3m": NaN
-    },
-    "score": NaN,
-    "volume_relatif": 1.26
-   },
-   {
-    "ticker": "EXH9.DE",
-    "nom": "services publics européens",
-    "famille": "secteur",
-    "relatif_pct": {
-     "1s": NaN,
-     "1m": NaN,
-     "3m": NaN
-    },
-    "score": NaN,
-    "volume_relatif": 0.68
-   },
-   {
     "ticker": "CIBR",
     "nom": "cybersécurité",
     "famille": "thème",
@@ -1035,6 +934,42 @@
     },
     "score": 5.68,
     "volume_relatif": 0.91
+   },
+   {
+    "ticker": "DFEN.DE",
+    "nom": "défense européenne",
+    "famille": "thème",
+    "relatif_pct": {
+     "1s": -2.46,
+     "1m": 13.06,
+     "3m": 5.86
+    },
+    "score": 5.49,
+    "volume_relatif": 1.17
+   },
+   {
+    "ticker": "EXV4.DE",
+    "nom": "santé européenne",
+    "famille": "secteur",
+    "relatif_pct": {
+     "1s": -2.6,
+     "1m": 0.53,
+     "3m": 16.75
+    },
+    "score": 4.89,
+    "volume_relatif": 0.86
+   },
+   {
+    "ticker": "INDA",
+    "nom": "Inde",
+    "famille": "zone",
+    "relatif_pct": {
+     "1s": -4.06,
+     "1m": 3.14,
+     "3m": 15.08
+    },
+    "score": 4.72,
+    "volume_relatif": 1.11
    },
    {
     "ticker": "XBI",
@@ -1061,42 +996,6 @@
     "volume_relatif": 0.92
    },
    {
-    "ticker": "DFEN.DE",
-    "nom": "défense européenne",
-    "famille": "thème",
-    "relatif_pct": {
-     "1s": NaN,
-     "1m": NaN,
-     "3m": NaN
-    },
-    "score": NaN,
-    "volume_relatif": 1.25
-   },
-   {
-    "ticker": "GLUX.PA",
-    "nom": "luxe",
-    "famille": "thème",
-    "relatif_pct": {
-     "1s": NaN,
-     "1m": NaN,
-     "3m": NaN
-    },
-    "score": NaN,
-    "volume_relatif": 0.53
-   },
-   {
-    "ticker": "INDA",
-    "nom": "Inde",
-    "famille": "zone",
-    "relatif_pct": {
-     "1s": -4.06,
-     "1m": 3.14,
-     "3m": 15.08
-    },
-    "score": 4.72,
-    "volume_relatif": 1.11
-   },
-   {
     "ticker": "PHO",
     "nom": "eau",
     "famille": "thème",
@@ -1107,6 +1006,18 @@
     },
     "score": 3.69,
     "volume_relatif": 1.5
+   },
+   {
+    "ticker": "EXH9.DE",
+    "nom": "services publics européens",
+    "famille": "secteur",
+    "relatif_pct": {
+     "1s": -2.1,
+     "1m": 1.98,
+     "3m": 10.76
+    },
+    "score": 3.55,
+    "volume_relatif": 0.76
    },
    {
     "ticker": "IHI",
@@ -1241,6 +1152,30 @@
     "volume_relatif": 1.14
    },
    {
+    "ticker": "EXV3.DE",
+    "nom": "tech européenne",
+    "famille": "secteur",
+    "relatif_pct": {
+     "1s": 2.7,
+     "1m": 0.49,
+     "3m": -1.4
+    },
+    "score": 0.6,
+    "volume_relatif": 1.43
+   },
+   {
+    "ticker": "GLUX.PA",
+    "nom": "luxe",
+    "famille": "thème",
+    "relatif_pct": {
+     "1s": -3.73,
+     "1m": -4.06,
+     "3m": 8.07
+    },
+    "score": 0.09,
+    "volume_relatif": 0.61
+   },
+   {
     "ticker": "XLK",
     "nom": "tech US",
     "famille": "secteur",
@@ -1299,6 +1234,18 @@
     },
     "score": -0.6,
     "volume_relatif": 1.28
+   },
+   {
+    "ticker": "EXH4.DE",
+    "nom": "industrie européenne",
+    "famille": "secteur",
+    "relatif_pct": {
+     "1s": -2.45,
+     "1m": 1.23,
+     "3m": -0.94
+    },
+    "score": -0.72,
+    "volume_relatif": 1.41
    },
    {
     "ticker": "XLB",
@@ -1361,6 +1308,18 @@
     "volume_relatif": 0.55
    },
    {
+    "ticker": "EXH1.DE",
+    "nom": "pétrole et gaz européens",
+    "famille": "secteur",
+    "relatif_pct": {
+     "1s": -4.25,
+     "1m": -2.32,
+     "3m": -0.25
+    },
+    "score": -2.27,
+    "volume_relatif": 2.32
+   },
+   {
     "ticker": "JETS",
     "nom": "compagnies aériennes",
     "famille": "thème",
@@ -1383,6 +1342,18 @@
     },
     "score": -2.53,
     "volume_relatif": 0.88
+   },
+   {
+    "ticker": "EXV5.DE",
+    "nom": "automobile européenne",
+    "famille": "secteur",
+    "relatif_pct": {
+     "1s": -1.15,
+     "1m": -2.39,
+     "3m": -4.99
+    },
+    "score": -2.84,
+    "volume_relatif": 0.63
    },
    {
     "ticker": "MOO",
@@ -1481,6 +1452,30 @@
     "volume_relatif": 0.9
    },
    {
+    "ticker": "EXV6.DE",
+    "nom": "ressources de base européennes",
+    "famille": "secteur",
+    "relatif_pct": {
+     "1s": -4.18,
+     "1m": -0.6,
+     "3m": -14.56
+    },
+    "score": -6.45,
+    "volume_relatif": 1.19
+   },
+   {
+    "ticker": "EXV1.DE",
+    "nom": "banques européennes",
+    "famille": "secteur",
+    "relatif_pct": {
+     "1s": -4.84,
+     "1m": -6.27,
+     "3m": -12.07
+    },
+    "score": -7.73,
+    "volume_relatif": 0.65
+   },
+   {
     "ticker": "REMX",
     "nom": "terres rares",
     "famille": "thème",
@@ -1530,17 +1525,26 @@
    }
   ],
   "tickers_invalides": [],
-  "rotations": []
+  "rotations": [
+   "cybersécurité entre dans le top 5",
+   "cloud et data centers entre dans le top 5",
+   "défense européenne entre dans le top 5",
+   "Inde entre dans le top 5",
+   "banques européennes sort du top 5",
+   "tech européenne sort du top 5",
+   "automobile européenne sort du top 5",
+   "ressources de base européennes sort du top 5"
+  ]
  },
  "polymarket": [
   {
    "question": "Will the price of Bitcoin be above $48,000 on December 20?",
    "probabilites": {
     "Yes": 0.1,
-    "No": 99.9
+    "No": 100.0
    },
-   "variation_24h_pts": -23.3,
-   "volume_24h_usd": 245167,
+   "variation_24h_pts": -23.4,
+   "volume_24h_usd": 247264,
    "echeance": "2026-12-20T17:00:00Z"
   },
   {
@@ -1550,28 +1554,28 @@
     "No": 15.5
    },
    "variation_24h_pts": 2.0,
-   "volume_24h_usd": 143728,
+   "volume_24h_usd": 143742,
    "echeance": "2027-01-28T04:59:00Z"
   },
   {
    "question": "Will Bitcoin reach $47,500 in December?",
    "probabilites": {
-    "Yes": 83.5,
-    "No": 16.4
+    "Yes": 88.0,
+    "No": 12.0
    },
-   "variation_24h_pts": -10.4,
-   "volume_24h_usd": 140368,
+   "variation_24h_pts": -5.9,
+   "volume_24h_usd": 139571,
    "echeance": "2027-01-01T05:00:00Z"
   },
   {
-   "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+   "question": "Will the price of Bitcoin be above $46,000 on December 20?",
    "probabilites": {
-    "Yes": 0.4,
-    "No": 99.6
+    "Yes": 100.0,
+    "No": 0.1
    },
-   "variation_24h_pts": 0.1,
-   "volume_24h_usd": 132607,
-   "echeance": "2027-01-28T04:59:00Z"
+   "variation_24h_pts": 15.4,
+   "volume_24h_usd": 130672,
+   "echeance": "2026-12-20T17:00:00Z"
   },
   {
    "question": "Will the price of Bitcoin be above $50,000 on December 20?",
@@ -1580,18 +1584,18 @@
     "No": 100.0
    },
    "variation_24h_pts": -3.5,
-   "volume_24h_usd": 131915,
+   "volume_24h_usd": 130660,
    "echeance": "2026-12-20T17:00:00Z"
   },
   {
-   "question": "Will the price of Bitcoin be above $46,000 on December 20?",
+   "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
    "probabilites": {
-    "Yes": 97.8,
-    "No": 2.2
+    "Yes": 0.4,
+    "No": 99.6
    },
-   "variation_24h_pts": 13.2,
-   "volume_24h_usd": 129556,
-   "echeance": "2026-12-20T17:00:00Z"
+   "variation_24h_pts": 0.1,
+   "volume_24h_usd": 128863,
+   "echeance": "2027-01-28T04:59:00Z"
   },
   {
    "question": "Will the price of Bitcoin be above $44,000 on December 20?",
@@ -1600,21 +1604,27 @@
     "No": 0.1
    },
    "variation_24h_pts": 1.8,
-   "volume_24h_usd": 98724,
+   "volume_24h_usd": 97846,
    "echeance": "2026-12-20T17:00:00Z"
   },
   {
    "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
    "probabilites": {
-    "Yes": 6.5,
-    "No": 93.5
+    "Yes": 5.9,
+    "No": 94.2
    },
-   "variation_24h_pts": 0.4,
-   "volume_24h_usd": 96276,
+   "variation_24h_pts": -0.2,
+   "volume_24h_usd": 96645,
    "echeance": "2027-01-01T05:00:00Z"
   }
  ],
  "actus": [
+  {
+   "titre": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1797785100,
+   "resume": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
+  },
   {
    "titre": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
    "source": "MarketWatch.com - Top Stories",
@@ -1650,12 +1660,6 @@
    "source": "MarketWatch.com - Top Stories",
    "date_utc": 1797771600,
    "resume": "Contrarian analysts continue to believe the market’s trend is down"
-  },
-  {
-   "titre": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1797771600,
-   "resume": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
   },
   {
    "titre": "Here’s what happened in crypto today",
