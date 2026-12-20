@@ -44,7 +44,7 @@ Règles éditoriales :
   Indices via Yahoo Finance (`yfinance`). Polymarket via l'API publique Gamma. Actus via RSS.
 - Rédaction : API Claude (clé `ANTHROPIC_API_KEY` en secret GitHub).
 - Voix : `edge-tts`, voix neuronale française gratuite.
-- Hébergement du flux et des MP3 : GitHub Pages (choix public/privé à valider, voir plan).
+- Hébergement du flux et des MP3 : GitHub Pages sur repo **public** (choix d'Erwan). Aucun secret dans le code.
 - Python 3.12+, minimum de dépendances.
 - Les épisodes de plus de 30 jours sont supprimés du flux et du repo (taille du repo).
 
@@ -57,4 +57,8 @@ Règles éditoriales :
 - Autre langue que le français.
 
 ## Commandes
-À compléter au scaffold (lancer, vérifier, réparer, builder).
+- Installer : `python -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt`
+- Vérifier (tests) : `pytest -q`
+- Réparer : relancer un test précis `pytest -q tests/test_x.py::test_nom`, lire le log du workflow (`Actions` sur GitHub)
+- Lancer un épisode en local (forcé, ignore l'heure) : `ANTHROPIC_API_KEY=... python -m podcast.main --force`
+- Build/publication : workflow `.github/workflows/daily.yml` (cron + lancement manuel), publie dans `docs/`
