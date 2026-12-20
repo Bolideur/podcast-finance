@@ -26,12 +26,15 @@ Contenu, dans cet ordre :
    Version française/européenne : prix en euros (conversion EUR/USD), TTF et Brent comme références européennes,
    blé/maïs/colza Euronext (MATIF) si une source gratuite fiable existe, sinon CBOT converti en €/tonne.
    Range jour/semaine pour or, Brent, cuivre, blé.
-4. **Polymarket** : probabilités des marchés pertinents (prix BTC, Fed/BCE, macro) et variation 24h.
-5. **Bourses US** : S&P 500, Nasdaq 100, VIX. À 11h Wall Street est fermée : clôture de la veille + futures (ES, NQ).
+4. **Secteurs porteurs** : classement des secteurs par fonction (tech, semi-conducteurs, santé, industrie, défense, énergie, finance,
+   consommation, matériaux, immobilier, services publics), US et Europe, selon leur performance relative à l'indice sur 1 semaine, 1 mois et 3 mois.
+   On annonce les 3 plus forts et les 3 plus faibles, et ce qui a changé depuis la veille (rotation).
+5. **Polymarket** : probabilités des marchés pertinents (prix BTC, Fed/BCE, macro) et variation 24h.
+6. **Bourses US** : S&P 500, Nasdaq 100, VIX. À 11h Wall Street est fermée : clôture de la veille + futures (ES, NQ).
    Range jour/semaine.
-6. **Bourses Europe** : CAC 40, DAX, Euro Stoxx 50 (séance en cours à 11h). Range jour/semaine.
-7. **Agenda** : événements macro du jour/semaine si dispo.
-8. **Bilan des ranges** : comparaison des ranges annoncés la veille avec le réel.
+7. **Bourses Europe** : CAC 40, DAX, Euro Stoxx 50 (séance en cours à 11h). Range jour/semaine.
+8. **Agenda** : événements macro du jour/semaine si dispo.
+9. **Bilan des ranges** : comparaison des ranges annoncés la veille avec le réel.
 
 Règles éditoriales :
 - Durée **variable** selon la quantité d'infos pertinentes : court si marché calme, ~20 min max si chargé.

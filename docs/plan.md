@@ -27,6 +27,7 @@
 podcast/
   crypto.py       # BTC/ETH spot + futures (OKX, Deribit)
   commodities.py  # or, pétrole, céréales (+ €)
+  sectors.py      # secteurs porteurs US/EU
   markets.py      # indices via yfinance
   polymarket.py   # API Gamma
   news.py         # flux RSS
@@ -72,6 +73,14 @@ requirements.txt
 - Euronext MATIF (blé `EBM`, maïs `EMA`, colza `ECO`) : tester une source gratuite ; à défaut CBOT converti, noté dans `CLAUDE.md`.
 - Ranges jour/semaine pour or, Brent, cuivre, blé.
 - **Vérif :** test de conversion €/t (boisseau de blé = 27,2155 kg) ; test avec un ticker vide ; un appel réel liste les tickers qui répondent.
+
+### 3c. Secteurs porteurs — `podcast/sectors.py`
+- `SECTORS: dict[str, dict[str, str]]` : fonction -> {"US": ticker, "EU": ticker}.
+  US : `XLK` tech, `SMH` semi-conducteurs, `XLV` santé, `XLI` industrie, `ITA` défense, `XLE` énergie, `XLF` finance, `XLY`/`XLP` consommation, `XLB` matériaux, `XLRE` immobilier, `XLU` services publics.
+  EU : ETF sectoriels Stoxx Europe 600 (iShares, Xetra) et un ETF défense européenne ; tickers exacts à confirmer à l'implémentation.
+- `rank_sectors(prices: dict[str, pandas.Series], benchmark: pandas.Series) -> list[dict]` : performance relative 1s/1m/3m, score = moyenne, tri décroissant.
+- `rotation(today: list[dict], yesterday: list[dict] | None) -> list[str]` : secteurs entrés ou sortis du top 3.
+- **Vérif :** test de classement sur séries synthétiques ; test de rotation ; ticker manquant ignoré.
 
 ### 4. Polymarket et actus — `podcast/polymarket.py`, `podcast/news.py`
 - `get_polymarket(keywords: list[str]) -> list[dict]` : marchés actifs dont le titre contient un mot-clé (`bitcoin`, `fed`, `ecb`, `recession`, `inflation`), probabilité et variation 24h, top 8 par volume.
