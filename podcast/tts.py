@@ -1,8 +1,14 @@
 """Synthèse vocale française gratuite avec edge-tts ; les morceaux MP3 sont concaténés en un seul fichier."""
 import asyncio
+import os
 from pathlib import Path
 
 import edge_tts
+import edge_tts.network
+
+# edge-tts ne fait confiance qu'à certifi : on ajoute le CA du proxy de l'environnement cloud s'il existe.
+if os.environ.get("SSL_CERT_FILE"):
+    edge_tts.network.SSL_CTX.load_verify_locations(os.environ["SSL_CERT_FILE"])
 
 VOICE = "fr-FR-HenriNeural"
 BITRATE = 48_000  # format par défaut d'edge-tts : audio-24khz-48kbitrate-mono-mp3
