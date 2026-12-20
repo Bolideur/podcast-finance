@@ -5,7 +5,7 @@ import time
 import pandas as pd
 
 from podcast.http import get_json
-from podcast.ranges import compute_ranges
+from podcast.ranges import compute_ranges, recent_sessions
 
 KRAKEN_PAIR = {"BTC": "XBTUSD", "ETH": "ETHUSD"}
 
@@ -63,7 +63,7 @@ def get_crypto(asset: str) -> dict | None:
         "bas_30j": float(df["low"].tail(30).min()),
         "mm50": round(float(close.tail(50).mean()), 2),
         "mm200": round(float(close.tail(200).mean()), 2) if len(df) >= 200 else None,
-        "veille": {"date": str(df["date"].iloc[-2]), "haut": float(df["high"].iloc[-2]), "bas": float(df["low"].iloc[-2])},
+        "seances_recentes": recent_sessions(df),
         "ranges": compute_ranges(df, days_per_week=7),
         "funding_8h_pct": None,
         "open_interest": None,

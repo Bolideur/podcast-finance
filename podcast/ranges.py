@@ -20,6 +20,12 @@ def compute_ranges(df: pd.DataFrame, days_per_week: int = 5) -> dict:
     return {"day": [round(c - a, 4), round(c + a, 4)], "week": [round(c - w, 4), round(c + w, 4)], "atr14": round(a, 4)}
 
 
+def recent_sessions(df: pd.DataFrame, n: int = 3) -> dict:
+    """{date ISO: [haut, bas]} des n dernières bougies, pour le bilan des ranges du lendemain."""
+    tail = df.tail(n)
+    return {str(d): [float(h), float(l)] for d, h, l in zip(tail["date"], tail["high"], tail["low"])}
+
+
 def check_ranges(previous: list, actual_high: float, actual_low: float) -> str:
     low, high = previous
     up, down = actual_high > high, actual_low < low

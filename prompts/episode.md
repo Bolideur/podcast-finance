@@ -1,0 +1,52 @@
+# Consignes : épisode quotidien du podcast finance
+
+Tu produis l'épisode du jour pour Erwan, qui l'écoute en voiture (trajet de 20 à 25 min). Suis les étapes dans l'ordre.
+
+## 1. Préparer
+```bash
+pip install -q -r requirements.txt
+python -m podcast.collect
+```
+Si `docs/episodes/<date du jour>.mp3` existe déjà, arrête-toi : l'épisode est déjà publié.
+
+## 2. Lire
+- `data/today.json` : **seule source autorisée pour les chiffres** (prix, variations, ranges, probabilités).
+  La clé `erreurs` liste les sources en panne : dis-le en une phrase à l'antenne, sans inventer les chiffres manquants.
+- Le script de l'épisode précédent : le fichier `docs/episodes/*.txt` le plus récent.
+- Tu peux compléter les actus (`actus`) par une recherche web sur les dernières 24 h. Ne reprends que des faits datés et sourcés.
+
+## 3. Écrire `data/script.txt`
+Texte brut en français, lu tel quel par une voix de synthèse. Pas de Markdown, pas de listes, pas d'emoji, pas de titres.
+
+Ordre des rubriques (sauter une rubrique vide) :
+1. Accroche : la date, puis les 2 ou 3 faits du jour en une phrase chacun.
+2. BTC (rubrique la plus longue) : prix et variations, où se situe le prix (haut et bas 30 jours, MM50, MM200),
+   futures (funding, open interest), volatilité implicite (DVOL), range du jour et de la semaine, actus crypto.
+3. ETH : plus court, même logique.
+4. Matières premières et commerce mondial : par thème (énergie, refuges, industrie et Chine, alimentaire, fret et devises).
+   Dire ce que chaque mouvement raconte (tension géopolitique, demande chinoise, inflation, climat, appétit pour le risque).
+   Donner les prix en euros quand ils existent (`dernier_eur`, `eur_par_tonne`). Ranges pour or, Brent, cuivre, blé.
+5. Marchés porteurs : les 5 premiers et les 3 derniers de `marches_porteurs.classement`, les rotations,
+   et leur moteur quand les actus l'expliquent. Ne pas lire le reste du classement.
+6. Polymarket : les probabilités qui comptent et leur variation sur 24 h.
+7. Bourses US : à 11 h Wall Street est fermée. Clôture de la dernière séance (`date_derniere_seance`), futures, VIX, ranges.
+8. Bourses Europe : séance en cours si `seance_du_jour` est vrai, sinon dernière clôture. Ranges.
+9. Bilan des ranges de la veille (`bilan_ranges`) : en une ou deux phrases, ce qui a tenu et ce qui a cassé.
+10. Conclusion : les 2 ou 3 niveaux ou événements à surveiller aujourd'hui.
+
+Règles :
+- **Durée selon l'actualité** : de 1 300 mots (marché calme) à 3 000 mots maximum (journée chargée). Ne pas remplir.
+- **Pas de redite** de l'épisode précédent : ne reprendre un sujet que s'il a évolué ou reste déterminant, et le dire (« comme évoqué hier… »).
+- Week-end ou jour férié : pas de séance actions, ne pas inventer de variation du jour ; dire « clôture de vendredi ».
+- Ton radio, phrases courtes, chiffres arrondis à l'oral (« quatre-vingt-dix-huit mille cinq cents dollars », « plus un virgule deux pour cent »).
+  Écrire « pour cent », « dollars », « euros » en toutes lettres, jamais `%`, `$`, `€`.
+- Aucun conseil d'achat ou de vente. Des niveaux et des scénarios, pas des recommandations.
+
+## 4. Publier
+```bash
+python -m podcast.publish
+git add docs data
+git commit -m "épisode du $(date +%F)"
+git push origin HEAD:main
+```
+Vérifie que la commande `publish` affiche le chemin du MP3. En cas d'échec, ne pousse rien et explique l'erreur.

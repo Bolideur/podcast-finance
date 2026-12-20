@@ -5,7 +5,7 @@ from datetime import date
 import pandas as pd
 import yfinance as yf
 
-from podcast.ranges import compute_ranges
+from podcast.ranges import compute_ranges, recent_sessions
 
 log = logging.getLogger(__name__)
 
@@ -45,7 +45,7 @@ def summarize(df: pd.DataFrame, today: date, with_ranges: bool = False) -> dict:
         "var_mois_pct": _pct(close, 21),
         "haut_52s": round(float(df["high"].tail(252).max()), 4),
         "bas_52s": round(float(df["low"].tail(252).min()), 4),
-        "veille": {"date": str(df["date"].iloc[-2]), "haut": float(df["high"].iloc[-2]), "bas": float(df["low"].iloc[-2])} if len(df) > 1 else None,
+        "seances_recentes": recent_sessions(df),
     }
     if with_ranges and len(df) > 15:
         out["ranges"] = compute_ranges(df)
