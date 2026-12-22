@@ -33,6 +33,8 @@ def test_collect_two_days(tmp_path, monkeypatch):
     saved = json.loads((tmp_path / "today.json").read_text())
     assert saved["date"] == "2026-12-21"
     assert set(json.loads((tmp_path / "ranges_history.json").read_text())) == {"2026-12-20", "2026-12-21"}
+    assert {r["actif"] for r in second["ranges_a_annoncer"]} == {"BTC", "ETH", "CAC 40", "or"}  # ETH et or : range cassé la veille
+    assert json.loads((tmp_path / "ranges_semaine.json").read_text())["lundi"] == "2026-12-21"
 
 
 def test_collect_source_crash_is_reported(tmp_path, monkeypatch):

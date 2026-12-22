@@ -121,6 +121,15 @@ def test_synthesize_falls_back_to_edge(tmp_path, monkeypatch):
     assert (tmp_path / "a.mp3").read_bytes() == b"EEEE"
 
 
+def test_blank_line_between_topics_adds_a_pause(tmp_path, monkeypatch):
+    monkeypatch.setattr(tts.requests, "post", lambda *a, **k: GoogleResp())
+    tts.synthesize("VIVIENNE : Le bitcoin.\nRÉMY : Stable.\n\nVIVIENNE : Le pétrole.", tmp_path / "a.mp3")
+    assert (tmp_path / "a.mp3").read_bytes() == b"GGGG" + tts.PAUSE + b"GG"
+    # une ligne vide au milieu d'une réplique ne change ni la voix ni le rythme
+    tts.synthesize("RÉMY : Un.\n\nDeux.", tmp_path / "b.mp3")
+    assert (tmp_path / "b.mp3").read_bytes() == b"GG"
+
+
 def test_mp3_duration_reads_bitrate(tmp_path):
     google = tmp_path / "g.mp3"
     google.write_bytes(b"\xff\xf3\x44\xc4" + b"\x00" * 3996)  # MPEG-2 couche III, 32 kb/s : 4 000 octets = 1 s

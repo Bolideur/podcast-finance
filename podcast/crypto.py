@@ -1,5 +1,4 @@
 """BTC / ETH : bougies Kraken, futures OKX, volatilité implicite Deribit (DVOL)."""
-import math
 import time
 
 import pandas as pd
@@ -73,7 +72,4 @@ def get_crypto(asset: str) -> dict | None:
     out["funding_8h_pct"] = round(f * 100, 4) if f is not None else None
     out["open_interest"] = open_interest(asset)
     out["dvol"] = dvol(asset)
-    if out["dvol"]:  # range implicite 1 écart-type : prix × DVOL / √365
-        s = last * out["dvol"] / 100 / math.sqrt(365)
-        out["range_implicite_jour"] = [round(last - s, 2), round(last + s, 2)]
     return out
