@@ -32,7 +32,7 @@ def test_get_crypto_full(monkeypatch):
     assert d["funding_8h_pct"] == 0.01
     assert d["open_interest"] == 250000
     assert d["mm200"] is not None
-    assert d["range_implicite_jour"][0] < 309 < d["range_implicite_jour"][1]
+    assert d["dvol"] == 50.0
 
 
 def test_futures_down_still_returns_price(monkeypatch):

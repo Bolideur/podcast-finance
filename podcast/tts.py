@@ -26,6 +26,10 @@ VOICES = {"VIVIENNE": "fr-FR-VivienneMultilingualNeural", "RÉMY": "fr-FR-RemyMu
 GOOGLE_URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
 GOOGLE_VOICES = {"VIVIENNE": "fr-FR-Chirp3-HD-Aoede", "RÉMY": "fr-FR-Chirp3-HD-Charon"}
 _SPEAKER = re.compile(r"^\s*(VIVIENNE|R[ÉE]MY)\s*:\s*(.*)$", re.IGNORECASE)
+# Une ligne vide avant une réplique marque un changement de sujet : l'oreille a besoin d'une respiration.
+_TOPIC_BREAK = re.compile(r"\n\s*\n(?=\s*(?:VIVIENNE|R[ÉE]MY)\s*:)", re.IGNORECASE)
+# 0,8 s de silence : 33 trames MP3 vides au format de Google (MPEG-2 couche III, 32 kb/s, 24 kHz mono, 96 octets pour 24 ms).
+PAUSE = (b"\xff\xf3\x44\xc4" + bytes(92)) * 33
 
 
 def split_text(text: str, max_chars: int = 3000) -> list[str]:
@@ -84,16 +88,16 @@ def _google(chunk: str, voice: str) -> bytes:
 
 def synthesize(text: str, out_path: Path) -> float:
     """Écrit le MP3 (une voix par interlocuteur) et renvoie sa durée approximative en secondes."""
-    turns = parse_turns(text)
+    topics = [parse_turns(t) for t in _TOPIC_BREAK.split(text)]
     by_edge_voice = {v: k for k, v in VOICES.items()}
     try:
         # Google limite chaque requête à 5 000 octets : 2 000 caractères laissent de la marge pour les accents.
-        audio = b"".join(
+        audio = PAUSE.join(b"".join(
             _google(c, GOOGLE_VOICES[by_edge_voice.get(v, "VIVIENNE")]) for v, turn in turns for c in split_text(turn, 2000)
-        )
+        ) for turns in topics)
     except Exception as e:  # clé absente, quota, réseau : l'épisode sort quand même avec edge-tts
         log.warning("Google TTS indisponible (%s), repli sur edge-tts", e)
-        audio = b"".join(asyncio.run(_speak(c, v)) for v, turn in turns for c in split_text(turn))
+        audio = PAUSE.join(b"".join(asyncio.run(_speak(c, v)) for v, turn in turns for c in split_text(turn)) for turns in topics)
     if not audio:
         raise RuntimeError("aucun son généré")
     out_path.write_bytes(audio)

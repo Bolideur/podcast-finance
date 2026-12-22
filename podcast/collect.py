@@ -7,7 +7,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from podcast import commodities, crypto, markets, news, polymarket, sectors, stocks
-from podcast.ranges import check_ranges
+from podcast.ranges import check_ranges, ranges_to_announce, week_ranges
 
 log = logging.getLogger(__name__)
 DATA = Path("data")
@@ -96,6 +96,11 @@ def collect(today: date, data_dir: Path = DATA) -> dict:
     history[today.isoformat()] = {name: s["ranges"]["day"] for name, s in flat.items()}
     history = dict(sorted(history.items())[-30:])
     history_path.write_text(json.dumps(history, ensure_ascii=False, indent=1))
+
+    week_path = data_dir / "ranges_semaine.json"
+    week = week_ranges(flat, json.loads(week_path.read_text()) if week_path.exists() else {}, today)
+    week_path.write_text(json.dumps(week, ensure_ascii=False, indent=1))
+    data["ranges_a_annoncer"] = ranges_to_announce(flat, data["bilan_ranges"], week, today)
 
     data["erreurs"] = errors
     (data_dir / "today.json").write_text(json.dumps(data, ensure_ascii=False, indent=1, default=str))
