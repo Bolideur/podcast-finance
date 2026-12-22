@@ -37,6 +37,16 @@ def open_interest(asset: str) -> float | None:
         return None
 
 
+def change_24h(asset: str) -> float | None:
+    """Variation sur 24 h glissantes (la bougie journalière Kraken, elle, démarre à minuit UTC)."""
+    j = get_json("https://www.okx.com/api/v5/market/ticker", {"instId": f"{asset}-USDT"})
+    try:
+        t = j["data"][0]
+        return round((float(t["last"]) / float(t["open24h"]) - 1) * 100, 2)
+    except (TypeError, KeyError, IndexError, ValueError, ZeroDivisionError):
+        return None
+
+
 def dvol(asset: str) -> float | None:
     now = int(time.time() * 1000)
     j = get_json(
@@ -57,7 +67,7 @@ def get_crypto(asset: str) -> dict | None:
     last = float(close.iloc[-1])
     out = {
         "prix": last,
-        "var_24h_pct": round((last / close.iloc[-2] - 1) * 100, 2),
+        "var_24h_pct": change_24h(asset),
         "var_7j_pct": round((last / close.iloc[-8] - 1) * 100, 2),
         "haut_30j": float(df["high"].tail(30).max()),
         "bas_30j": float(df["low"].tail(30).min()),

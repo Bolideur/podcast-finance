@@ -18,7 +18,9 @@ RANGED = {"^GSPC", "^NDX", "^FCHI", "^GDAXI"}
 
 def history(ticker: str, period: str = "1y") -> pd.DataFrame | None:
     try:
-        df = yf.Ticker(ticker).history(period=period, auto_adjust=False)
+        t = yf.Ticker(ticker)
+        df = t.history(period=period, auto_adjust=False)
+        meta = t.history_metadata if ticker.endswith("=F") else {}
     except Exception as e:
         log.warning("yfinance %s : %s", ticker, e)
         return None
@@ -27,7 +29,7 @@ def history(ticker: str, period: str = "1y") -> pd.DataFrame | None:
         return None
     df = df.rename(columns=str.lower)
     df["date"] = [d.date() for d in df.index]
-    df = clean(df.reset_index(drop=True))
+    df = align_contract(clean(df.reset_index(drop=True)), meta)
     return df if not df.empty else None
 
 
@@ -35,6 +37,19 @@ def clean(df: pd.DataFrame) -> pd.DataFrame:
     """Yahoo renvoie parfois des lignes sans clôture (jours fériés Xetra) ou des haut/bas à 0 (cacao)."""
     df = df.dropna(subset=["close"]).reset_index(drop=True)
     df[["high", "low"]] = df[["high", "low"]].where(df[["high", "low"]] > 0)
+    return df
+
+
+def align_contract(df: pd.DataFrame, meta: dict) -> pd.DataFrame:
+    """Futures : la bougie en cours peut porter sur une autre échéance que les précédentes. On ramène celles-ci à son niveau."""
+    price, change = meta.get("regularMarketPrice"), meta.get("regularMarketChangePercent")
+    if price is None or change is None or len(df) < 2 or abs(price / df["close"].iloc[-1] - 1) > 0.001:
+        return df
+    ratio = price / (1 + change / 100) / df["close"].iloc[-2]
+    # Un mois suffit aux variations et à l'ATR ; au-delà, les extrêmes sur 52 semaines restent des cours réellement cotés.
+    recent = df.index[-22:-1]
+    df = df.copy()
+    df.loc[recent, ["high", "low", "close"]] *= ratio
     return df
 
 

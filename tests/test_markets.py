@@ -92,3 +92,28 @@ def test_ttf_already_in_eur(monkeypatch):
     out = commodities.get_commodities(date(2026, 12, 21))
     assert out["énergie"]["gaz européen TTF"]["dernier_eur"] == 40.0
     assert out["énergie"]["Brent"]["dernier_eur"] == 32.0
+
+
+def roll_frame():
+    # 30 bougies à 90 (ancienne échéance), puis la bougie en cours à 91 sur la nouvelle échéance, qui cotait 88 la veille
+    return df_series([90.0] * 30 + [91.0])
+
+
+def test_align_contract_on_roll():
+    df = roll_frame()
+    meta = {"regularMarketPrice": 91.0, "regularMarketChangePercent": (91 / 88 - 1) * 100}
+    s = markets.summarize(markets.align_contract(df, meta), df["date"].iloc[-1], with_ranges=True)
+    assert s["var_jour_pct"] == pytest.approx(3.41, abs=0.01)  # et non 1,11 % entre deux échéances
+    veille = s["seances_recentes"][str(df["date"].iloc[-2])]
+    assert veille == pytest.approx([88.98, 87.02], abs=0.01)  # haut/bas ramenés à l'échéance suivie
+    assert s["haut_52s"] == 92.0
+
+
+@pytest.mark.parametrize("meta", [
+    {"regularMarketPrice": 161.9, "regularMarketChangePercent": 21.0},  # cotation Yahoo sans rapport avec la bougie
+    {"regularMarketPrice": 91.0},
+    {},
+])
+def test_align_contract_ignores_unusable_quote(meta):
+    df = roll_frame()
+    pd.testing.assert_frame_equal(markets.align_contract(df, meta), df)
