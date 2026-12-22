@@ -22,10 +22,12 @@ def test_get_crypto_full(monkeypatch):
         "kraken": kraken_payload(),
         "funding-rate": {"data": [{"fundingRate": "0.0001"}]},
         "open-interest": {"data": [{"oiCcy": "250000"}]},
+        "ticker": {"data": [{"last": "102", "open24h": "100"}]},
         "deribit": {"result": {"data": [[0, 50, 50, 50, 50.0]]}},
     }))
     d = crypto.get_crypto("BTC")
     assert d["prix"] == 309.0
+    assert d["var_24h_pct"] == 2.0  # 24 h glissantes, pas depuis minuit UTC
     assert d["var_7j_pct"] == pytest.approx((309 / 302 - 1) * 100, abs=0.01)
     assert d["funding_8h_pct"] == 0.01
     assert d["open_interest"] == 250000
@@ -37,7 +39,7 @@ def test_futures_down_still_returns_price(monkeypatch):
     monkeypatch.setattr(crypto, "get_json", fake_get({"kraken": kraken_payload()}))
     d = crypto.get_crypto("BTC")
     assert d["prix"] == 309.0
-    assert d["funding_8h_pct"] is None and d["dvol"] is None
+    assert d["funding_8h_pct"] is None and d["dvol"] is None and d["var_24h_pct"] is None
 
 
 def test_candles_down_returns_none(monkeypatch):
