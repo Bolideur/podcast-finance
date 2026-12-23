@@ -1,0 +1,68 @@
+VIVIENNE : Bonjour Erwan ! Mercredi vingt-trois décembre, dernière ligne droite avant le réveillon, et Rémy est là.
+RÉMY : Salut Erwan. Trois histoires ce matin. Le bitcoin a bondi à cause d'une intelligence artificielle qui a relu son code. Nvidia a pris un double coup sur la tête, et Wall Street a calé. Et le pétrole continue de danser au rythme des phrases de Donald Trump.
+VIVIENNE : Et pendant ce temps, l'Europe monte tranquillement. Avec, cet après-midi, le dernier grand chiffre américain de l'année.
+
+VIVIENNE : On commence par le bitcoin, parce que ça a secoué. Hier matin, on le disait endormi…
+RÉMY : Eh bien, il s'est réveillé. Mardi soir, il est monté jusqu'à quarante-neuf mille cinq cents dollars. Depuis, il a rendu une partie du chemin, et on le retrouve vers quarante-sept mille trois cents.
+VIVIENNE : Ce qui le laisse quand même en hausse de quatre pour cent sur vingt-quatre heures. Et l'étincelle est vraiment inattendue.
+RÉMY : Oui. Anthropic, l'entreprise qui développe l'intelligence artificielle Claude, a publié hier une série de notes de cryptographie rédigées par son modèle. L'une d'elles examine le projet qui doit protéger le bitcoin contre les futurs ordinateurs quantiques. Et sa conclusion, c'est que les mathématiques de ce bouclier tiennent la route.
+VIVIENNE : Donc samedi, un papier d'OpenAI fait peur à tout le monde, et mardi, un papier d'Anthropic rassure tout le monde. C'est un peu léger pour faire bouger un marché pareil, non ?
+RÉMY : C'est léger, et le détail est moins rose que le titre. D'après CoinDesk, la même note relève deux vrais défauts. Certains portefeuilles pourraient respecter les règles sans être réellement protégés, et certains blocs deviendraient très longs à vérifier. Et puis ce ne sont que des notes de travail, sur une première version du projet.
+VIVIENNE : Alors pourquoi une telle hausse ?
+RÉMY : Parce que beaucoup de monde pariait sur la baisse. Quand le prix est monté, ces parieurs ont été forcés de racheter, et leurs achats ont nourri la hausse. La presse crypto parle de plus de deux cents millions de dollars de positions balayées. C'est une mécanique, pas forcément un changement d'avis.
+VIVIENNE : Et ça se voit sur le graphique. Le fameux plafond des quarante-sept mille quatre cents, il a sauté… et puis le prix est repassé juste en dessous.
+RÉMY : Voilà le point clé du jour. Si le bitcoin se réinstalle au-dessus, la sortie par le haut devient crédible. S'il n'y arrive pas, hier restera un feu de paille. Un mouvement comme celui-là dépasse largement une journée normale. Pour la semaine, en revanche, on reste dans les clous tant qu'on est entre quarante et un mille et cinquante-trois mille six cents dollars.
+VIVIENNE : Les parieurs de Polymarket, eux, ont changé d'humeur. Ils donnent maintenant une chance sur deux de voir les cinquante mille dollars avant la fin du mois. C'est vingt-trois points de plus qu'hier.
+RÉMY : Et sur les futures, le funding redevient positif, alors qu'il était à zéro. Il y a donc de nouveau des gens prêts à payer pour jouer la hausse. Rien d'excessif pour l'instant. Et l'action Strategy, la société de Michael Saylor, a pris six pour cent hier.
+
+VIVIENNE : L'ether a suivi le mouvement, et lui aussi est sorti de son couloir par le haut.
+RÉMY : Oui, il a touché mille cinq cent quatre-vingt-cinq dollars, avant de revenir vers mille cinq cent vingt. Il repasse donc le seuil qu'il n'arrivait plus à tenir. Surtout, il fait mieux que le bitcoin sur la semaine, avec douze pour cent de gagnés.
+VIVIENNE : Et ce n'est pas que du suivisme. Selon Cointelegraph, les ETF sur l'ether attirent de l'argent depuis trois séances, alors que ceux sur le bitcoin en perdent de nouveau.
+RÉMY : C'est un petit signe de préférence, à confirmer après les fêtes. Pour aujourd'hui, entre mille quatre cent trente et mille six cent dix dollars, on ne s'affole pas, c'est son agitation habituelle.
+
+VIVIENNE : Passons au pétrole, et donc à l'Iran. En vingt-quatre heures, on a eu le coup de chaud, puis le coup de frais.
+RÉMY : Le coup de chaud d'abord. Hier, les Houthis du Yémen ont revendiqué des attaques contre des installations énergétiques saoudiennes. Et les Gardiens de la révolution ont affirmé que quatre pétroliers avaient été touchés par des explosifs dans le détroit d'Ormuz. Résultat, le Brent a pris deux et demi pour cent.
+VIVIENNE : Et le coup de frais, c'est Donald Trump. Il dit ne rien chercher « d'immédiat » contre l'Iran.
+RÉMY : Et ça a suffi pour que le Brent recule de un pour cent ce matin. Le contrat de mars est un peu sous les quatre-vingt-dix dollars, soit environ quatre-vingt-quatre euros. Mais regarde bien : la baisse du matin n'efface qu'à peu près la moitié de la hausse d'hier. Le marché entend Trump, il ne le croit qu'à moitié.
+VIVIENNE : Et pour nous, il y a un effet en plus. L'euro est retombé tout près de son plus bas de l'année, sous un dollar zéro sept. Donc le plein ne profite pas de l'accalmie.
+
+VIVIENNE : Un mot des céréales, parce que le blé a décroché hier, plus que d'habitude.
+RÉMY : Oui, il est passé sous le bas de sa fourchette normale à Chicago. Les traders s'attendent à voir arriver davantage de blé russe et de la mer Noire. Et plus il y a de blé à vendre, moins il vaut cher. Aujourd'hui, le mouvement serait ordinaire entre cent quatre-vingt-quatre et cent quatre-vingt-onze euros la tonne.
+VIVIENNE : Et à Paris, même sanction. Sur Euronext, la tonne a fini à deux cent trente-quatre euros, en baisse de un peu plus de un pour cent. Une mauvaise nouvelle pour les agriculteurs, une bonne pour les éleveurs et les meuniers.
+
+VIVIENNE : Direction Wall Street, où la série de hausses s'est arrêtée hier soir. Et le coupable est tout trouvé.
+RÉMY : Les puces, encore. Le S&P cinq cents ne perd que zéro virgule quatre pour cent, à sept mille trois cent dix-huit points. Mais l'indice des semi-conducteurs, lui, plonge de plus de quatre et demi.
+VIVIENNE : Hier matin, on racontait le vote du Congrès contre les ventes de puces à la Chine. Là, le marché américain a enfin pu réagir. Et Nvidia a reçu une deuxième tuile dans la même journée.
+RÉMY : Exactement. L'agence de notation S&P, la cousine de l'indice, a abaissé la note de sa dette d'un cran, de double A à double A moins. Et elle prévient qu'elle pourrait recommencer. Ce qui est intéressant, c'est que l'argent n'est pas le problème, elle juge les finances toujours solides.
+VIVIENNE : Le problème, c'est la maison elle-même. En novembre, le patron, Jensen Huang, avait démissionné, puis le conseil d'administration l'avait remis en place onze jours plus tard.
+RÉMY : Et S&P doute que ce conseil contrôle vraiment ce qui se passe, notamment sur le respect des règles d'exportation. Les enquêtes n'ont pas établi d'infraction à ce stade. Mais pour une entreprise aussi surveillée, c'est une tache. L'action a perdu quatre virgule six pour cent.
+VIVIENNE : Et elle n'est pas tombée toute seule.
+RÉMY : Non, AMD a fait pire, presque six pour cent de baisse. Il faut dire qu'elle avait énormément monté la semaine d'avant. BlackRock prévenait justement que le thème de l'intelligence artificielle resterait très volatil en deux mille vingt-sept. On a eu la bande-annonce.
+VIVIENNE : Maintenant, la question, c'est ce que va faire Pékin. Le ministère chinois du Commerce promet des contre-mesures, sans dire lesquelles.
+RÉMY : Et le calendrier est serré. La trêve commerciale entre les deux pays expire le dix janvier. Donald Trump, lui, n'a toujours pas dit s'il signait la loi. S'il signe, on risque de commencer l'année avec un nouveau bras de fer. C'est aussi pour ça que Taïwan a lâché plus de trois et demi pour cent cette nuit.
+VIVIENNE : Mais alors, comment le S&P a fait pour limiter la casse ?
+RÉMY : L'argent n'est pas parti, il a changé de place. Costco, Visa et Mastercard gagnent autour de un et demi pour cent. Meta et Amazon montent aussi. Les investisseurs ont vendu ceux qui fabriquent les puces, et acheté ceux qui encaissent les courses de Noël.
+VIVIENNE : Ce qui est assez culotté, parce que le moral des ménages américains vient de s'effondrer.
+RÉMY : Oui, c'est la surprise de la journée. L'indice de confiance du Conference Board tombe à quatre-vingt-douze, alors que les économistes l'attendaient à cent deux. Les gens citent la Bourse qui a baissé, les taux et les prix. Pour l'instant, le marché préfère regarder ailleurs.
+VIVIENNE : Et ce matin, c'est le calme plat. Les futures ne bougent quasiment pas, et le VIX dort.
+RÉMY : Tout le monde attend l'inflation. Et pour situer, le S&P peut se promener entre sept mille quatre-vingts et sept mille six cent vingt points cette semaine sans que ça veuille dire grand-chose.
+
+VIVIENNE : En Europe, l'ambiance n'a rien à voir. On est partis pour une cinquième séance de hausse d'affilée.
+RÉMY : Le CAC quarante gagne un demi-point ce matin, à huit mille trois cent dix points. Francfort fait un peu mieux. Il y a peu de monde dans les salles de marché avant Noël, donc il ne faut pas surinterpréter. Le CAC est d'ailleurs bien installé au milieu de sa semaine normale, qui va de huit mille cent à huit mille cinq cent quinze.
+VIVIENNE : Ce sont encore les banques qui tirent, Société Générale et BNP Paribas en tête. Mais l'histoire qui me frappe, c'est Stellantis.
+RÉMY : Oui, parce que c'est le grand écart. L'action est première du CAC ce matin, avec plus de deux pour cent de hausse. Et au même moment, on apprend que l'usine de Rennes sera à l'arrêt pendant tout le mois de février.
+VIVIENNE : C'est là qu'on fabrique le Citroën C5 Aircross. L'usine est déjà fermée depuis la mi-décembre, et jusqu'au dix-huit janvier. La CFDT a fait le calcul : un seul mois de travail en trois mois, pour un site de mille huit cent cinquante salariés.
+RÉMY : La raison, ce sont des ventes trop faibles. Et ça complète ce qu'on disait hier, le marché européen grossit, mais pas pour tout le monde. La Bourse, elle, regarde autre chose. La presse italienne rapporte que Stellantis a vendu à Rio Tinto sa part dans une société minière spécialisée dans le cuivre, pour deux cent vingt-huit millions de dollars. Un peu de trésorerie qui rentre, en ce moment, ça ne se refuse pas.
+VIVIENNE : Autre nom connu, Vinci. Lundi, il se plaignait du fisc sur ses autoroutes françaises. Ce matin, il boucle l'achat de neuf autoroutes à péage… en Inde.
+RÉMY : Pour un milliard et demi d'euros. Attention, l'accord date de mars, donc ce n'est pas une réponse à l'impôt. Mais ça tombe bien, ça rend le groupe un peu moins dépendant de ses péages français. L'action prend un peu moins de un pour cent.
+VIVIENNE : Et puis Thales tourne une page. Le parquet national financier classe sans suite une enquête préliminaire pour corruption.
+RÉMY : C'est un nuage de moins, même si l'action n'a presque pas réagi. En dehors du CAC, en revanche, Eurazeo décroche de près de six pour cent. Le groupe investit dans des entreprises non cotées, et il prévient que son portefeuille vaudra sept à neuf pour cent de moins cette année. Avec des taux élevés, ces sociétés-là se revendent moins cher.
+VIVIENNE : Et les puces européennes ?
+RÉMY : Elles ont payé hier. Soitec a fini en baisse de près de neuf pour cent, et ASML de plus de trois. Ce matin, ça se stabilise, mais personne ne se précipite pour racheter.
+
+VIVIENNE : On termine avec ce qu'il faut surveiller. Et le rendez-vous, il est à quatorze heures trente.
+RÉMY : L'inflation PCE de novembre, oui. Les économistes attendent trois virgule sept pour cent sur un an, un tout petit peu moins que le mois d'avant, grâce à l'essence. Une bonne surprise soulagerait tout le monde, le bitcoin compris. Une mauvaise, avec des ménages aussi inquiets, ce serait le pire mélange pour la Fed.
+VIVIENNE : Ajoute la réponse de Pékin et la signature de Donald Trump, qui peuvent tomber à tout moment. Et demain, attention, les Bourses ferment plus tôt pour le réveillon.
+RÉMY : Avec peu de monde aux commandes, le moindre titre peut faire bouger les prix plus que d'habitude. Garde ça en tête si tu vois un gros mouvement.
+VIVIENNE : Merci Rémy. Bonne route Erwan, et à demain pour l'épisode du réveillon !
+RÉMY : À demain Erwan !
