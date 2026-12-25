@@ -1,0 +1,56 @@
+VIVIENNE : Joyeux Noël Erwan ! Vendredi vingt-cinq décembre. Les Bourses dorment, alors aujourd'hui on fait court, avec Rémy qui a quand même mis son réveil.
+RÉMY : Joyeux Noël Erwan ! Trois histoires au pied du sapin. Le bitcoin s'est offert un chiffre rond, pile au moment de sa grosse échéance. Donald Trump a finalement tranché sur la loi des puces, et ce n'est pas ce que le marché attendait. Et la Bourse de Paris monte, mais elle finit l'année loin derrière ses voisines.
+
+VIVIENNE : On commence par le bitcoin, parce que lui, il travaille le jour de Noël. Et hier, on te donnait rendez-vous ce matin pour l'expiration des options.
+RÉMY : Eh bien, elle est passée, à neuf heures, et sans casse. Dans la demi-heure d'avant, le bitcoin a franchi les cinquante mille dollars, pour la première fois depuis deux semaines. Il est un peu retombé, puis il est revenu. À l'heure où on enregistre, il tourne juste autour de ce seuil.
+VIVIENNE : Donc le sommet de mardi, qu'on te présentait comme le prochain obstacle, il est derrière nous. Ça fait quatre pour cent de mieux en vingt-quatre heures, et neuf sur la semaine.
+RÉMY : Et cette fois, il y a de vrais acheteurs derrière. Les ETF américains sur le bitcoin ont reçu deux cent quatre-vingt-deux millions de dollars hier, d'après les relevés de Farside. C'est leur meilleure journée depuis le huit décembre.
+VIVIENNE : Je mets quand même un bémol. La semaine d'avant, ces mêmes fonds avaient perdu neuf cents millions. On est loin d'avoir tout récupéré.
+RÉMY : C'est juste. Mais il y a un autre détail qui me plaît. Mercredi, les parieurs à effet de levier recommençaient à payer pour jouer la hausse. Ce matin, le funding est retombé à zéro. Le prix grimpe donc sans que tout le monde s'endette pour le suivre, et c'est plus sain qu'une hausse à crédit.
+VIVIENNE : Maintenant, il faut tenir. Et les fonds américains sont fermés aujourd'hui, donc cet appui-là disparaît jusqu'à lundi.
+RÉMY : Voilà, avec un marché très creux tout le week-end. Pour aujourd'hui, l'agitation ordinaire irait de quarante-sept mille six cents à cinquante-deux mille trois cents dollars. Repasser sous le bas, ce serait effacer tout le cadeau de Noël. Et sur Polymarket, on donne quarante-cinq pour cent de chances d'aller toucher cinquante-deux mille cinq cents avant le Nouvel An. Hier, c'était à peine plus d'une sur quatre.
+
+VIVIENNE : L'ether, lui, passe son tour. Ces derniers jours, il courait plus vite que le bitcoin, et là, c'est l'inverse.
+RÉMY : Oui, il ne prend que un et demi pour cent, vers mille cinq cent quatre-vingt-dix dollars. Il a goûté aux mille six cents hier, sans y rester. Rien d'inquiétant, mais l'avance qu'il avait prise cette semaine a disparu.
+
+VIVIENNE : Passons au pétrole, avec une drôle de dispute à distance. L'Iran affirme que trois pétroliers ont encore sauté sur des mines hier, à Ormuz.
+RÉMY : Et le secrétaire américain au Trésor, Scott Bessent, répond que les Gardiens de la révolution mentent, et que le détroit reste ouvert. On n'a pas trouvé de confirmation indépendante, ni d'un côté ni de l'autre. Le marché, lui, n'a pas voulu choisir. Le Brent termine la semaine à peu près où il l'avait commencée.
+VIVIENNE : Et le gaz européen, lui, continue de fondre. Encore quatre pour cent de moins hier.
+RÉMY : Là, il y a une explication en plus de l'Iran. Les bateaux de gaz liquéfié arrivent en masse, environ trente pour cent de plus que l'an dernier en décembre. Ça tombe bien, parce que les réserves européennes ne sont remplies qu'à un peu plus de la moitié. L'hiver n'est pas encore gagné.
+VIVIENNE : Et puis il y a l'aluminium, qui s'enfonce. Plus de six pour cent perdus en une semaine, et un plus bas depuis plus d'un an.
+RÉMY : En novembre, on se l'arrachait, parce que le métal disponible manquait. Cette pénurie se dénoue, et les traders regardent déjà l'an prochain, où on attend trop de production. C'est mauvais pour les producteurs, mais c'est de l'air pour ceux qui en achètent, dans l'automobile ou l'emballage.
+
+VIVIENNE : L'autre grande nouvelle est tombée hier en début de soirée, quand tu préparais sans doute le réveillon. Donald Trump va signer la loi sur les puces.
+RÉMY : Et ça, c'est un vrai retournement. Hier matin, on te racontait que plusieurs médias voyaient venir un veto. Il a appelé NBC pour dire, je cite : « Je pense que cette loi peut causer beaucoup de problèmes, mais je vais la signer. »
+VIVIENNE : C'est assez rare, un président qui signe un texte en expliquant qu'il est mauvais.
+RÉMY : Il n'avait pas vraiment le choix. La Chambre l'a voté à trois cent trente et une voix contre zéro. Avec un veto, il risquait surtout une défaite humiliante. Les parieurs de Polymarket donnent maintenant environ sept chances sur dix de voir la signature avant le trente et un décembre.
+VIVIENNE : Et concrètement, qu'est-ce qui change pour les fabricants ?
+RÉMY : Les puces exportées devront pouvoir dire où elles se trouvent, pour éviter la contrebande vers la Chine. Et surtout, Washington veut entraîner ses alliés. Soit ils adoptent des règles aussi dures, soit les États-Unis limitent eux-mêmes leurs ventes de machines à la Chine.
+VIVIENNE : Et là, ça nous concerne directement, parce que la reine mondiale de ces machines, c'est ASML, aux Pays-Bas. Ursula von der Leyen demande d'ailleurs à Washington de trouver un terrain d'entente avant d'appliquer la loi.
+RÉMY : Et regarde l'horaire. L'annonce est arrivée dans la dernière heure de Wall Street, alors que Paris et Amsterdam étaient fermés depuis longtemps. Les valeurs européennes des puces ont fini en hausse, mais sans connaître la nouvelle. Leur vraie réaction, on l'aura lundi.
+VIVIENNE : Reste la réponse de Pékin, qui menace toujours de couper les terres rares. La trêve sur les droits de douane n'a que deux jours, et elle va déjà passer un test.
+
+VIVIENNE : Alors, à Wall Street, comment ils ont pris la nouvelle ? Plutôt bien, en fait.
+RÉMY : Oui, le S&P cinq cents a quand même gagné zéro virgule sept pour cent, à sept mille quatre cent trente et un points. C'est sa meilleure clôture depuis la mi-novembre. Mais dans les puces, on a senti le coup de froid. Nvidia a rendu une partie de sa hausse, et AMD a fini en baisse de plus de un pour cent.
+VIVIENNE : Et la séance d'hier ouvrait une période que les Américains adorent, le rallye du Père Noël. Les cinq dernières séances de décembre, et les deux premières de janvier.
+RÉMY : Statistiquement, elle est plutôt généreuse, un peu plus de un pour cent de gain en moyenne. Sauf que le Père Noël a posé un lapin trois années de suite. C'est la plus longue série d'échecs depuis mille neuf cent soixante-neuf, d'après CNBC. Donc c'est une jolie tradition, pas une garantie.
+VIVIENNE : Et la valeur de saison, c'est Generac, un fabricant de groupes électrogènes. Presque sept pour cent de hausse.
+RÉMY : Une tempête a provoqué des coupures de courant dans la région de New York. On ne fait pas meilleure publicité pour un générateur. Et la banque TD Cowen venait en plus de recommander le titre.
+VIVIENNE : Un mot aussi de la cybersécurité, toujours en tête de nos marchés porteurs. Elle vient de battre de nouveaux records.
+RÉMY : Et elle profite d'une peur qu'on a vue sur le bitcoin toute la semaine. Si l'intelligence artificielle apprend à trouver des failles dans le chiffrement, toutes les entreprises vont devoir changer leurs serrures. Ceux qui vendent les serrures se frottent les mains.
+
+VIVIENNE : En Europe, le CAC quarante a bien signé sa sixième hausse de suite, avec un petit gain de zéro virgule trois pour cent. Il s'arrête à huit mille trois cent quatre-vingt-deux points pour le long week-end.
+RÉMY : Mais prends un peu de recul, parce que le bilan de l'année est moins joli. Depuis janvier, le CAC gagne à peine trois pour cent. L'indice large européen, le Stoxx six cents, en prend onze.
+VIVIENNE : Ah oui, quand même. Et c'est quoi, le problème français ?
+RÉMY : Reuters cite deux inquiétudes, les finances publiques et la présidentielle de deux mille vingt-sept. BlackRock dit un peu la même chose côté dette, puisqu'il se tient à distance des emprunts d'État de la zone euro, en citant le budget français. Et l'élection, elle, est encore devant nous.
+VIVIENNE : L'euro aussi a passé une sale année. Il a perdu près de neuf pour cent face au dollar, sa pire baisse annuelle depuis onze ans.
+RÉMY : Et ça change tout pour un épargnant français. Le S&P gagne environ huit et demi pour cent cette année, en dollars. Mais pour quelqu'un qui le détient en euros, sans couverture de change, ça fait plutôt dans les dix-neuf. La moitié du gain vient de la monnaie, pas des entreprises. Et ça marche aussi dans l'autre sens, si l'euro se reprend.
+VIVIENNE : Côté entreprises, il y a un gros cadeau dans le tabac. Le britannique Imperial Brands, connu pour les cigarettes Winston et le papier Rizla, est prêt à se laisser racheter.
+RÉMY : Par deux concurrents qui se partageraient la maison, l'américain Altria et Japan Tobacco. Ils proposent trente milliards de livres, après s'être fait refuser plusieurs offres plus basses. La direction dit maintenant qu'elle penche pour le oui, et l'action a pris presque cinq pour cent. Ils ont jusqu'au quinze janvier pour conclure.
+VIVIENNE : Et chez nous, Orange a signé pour mettre cinq de ses centres de données dans une société commune avec l'investisseur Morrison.
+RÉMY : L'idée est maligne. Avec l'intelligence artificielle, tout le monde veut des data centers, mais ça coûte une fortune. Orange apporte les bâtiments et les clients, Morrison apporte l'argent pour agrandir. Il manque encore les autorisations, et ce sera pour le premier semestre.
+
+VIVIENNE : On te laisse retourner à tes cadeaux, avec deux choses à garder en tête. D'abord, la tenue du bitcoin ce week-end, sans les fonds américains pour le soutenir.
+RÉMY : Et ensuite lundi matin, l'ouverture des valeurs européennes des puces, à commencer par ASML. Attention, Londres restera fermée ce jour-là, donc il y aura encore peu de monde. Et si Trump signe ou si Pékin riposte d'ici là, l'ambiance ne sera plus la même.
+VIVIENNE : Merci Rémy. Très joyeux Noël à toi et à tes proches, Erwan !
+RÉMY : Profite bien, et ne reprends pas trop de bûche. À demain !

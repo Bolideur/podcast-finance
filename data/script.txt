@@ -1,69 +1,56 @@
-VIVIENNE : Bonjour Erwan ! Jeudi vingt-quatre décembre, c'est l'épisode du réveillon. Rémy a promis de faire plus court que la liste au Père Noël.
-RÉMY : Salut Erwan. Promis. Trois histoires ce matin. Washington et Pékin prolongent leur trêve commerciale, et les puces respirent. L'inflation américaine a déçu, et Wall Street a décidé de ne pas l'entendre. Et au Japon, Nissan s'envole, ce qui met Renault dans une position assez drôle.
-VIVIENNE : Avant ça, le bitcoin, qui a tenu bon, et qui a un gros rendez-vous demain matin, pendant que tu ouvriras tes cadeaux.
+VIVIENNE : Joyeux Noël Erwan ! Vendredi vingt-cinq décembre. Les Bourses dorment, alors aujourd'hui on fait court, avec Rémy qui a quand même mis son réveil.
+RÉMY : Joyeux Noël Erwan ! Trois histoires au pied du sapin. Le bitcoin s'est offert un chiffre rond, pile au moment de sa grosse échéance. Donald Trump a finalement tranché sur la loi des puces, et ce n'est pas ce que le marché attendait. Et la Bourse de Paris monte, mais elle finit l'année loin derrière ses voisines.
 
-VIVIENNE : Le bitcoin, donc. Hier, on se demandait s'il allait se réinstaller au-dessus de son plafond, ou si le bond de mardi n'était qu'un feu de paille.
-RÉMY : Il a mis du temps à répondre. Toute la journée d'hier, il est resté juste en dessous, et il n'est repassé au-dessus que ce matin. On le trouve tout près de quarante-huit mille dollars, en hausse de sept pour cent sur la semaine. C'est plutôt bon signe, même si une matinée de réveillon, ça ne prouve pas grand-chose.
-VIVIENNE : Et il a encaissé une mauvaise nouvelle au passage, puisque l'inflation est sortie trop haute hier après-midi.
-RÉMY : Oui, il a glissé vers quarante-six mille, puis il a tout repris. Un marché qui remonte après une mauvaise nouvelle, c'est souvent que les vendeurs s'essoufflent. Le prochain obstacle, c'est le sommet de mardi, à quarante-neuf mille cinq cents.
-VIVIENNE : Sur Polymarket, la peur recule aussi. Un bitcoin à quarante mille dollars avant la fin de l'année, les parieurs n'y croient plus qu'à six pour cent. La probabilité a fondu de plus de moitié en un jour.
-RÉMY : Il reste quand même l'échéance de demain. Plus de dix milliards de dollars d'options arrivent à expiration le jour de Noël, d'après CoinDesk. Et beaucoup de traders ont gardé des assurances contre une chute, jusqu'à trente-cinq mille dollars.
-VIVIENNE : Donc les gens montent dans la voiture, mais ils gardent la ceinture.
-RÉMY : Voilà. Et une fois ces contrats éteints, le prix peut bouger plus librement, dans un sens ou dans l'autre, avec très peu de monde pour amortir. Une journée normale, aujourd'hui, ça va de quarante-cinq mille sept cents à cinquante mille deux cents dollars.
-VIVIENNE : L'autre info crypto, elle vient de Chine. Pékin avait déjà interdit de miner du bitcoin. Maintenant, il veut interdire de fabriquer les machines.
-RÉMY : C'est un projet, ouvert aux commentaires jusqu'au vingt et un janvier. Il viserait la production, la vente, et même la réparation des appareils. Or les grands fabricants mondiaux sont justement chinois, et on ne sait pas si les machines destinées à l'export seraient épargnées. Si ce n'est pas le cas, les mineurs du monde entier auront un problème d'approvisionnement.
+VIVIENNE : On commence par le bitcoin, parce que lui, il travaille le jour de Noël. Et hier, on te donnait rendez-vous ce matin pour l'expiration des options.
+RÉMY : Eh bien, elle est passée, à neuf heures, et sans casse. Dans la demi-heure d'avant, le bitcoin a franchi les cinquante mille dollars, pour la première fois depuis deux semaines. Il est un peu retombé, puis il est revenu. À l'heure où on enregistre, il tourne juste autour de ce seuil.
+VIVIENNE : Donc le sommet de mardi, qu'on te présentait comme le prochain obstacle, il est derrière nous. Ça fait quatre pour cent de mieux en vingt-quatre heures, et neuf sur la semaine.
+RÉMY : Et cette fois, il y a de vrais acheteurs derrière. Les ETF américains sur le bitcoin ont reçu deux cent quatre-vingt-deux millions de dollars hier, d'après les relevés de Farside. C'est leur meilleure journée depuis le huit décembre.
+VIVIENNE : Je mets quand même un bémol. La semaine d'avant, ces mêmes fonds avaient perdu neuf cents millions. On est loin d'avoir tout récupéré.
+RÉMY : C'est juste. Mais il y a un autre détail qui me plaît. Mercredi, les parieurs à effet de levier recommençaient à payer pour jouer la hausse. Ce matin, le funding est retombé à zéro. Le prix grimpe donc sans que tout le monde s'endette pour le suivre, et c'est plus sain qu'une hausse à crédit.
+VIVIENNE : Maintenant, il faut tenir. Et les fonds américains sont fermés aujourd'hui, donc cet appui-là disparaît jusqu'à lundi.
+RÉMY : Voilà, avec un marché très creux tout le week-end. Pour aujourd'hui, l'agitation ordinaire irait de quarante-sept mille six cents à cinquante-deux mille trois cents dollars. Repasser sous le bas, ce serait effacer tout le cadeau de Noël. Et sur Polymarket, on donne quarante-cinq pour cent de chances d'aller toucher cinquante-deux mille cinq cents avant le Nouvel An. Hier, c'était à peine plus d'une sur quatre.
 
-VIVIENNE : L'ether, de son côté, continue d'aller plus vite que le bitcoin.
-RÉMY : Il prend près de trois pour cent en vingt-quatre heures, vers mille cinq cent soixante-cinq dollars. En revanche, l'argent qui revenait dans les ETF ether, dont je te parlais hier… la série s'est déjà arrêtée, avec une petite sortie mercredi, selon les relevés publiés par KuCoin.
-VIVIENNE : Donc le prix monte sans ce soutien-là. À surveiller à la rentrée, quand les vrais volumes reviendront.
+VIVIENNE : L'ether, lui, passe son tour. Ces derniers jours, il courait plus vite que le bitcoin, et là, c'est l'inverse.
+RÉMY : Oui, il ne prend que un et demi pour cent, vers mille cinq cent quatre-vingt-dix dollars. Il a goûté aux mille six cents hier, sans y rester. Rien d'inquiétant, mais l'avance qu'il avait prise cette semaine a disparu.
 
-VIVIENNE : Le grand sujet du jour, maintenant : la trêve entre les États-Unis et la Chine. Hier, on s'inquiétait de la voir expirer dans deux semaines.
-RÉMY : C'est réglé, au moins sur le papier. Le secrétaire au Trésor, Scott Bessent, a annoncé une prolongation de six mois, jusqu'au dix juillet. Les droits de douane restent donc plafonnés, et on ne commence pas l'année avec une nouvelle guerre des tarifs.
-VIVIENNE : Sauf que la loi sur les puces, elle, est toujours sur le bureau de Donald Trump.
-RÉMY : Et c'est là que ça devient intéressant. Au Wall Street Journal, il a dit que ce texte provoquerait probablement, je cite, « une guerre commerciale à grande échelle, et pire ». Pour un président qui doit décider s'il signe, c'est un gros indice. Plusieurs médias américains y voient un veto qui se prépare.
-VIVIENNE : Il pourrait vraiment bloquer un texte voté à l'unanimité ?
-RÉMY : Il peut essayer, mais le Congrès a largement les voix pour passer outre. Il a jusqu'aux tout premiers jours de janvier pour trancher. Et en face, Pékin a sorti sa menace. Selon Reuters, la Chine étudie une interdiction pure et simple d'exporter ses terres rares si la loi passe.
-VIVIENNE : Les terres rares, ce sont ces métaux qu'on trouve dans les moteurs électriques, les éoliennes, les missiles. Et là, l'Europe serait touchée autant que l'Amérique.
-RÉMY : Exactement. Ce matin, Pékin se dit prêt à un dialogue « constructif », donc le ton reste poli. Mais retiens bien que la trêve couvre les droits de douane, pas les puces. Le vrai bras de fer est seulement repoussé de quelques jours.
+VIVIENNE : Passons au pétrole, avec une drôle de dispute à distance. L'Iran affirme que trois pétroliers ont encore sauté sur des mines hier, à Ormuz.
+RÉMY : Et le secrétaire américain au Trésor, Scott Bessent, répond que les Gardiens de la révolution mentent, et que le détroit reste ouvert. On n'a pas trouvé de confirmation indépendante, ni d'un côté ni de l'autre. Le marché, lui, n'a pas voulu choisir. Le Brent termine la semaine à peu près où il l'avait commencée.
+VIVIENNE : Et le gaz européen, lui, continue de fondre. Encore quatre pour cent de moins hier.
+RÉMY : Là, il y a une explication en plus de l'Iran. Les bateaux de gaz liquéfié arrivent en masse, environ trente pour cent de plus que l'an dernier en décembre. Ça tombe bien, parce que les réserves européennes ne sont remplies qu'à un peu plus de la moitié. L'hiver n'est pas encore gagné.
+VIVIENNE : Et puis il y a l'aluminium, qui s'enfonce. Plus de six pour cent perdus en une semaine, et un plus bas depuis plus d'un an.
+RÉMY : En novembre, on se l'arrachait, parce que le métal disponible manquait. Cette pénurie se dénoue, et les traders regardent déjà l'an prochain, où on attend trop de production. C'est mauvais pour les producteurs, mais c'est de l'air pour ceux qui en achètent, dans l'automobile ou l'emballage.
 
-VIVIENNE : À Wall Street, en tout cas, on a choisi de voir le bon côté. Le S&P cinq cents a gagné zéro virgule huit pour cent hier, et tous les secteurs ont fini dans le vert.
-RÉMY : Il clôture à sept mille trois cent soixante-dix-huit points, son plus haut depuis trois semaines. Et le moteur, c'est celui qui était en panne la veille. Nvidia reprend plus de quatre pour cent, et efface presque toute sa chute de mardi.
-VIVIENNE : La trêve l'a aidé, mais il y a surtout un client qui sort du lot.
-RÉMY : SpaceX, l'entreprise d'Elon Musk. D'après le New York Times, elle serait en route pour acheter environ deux cent cinquante milliards de dollars de puces Nvidia l'an prochain. Pour te donner une idée, ce serait à peu près le tiers des ventes attendues de Nvidia sur l'année.
-VIVIENNE : Un seul client pour un tiers des ventes… C'est une bonne nouvelle, ou c'est un peu inquiétant ?
-RÉMY : Les deux. À court terme, ça veut dire que même sans la Chine, la demande est énorme. Mais il faut que SpaceX puisse payer, et rien que pour les livraisons du premier semestre, elle a déjà emprunté quarante milliards. C'est exactement le risque que pointe BlackRock pour l'an prochain : tellement de dettes liées à l'intelligence artificielle que l'argent finit par coûter plus cher à tout le monde.
-VIVIENNE : L'autre rebond du jour, c'est Anthropic, dont on racontait l'entrée ratée dans le Nasdaq cent. L'action a bondi de plus de dix pour cent.
-RÉMY : Et sa valeur en Bourse repasse au-dessus de deux mille milliards de dollars, selon MarketWatch. Les analystes voient encore de la marge pour l'an prochain. Mais des écarts pareils en trois séances, ça dit surtout que personne ne sait vraiment combien vaut une entreprise aussi jeune.
+VIVIENNE : L'autre grande nouvelle est tombée hier en début de soirée, quand tu préparais sans doute le réveillon. Donald Trump va signer la loi sur les puces.
+RÉMY : Et ça, c'est un vrai retournement. Hier matin, on te racontait que plusieurs médias voyaient venir un veto. Il a appelé NBC pour dire, je cite : « Je pense que cette loi peut causer beaucoup de problèmes, mais je vais la signer. »
+VIVIENNE : C'est assez rare, un président qui signe un texte en expliquant qu'il est mauvais.
+RÉMY : Il n'avait pas vraiment le choix. La Chambre l'a voté à trois cent trente et une voix contre zéro. Avec un veto, il risquait surtout une défaite humiliante. Les parieurs de Polymarket donnent maintenant environ sept chances sur dix de voir la signature avant le trente et un décembre.
+VIVIENNE : Et concrètement, qu'est-ce qui change pour les fabricants ?
+RÉMY : Les puces exportées devront pouvoir dire où elles se trouvent, pour éviter la contrebande vers la Chine. Et surtout, Washington veut entraîner ses alliés. Soit ils adoptent des règles aussi dures, soit les États-Unis limitent eux-mêmes leurs ventes de machines à la Chine.
+VIVIENNE : Et là, ça nous concerne directement, parce que la reine mondiale de ces machines, c'est ASML, aux Pays-Bas. Ursula von der Leyen demande d'ailleurs à Washington de trouver un terrain d'entente avant d'appliquer la loi.
+RÉMY : Et regarde l'horaire. L'annonce est arrivée dans la dernière heure de Wall Street, alors que Paris et Amsterdam étaient fermés depuis longtemps. Les valeurs européennes des puces ont fini en hausse, mais sans connaître la nouvelle. Leur vraie réaction, on l'aura lundi.
+VIVIENNE : Reste la réponse de Pékin, qui menace toujours de couper les terres rares. La trêve sur les droits de douane n'a que deux jours, et elle va déjà passer un test.
 
-VIVIENNE : Et pourtant, le chiffre qu'on attendait à quatorze heures trente n'était pas bon.
-RÉMY : Non. L'inflation PCE est restée à trois virgule huit pour cent sur un an, alors qu'on espérait une petite baisse. Et si tu enlèves l'énergie et l'alimentation, elle est à trois virgule quatre, son plus haut depuis trois ans. Donc ce n'est pas seulement la faute du pétrole. Les prix montent un peu partout.
-VIVIENNE : Avec une économie qui tourne à plein régime, en plus. La croissance américaine de l'été est confirmée à plus de quatre pour cent.
-RÉMY : Ce qui enlève à la Fed toute excuse pour attendre. Sur Polymarket, une hausse des taux fin janvier est maintenant donnée à près de quatre-vingt-huit pour cent.
-VIVIENNE : Alors pourquoi la Bourse n'a pas bronché ?
-RÉMY : Parce qu'elle s'y attendait déjà, et que ces taux plus hauts viennent d'une économie solide. Le jour où la croissance ralentira avec des taux pareils, ce sera une autre histoire. Et puis il y a l'ambiance. Le VIX, le baromètre de la peur, est tombé sous seize. Il a presque été divisé par deux en un mois.
-VIVIENNE : Ça, c'est confortable, mais ça veut aussi dire que plus grand monde n'est préparé à une mauvaise surprise.
-RÉMY : C'est vrai. Ce matin, les futures montent très légèrement. New York ferme à dix-neuf heures, heure de Paris. Et tant que le S&P reste entre sept mille deux cent soixante et sept mille cinq cents points, c'est une séance banale.
+VIVIENNE : Alors, à Wall Street, comment ils ont pris la nouvelle ? Plutôt bien, en fait.
+RÉMY : Oui, le S&P cinq cents a quand même gagné zéro virgule sept pour cent, à sept mille quatre cent trente et un points. C'est sa meilleure clôture depuis la mi-novembre. Mais dans les puces, on a senti le coup de froid. Nvidia a rendu une partie de sa hausse, et AMD a fini en baisse de plus de un pour cent.
+VIVIENNE : Et la séance d'hier ouvrait une période que les Américains adorent, le rallye du Père Noël. Les cinq dernières séances de décembre, et les deux premières de janvier.
+RÉMY : Statistiquement, elle est plutôt généreuse, un peu plus de un pour cent de gain en moyenne. Sauf que le Père Noël a posé un lapin trois années de suite. C'est la plus longue série d'échecs depuis mille neuf cent soixante-neuf, d'après CNBC. Donc c'est une jolie tradition, pas une garantie.
+VIVIENNE : Et la valeur de saison, c'est Generac, un fabricant de groupes électrogènes. Presque sept pour cent de hausse.
+RÉMY : Une tempête a provoqué des coupures de courant dans la région de New York. On ne fait pas meilleure publicité pour un générateur. Et la banque TD Cowen venait en plus de recommander le titre.
+VIVIENNE : Un mot aussi de la cybersécurité, toujours en tête de nos marchés porteurs. Elle vient de battre de nouveaux records.
+RÉMY : Et elle profite d'une peur qu'on a vue sur le bitcoin toute la semaine. Si l'intelligence artificielle apprend à trouver des failles dans le chiffrement, toutes les entreprises vont devoir changer leurs serrures. Ceux qui vendent les serrures se frottent les mains.
 
-VIVIENNE : En Europe, on file vers une sixième hausse d'affilée. Mais la séance sera courte : Paris ferme à quatorze heures cinq, et Francfort n'a même pas ouvert.
-RÉMY : Le CAC quarante grappille zéro virgule deux pour cent, à huit mille trois cent soixante-treize points, après une belle journée hier. Ses limites habituelles, aujourd'hui, seraient huit mille deux cent quatre-vingts et huit mille quatre cent soixante-dix. Avec une demi-séance et des bureaux vides, il a peu de chances d'aller les chercher.
-VIVIENNE : L'histoire du matin, c'est Renault, en tête de l'indice avec presque deux pour cent de hausse. Et la raison se trouve à Tokyo.
-RÉMY : Nissan a bondi de quatorze pour cent cette nuit. La presse japonaise raconte que Toyota discute avec lui, pour lui fournir des moteurs hybrides. Le journal Nikkei parle même d'une entrée au capital, mais là, Toyota dément.
-VIVIENNE : Et Renault, qui est le premier actionnaire de Nissan, a dû répondre qu'il n'était au courant de rien.
-RÉMY : C'est un peu vexant, mais financièrement, c'est tout bénéfice. Sa participation dans Nissan prend de la valeur. Et si une alliance se dessinait, Renault rappelle qu'il faudrait passer par lui. Pour Nissan, qui cherche de l'air, un accord avec Toyota sur les hybrides, ce serait une vraie bouée.
-VIVIENNE : Deuxième histoire, la famille Arnault fait le ménage dans ses étages. Elle veut racheter les dernières actions Christian Dior qui lui échappent, à quatre cent vingt-six euros pièce.
-RÉMY : Il faut savoir que Christian Dior, en Bourse, ce n'est pas la maison de couture. C'est la holding qui détient une grande part de LVMH, et la famille en a déjà plus de quatre-vingt-quinze pour cent. Le prix est à peine au-dessus du cours, donc personne ne va faire fortune. L'offre est attendue au premier trimestre.
-VIVIENNE : Et puis Michelin poursuit sa mue. On connaît les pneus, et là, il s'offre un danois, Impreg, qui répare les canalisations d'eau sans creuser de tranchée.
-RÉMY : Ça paraît loin du pneu, mais l'idée est la même : des résines et des matériaux souples très résistants. On tapisse l'intérieur du vieux tuyau, et il repart pour un tour. Avec les fuites dans les réseaux européens, le marché ne manque pas de travail. Le montant n'est pas communiqué.
+VIVIENNE : En Europe, le CAC quarante a bien signé sa sixième hausse de suite, avec un petit gain de zéro virgule trois pour cent. Il s'arrête à huit mille trois cent quatre-vingt-deux points pour le long week-end.
+RÉMY : Mais prends un peu de recul, parce que le bilan de l'année est moins joli. Depuis janvier, le CAC gagne à peine trois pour cent. L'indice large européen, le Stoxx six cents, en prend onze.
+VIVIENNE : Ah oui, quand même. Et c'est quoi, le problème français ?
+RÉMY : Reuters cite deux inquiétudes, les finances publiques et la présidentielle de deux mille vingt-sept. BlackRock dit un peu la même chose côté dette, puisqu'il se tient à distance des emprunts d'État de la zone euro, en citant le budget français. Et l'élection, elle, est encore devant nous.
+VIVIENNE : L'euro aussi a passé une sale année. Il a perdu près de neuf pour cent face au dollar, sa pire baisse annuelle depuis onze ans.
+RÉMY : Et ça change tout pour un épargnant français. Le S&P gagne environ huit et demi pour cent cette année, en dollars. Mais pour quelqu'un qui le détient en euros, sans couverture de change, ça fait plutôt dans les dix-neuf. La moitié du gain vient de la monnaie, pas des entreprises. Et ça marche aussi dans l'autre sens, si l'euro se reprend.
+VIVIENNE : Côté entreprises, il y a un gros cadeau dans le tabac. Le britannique Imperial Brands, connu pour les cigarettes Winston et le papier Rizla, est prêt à se laisser racheter.
+RÉMY : Par deux concurrents qui se partageraient la maison, l'américain Altria et Japan Tobacco. Ils proposent trente milliards de livres, après s'être fait refuser plusieurs offres plus basses. La direction dit maintenant qu'elle penche pour le oui, et l'action a pris presque cinq pour cent. Ils ont jusqu'au quinze janvier pour conclure.
+VIVIENNE : Et chez nous, Orange a signé pour mettre cinq de ses centres de données dans une société commune avec l'investisseur Morrison.
+RÉMY : L'idée est maligne. Avec l'intelligence artificielle, tout le monde veut des data centers, mais ça coûte une fortune. Orange apporte les bâtiments et les clients, Morrison apporte l'argent pour agrandir. Il manque encore les autorisations, et ce sera pour le premier semestre.
 
-VIVIENNE : Côté énergie, une bonne nouvelle pour les factures. Le gaz européen a encore perdu cinq pour cent hier.
-RÉMY : Il est à soixante-six euros et demi le mégawattheure, soit un quart de moins qu'il y a un mois. Donald Trump écarte toujours des frappes immédiates contre l'Iran, et ça dégonfle le gaz comme le pétrole. Le Brent de mars redescend vers quatre-vingt-deux euros.
-VIVIENNE : Mais sur l'eau, rien n'est réglé. Les Gardiens de la révolution parlent de pétroliers qui ont sauté sur des mines à Ormuz, et le blocus américain continue.
-RÉMY : Oui, et ça se voit ailleurs. Dans nos marchés porteurs, le transport maritime entre dans les cinq premiers, à la place du cloud. Les routes dangereuses, c'est mauvais pour tout le monde, sauf pour les armateurs, qui facturent plus cher.
-
-VIVIENNE : Un dernier mot pour ton café de demain matin, Erwan. L'arabica a pris plus de cinq pour cent hier.
-RÉMY : C'est sa plus forte hausse depuis octobre. Il fait trop sec dans les régions productrices du Brésil, et les stocks surveillés par la Bourse diminuent. Pas de panique pour le paquet du supermarché, ça met des mois à arriver dans les rayons. Mais si la pluie ne vient pas, on en reparlera.
-
-VIVIENNE : On termine avec ce qu'il faut garder à l'œil. Demain, tout est fermé, sauf le bitcoin, qui ne connaît pas Noël.
-RÉMY : Donc regarde-le demain matin, autour de l'expiration des options. Ensuite, il y a la décision de Donald Trump sur les puces, qui peut tomber à n'importe quel moment. Paris et New York rouvrent lundi, et mercredi, la Fed doit publier le compte rendu de sa dernière réunion.
-VIVIENNE : Merci Rémy. Erwan, sois prudent sur la route ce soir, et passe un très joyeux Noël !
-RÉMY : Joyeux Noël Erwan, profite bien des tiens !
+VIVIENNE : On te laisse retourner à tes cadeaux, avec deux choses à garder en tête. D'abord, la tenue du bitcoin ce week-end, sans les fonds américains pour le soutenir.
+RÉMY : Et ensuite lundi matin, l'ouverture des valeurs européennes des puces, à commencer par ASML. Attention, Londres restera fermée ce jour-là, donc il y aura encore peu de monde. Et si Trump signe ou si Pékin riposte d'ici là, l'ambiance ne sera plus la même.
+VIVIENNE : Merci Rémy. Très joyeux Noël à toi et à tes proches, Erwan !
+RÉMY : Profite bien, et ne reprends pas trop de bûche. À demain !
