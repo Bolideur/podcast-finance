@@ -1,79 +1,79 @@
 {
- "date": "2026-12-25",
- "genere_a": "2026-12-25T09:50+01:00",
+ "date": "2026-12-26",
+ "genere_a": "2026-12-26T09:50+01:00",
  "BTC": {
-  "prix": 49933.8,
-  "var_24h_pct": 4.08,
-  "var_7j_pct": 9.26,
+  "prix": 49080.8,
+  "var_24h_pct": -1.69,
+  "var_7j_pct": 4.34,
   "haut_30j": 62139.1,
   "bas_30j": 40702.6,
-  "mm50": 56608.45,
-  "mm200": 68445.29,
+  "mm50": 56073.85,
+  "mm200": 68381.9,
   "seances_recentes": {
-   "2026-12-23": [
-    48079.8,
-    46075.1
-   ],
    "2026-12-24": [
     49918.9,
     46858.8
    ],
    "2026-12-25": [
-    50314.0,
+    51340.0,
     49081.9
+   ],
+   "2026-12-26": [
+    50085.4,
+    48709.4
    ]
   },
   "ranges": {
    "day": [
-    47602.1786,
-    52265.4214
+    46673.6286,
+    51487.9714
    ],
    "week": [
-    43764.9095,
-    56102.6905
+    42712.023,
+    55449.577
    ],
-   "atr14": 2331.6214
+   "atr14": 2407.1714
   },
-  "funding_8h_pct": -0.0002,
-  "open_interest": 34175.916100000184,
-  "dvol": 61.11
+  "funding_8h_pct": -0.0018,
+  "open_interest": 34857.342400000176,
+  "dvol": 61.13
  },
  "ETH": {
-  "prix": 1590.32,
-  "var_24h_pct": 1.55,
-  "var_7j_pct": 5.0,
+  "prix": 1566.08,
+  "var_24h_pct": -1.49,
+  "var_7j_pct": 0.18,
   "haut_30j": 1752.33,
   "bas_30j": 1240.01,
-  "mm50": 1662.74,
-  "mm200": 2035.21,
+  "mm50": 1649.3,
+  "mm200": 2034.84,
   "seances_recentes": {
-   "2026-12-23": [
-    1547.82,
-    1481.53
-   ],
    "2026-12-24": [
     1602.62,
     1519.98
    ],
    "2026-12-25": [
-    1591.93,
+    1625.42,
     1554.62
+   ],
+   "2026-12-26": [
+    1592.88,
+    1551.26
    ]
   },
   "ranges": {
    "day": [
-    1501.6964,
-    1678.9436
+    1474.2571,
+    1657.9029
    ],
    "week": [
-    1355.8441,
-    1824.7959
+    1323.1396,
+    1809.0204
    ],
-   "atr14": 88.6236
+   "atr14": 91.8229
   },
-  "funding_8h_pct": -0.0033,
-  "open_interest": 669234.2910000015,
-  "dvol": 68.81
+  "funding_8h_pct": -0.0016,
+  "open_interest": 688328.3630000018,
+  "dvol": 66.68
  },
  "indices": {
   "S&P 500": {
@@ -1361,7 +1361,7 @@
      ],
      "atr14": 2.9207
     },
-    "dernier_eur": 84.7346
+    "dernier_eur": 85.0614
    },
    "WTI": {
     "dernier": 80.93,
@@ -1386,7 +1386,7 @@
       80.23999786376953
      ]
     },
-    "dernier_eur": 75.5239
+    "dernier_eur": 75.8152
    },
    "gaz européen TTF": {
     "dernier": 63.84,
@@ -1436,7 +1436,7 @@
       3.384999990463257
      ]
     },
-    "dernier_eur": 3.2139
+    "dernier_eur": 3.2263
    },
    "fioul / diesel": {
     "dernier": 3.16,
@@ -1461,7 +1461,7 @@
       3.1565001010894775
      ]
     },
-    "dernier_eur": 2.9489
+    "dernier_eur": 2.9603
    }
   },
   "refuges": {
@@ -1499,7 +1499,7 @@
      ],
      "atr14": 89.7722
     },
-    "dernier_eur": 3403.1006
+    "dernier_eur": 3416.2284
    },
    "argent": {
     "dernier": 42.424,
@@ -1524,7 +1524,7 @@
       42.28499984741211
      ]
     },
-    "dernier_eur": 39.5901
+    "dernier_eur": 39.7428
    }
   },
   "industrie": {
@@ -1562,7 +1562,7 @@
      ],
      "atr14": 0.0936
     },
-    "dernier_eur": 5.0906
+    "dernier_eur": 5.1102
    },
    "aluminium": {
     "dernier": 2735.5,
@@ -1587,7 +1587,7 @@
       2735.5
      ]
     },
-    "dernier_eur": 2552.7687
+    "dernier_eur": 2562.6163
    },
    "minerai de fer": {
     "dernier": 88.81,
@@ -1612,7 +1612,7 @@
       88.80999755859375
      ]
     },
-    "dernier_eur": 82.8775
+    "dernier_eur": 83.1972
    }
   },
   "alimentaire": {
@@ -1650,7 +1650,7 @@
      ],
      "atr14": 11.625
     },
-    "eur_par_tonne": 188.68
+    "eur_par_tonne": 189.4
    },
    "maïs": {
     "dernier": 445.75,
@@ -1675,7 +1675,7 @@
       445.5
      ]
     },
-    "eur_par_tonne": 163.76
+    "eur_par_tonne": 164.39
    },
    "soja": {
     "dernier": 1279.0,
@@ -1700,7 +1700,7 @@
       1278.0
      ]
     },
-    "eur_par_tonne": 438.56
+    "eur_par_tonne": 440.25
    },
    "riz": {
     "dernier": 19.58,
@@ -1725,7 +1725,7 @@
       19.225000381469727
      ]
     },
-    "dernier_eur": 18.2721
+    "dernier_eur": 18.3425
    },
    "sucre": {
     "dernier": 17.5,
@@ -1750,7 +1750,7 @@
       17.469999313354492
      ]
     },
-    "dernier_eur": 16.331
+    "dernier_eur": 16.394
    },
    "café": {
     "dernier": 293.15,
@@ -1775,7 +1775,7 @@
       291.25
      ]
     },
-    "dernier_eur": 273.5676
+    "dernier_eur": 274.6229
    },
    "cacao": {
     "dernier": 5692.0,
@@ -1792,7 +1792,7 @@
       5683.0
      ]
     },
-    "dernier_eur": 5311.7747
+    "dernier_eur": 5332.2654
    }
   },
   "fret_devises": {
@@ -1845,15 +1845,19 @@
     }
    },
    "euro / dollar": {
-    "dernier": 1.0716,
-    "date_derniere_seance": "2026-12-25",
-    "seance_du_jour": true,
-    "var_jour_pct": 0.39,
-    "var_semaine_pct": -0.14,
-    "var_mois_pct": -2.32,
+    "dernier": 1.0675,
+    "date_derniere_seance": "2026-12-24",
+    "seance_du_jour": false,
+    "var_jour_pct": -0.26,
+    "var_semaine_pct": 0.03,
+    "var_mois_pct": -2.62,
     "haut_52s": 1.2024,
     "bas_52s": 1.0665,
     "seances_recentes": {
+     "2026-12-22": [
+      1.0719377994537354,
+      1.067543387413025
+     ],
      "2026-12-23": [
       1.0705492496490479,
       1.0664619207382202
@@ -1861,20 +1865,16 @@
      "2026-12-24": [
       1.071926236152649,
       1.0673155784606934
-     ],
-     "2026-12-25": [
-      1.0715816020965576,
-      1.0697474479675293
      ]
     }
    },
    "dollar / yuan": {
-    "dernier": 6.6815,
-    "date_derniere_seance": "2026-12-25",
+    "dernier": 6.6803,
+    "date_derniere_seance": "2026-12-26",
     "seance_du_jour": true,
-    "var_jour_pct": -0.35,
-    "var_semaine_pct": -0.35,
-    "var_mois_pct": 0.26,
+    "var_jour_pct": -0.37,
+    "var_semaine_pct": -0.37,
+    "var_mois_pct": 0.24,
     "haut_52s": 6.9965,
     "bas_52s": 6.648,
     "seances_recentes": {
@@ -1886,9 +1886,9 @@
       6.7052001953125,
       6.7052001953125
      ],
-     "2026-12-25": [
-      6.686600208282471,
-      6.668799877166748
+     "2026-12-26": [
+      6.680799961090088,
+      6.671299934387207
      ]
     }
    },
@@ -2221,6 +2221,18 @@
     "volume_relatif": 0.7
    },
    {
+    "ticker": "GLUX.PA",
+    "nom": "luxe",
+    "famille": "thème",
+    "relatif_pct": {
+     "1s": -2.32,
+     "1m": -5.94,
+     "3m": 9.35
+    },
+    "score": 0.36,
+    "volume_relatif": 0.42
+   },
+   {
     "ticker": "KWEB",
     "nom": "tech chinoise",
     "famille": "zone",
@@ -2231,18 +2243,6 @@
     },
     "score": -0.1,
     "volume_relatif": 0.7
-   },
-   {
-    "ticker": "GLUX.PA",
-    "nom": "luxe",
-    "famille": "thème",
-    "relatif_pct": {
-     "1s": -4.65,
-     "1m": -4.23,
-     "3m": 8.33
-    },
-    "score": -0.18,
-    "volume_relatif": 0.53
    },
    {
     "ticker": "XLB",
@@ -2534,325 +2534,239 @@
    }
   ],
   "tickers_invalides": [],
-  "rotations": [
-   "cloud et data centers entre dans le top 5",
-   "transport maritime sort du top 5"
-  ]
+  "rotations": []
  },
  "polymarket": [
   {
-   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-   "probabilites": {
-    "Yes": 87.5,
-    "No": 12.5
-   },
-   "variation_24h_pts": 0.0,
-   "volume_24h_usd": 339075,
-   "echeance": "2027-01-28T04:59:00Z"
-  },
-  {
    "question": "Will Satoshi move any Bitcoin in 2026?",
    "probabilites": {
-    "Yes": 1.5,
-    "No": 98.6
+    "Yes": 1.1,
+    "No": 99.0
    },
-   "variation_24h_pts": 0.1,
-   "volume_24h_usd": 287137,
+   "variation_24h_pts": -0.4,
+   "volume_24h_usd": 496332,
    "echeance": "2027-01-01T04:59:00Z"
   },
   {
    "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
    "probabilites": {
-    "Yes": 2.9,
-    "No": 97.0
+    "Yes": 4.2,
+    "No": 95.9
    },
-   "variation_24h_pts": -3.2,
-   "volume_24h_usd": 222587,
+   "variation_24h_pts": 1.3,
+   "volume_24h_usd": 156476,
    "echeance": "2027-01-01T05:00:00Z"
   },
   {
-   "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+   "question": "Will Bitcoin dip to $25,000 by December 31, 2026?",
    "probabilites": {
-    "Yes": 1.2,
-    "No": 98.8
+    "Yes": 0.2,
+    "No": 99.8
    },
-   "variation_24h_pts": -0.4,
-   "volume_24h_usd": 113814,
+   "variation_24h_pts": -0.1,
+   "volume_24h_usd": 153811,
    "echeance": "2027-01-01T05:00:00Z"
   },
   {
    "question": "Will Bitcoin reach $52,500 in December?",
    "probabilites": {
-    "Yes": 45.0,
-    "No": 55.0
+    "Yes": 33.5,
+    "No": 66.5
    },
-   "variation_24h_pts": 19.0,
-   "volume_24h_usd": 108339,
+   "variation_24h_pts": -14.5,
+   "volume_24h_usd": 90575,
    "echeance": "2027-01-01T05:00:00Z"
   },
   {
-   "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
+   "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
    "probabilites": {
-    "Yes": 18.2,
-    "No": 81.8
+    "Yes": 16.5,
+    "No": 83.5
    },
-   "variation_24h_pts": 7.2,
-   "volume_24h_usd": 101776,
+   "variation_24h_pts": 0.0,
+   "volume_24h_usd": 80510,
+   "echeance": "2027-07-01T03:59:00Z"
+  },
+  {
+   "question": "Will Bitcoin reach $57,500 in December?",
+   "probabilites": {
+    "Yes": 5.1,
+    "No": 94.8
+   },
+   "variation_24h_pts": -2.6,
+   "volume_24h_usd": 80425,
    "echeance": "2027-01-01T05:00:00Z"
   },
   {
-   "question": "Will Bitcoin reach $60,000 in December?",
+   "question": "Will Bitcoin reach $52,000 December 21-27?",
    "probabilites": {
-    "Yes": 3.5,
-    "No": 96.5
+    "Yes": 11.5,
+    "No": 88.5
    },
-   "variation_24h_pts": 0.4,
-   "volume_24h_usd": 85914,
-   "echeance": "2027-01-01T05:00:00Z"
+   "variation_24h_pts": -24.1,
+   "volume_24h_usd": 79088,
+   "echeance": "2026-12-28T05:00:00Z"
   },
   {
-   "question": "Will Ethereum dip to $1,200 in December?",
+   "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
    "probabilites": {
-    "Yes": 3.5,
-    "No": 96.5
+    "Yes": 1.1,
+    "No": 99.0
    },
-   "variation_24h_pts": -1.6,
-   "volume_24h_usd": 82290,
+   "variation_24h_pts": -0.2,
+   "volume_24h_usd": 76161,
    "echeance": "2027-01-01T05:00:00Z"
   }
  ],
  "actus": [
   {
-   "titre": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "titre": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+   "date_utc": 1798250400,
+   "resume": ""
+  },
+  {
+   "titre": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "source": "Cointelegraph.com News",
-   "date_utc": 1798188247,
+   "date_utc": 1798235446,
    "resume": ""
   },
   {
-   "titre": "China moves to ban building, selling and even storing bitcoin mining machines",
-   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "date_utc": 1798181119,
+   "titre": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798230600,
+   "resume": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
+  },
+  {
+   "titre": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798229520,
+   "resume": "“Her employer does not offer any retirement plan.”"
+  },
+  {
+   "titre": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798226100,
+   "resume": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”"
+  },
+  {
+   "titre": "Is it fair to ask a family member for a loan right before Christmas?",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798223580,
+   "resume": "“I participate in a 12-step program and enabling is something we don’t do.”"
+  },
+  {
+   "titre": "Bitcoin went mainstream, but can it stay revolutionary?",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798221600,
    "resume": ""
   },
   {
-   "titre": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
+   "titre": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "date_utc": 1798179141,
+   "date_utc": 1798218000,
+   "resume": ""
+  },
+  {
+   "titre": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798214698,
+   "resume": ""
+  },
+  {
+   "titre": "It’s time to update the store-of-value definition in the age of AI and hacking",
+   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+   "date_utc": 1798210800,
+   "resume": ""
+  },
+  {
+   "titre": "Coinbase exploited for more than $80 million through deposit-processing bug",
+   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+   "date_utc": 1798208670,
    "resume": ""
   },
   {
    "titre": "Here’s what happened in crypto today",
    "source": "Cointelegraph.com News",
-   "date_utc": 1798178400,
+   "date_utc": 1798205618,
    "resume": ""
   },
   {
-   "titre": "6 of the biggest crypto security questions this year",
+   "titre": "Coinbase confirms exploit on Christmas, says user funds safe",
    "source": "Cointelegraph.com News",
-   "date_utc": 1798163340,
+   "date_utc": 1798205501,
    "resume": ""
-  },
-  {
-   "titre": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798150500,
-   "resume": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”"
   },
   {
    "titre": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798146900,
+   "date_utc": 1798205400,
    "resume": "“I have no other income beyond Social Security, which I started receiving at 62.”"
   },
   {
-   "titre": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798146180,
-   "resume": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”"
+   "titre": "The SEC is breaking down the barriers between Wall Street and crypto",
+   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+   "date_utc": 1798203600,
+   "resume": ""
   },
   {
-   "titre": "Is the stock market open on Christmas? Will the post office deliver mail?",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798146000,
-   "resume": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected."
+   "titre": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+   "date_utc": 1798201800,
+   "resume": ""
   },
   {
-   "titre": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798144200,
-   "resume": "“If they can afford a $1,000 dog, they don’t need my help.”"
+   "titre": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+   "date_utc": 1798198200,
+   "resume": ""
   },
   {
    "titre": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
    "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798142400,
+   "date_utc": 1798198200,
    "resume": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
   },
   {
-   "titre": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "titre": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
    "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798140600,
-   "resume": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
+   "date_utc": 1798193100,
+   "resume": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties."
   },
   {
-   "titre": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798139280,
-   "resume": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts."
-  },
-  {
-   "titre": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798137180,
-   "resume": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it."
-  },
-  {
-   "titre": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798136640,
-   "resume": "Worried about awkward silence? Make small talk with the best of MarketWatch."
-  },
-  {
-   "titre": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+   "titre": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
    "source": "Cointelegraph.com News",
-   "date_utc": 1798135200,
+   "date_utc": 1798191745,
    "resume": ""
   },
   {
-   "titre": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798133514,
-   "resume": ""
-  },
-  {
-   "titre": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798129560,
-   "resume": ""
-  },
-  {
-   "titre": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
+   "titre": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "date_utc": 1798118263,
-   "resume": ""
-  },
-  {
-   "titre": "Russia’s largest bank Sberbank rolls out crypto trading",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798115056,
-   "resume": ""
-  },
-  {
-   "titre": "US Treasury finalizes rules for state oversight of stablecoins",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798109782,
-   "resume": ""
-  },
-  {
-   "titre": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798103288,
+   "date_utc": 1798191478,
    "resume": ""
   }
  ],
  "bilan_ranges": [
   {
    "actif": "BTC",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "range_annonce": [
-    45703.3786,
-    50207.2214
+    47602.1786,
+    52265.4214
    ],
-   "haut": 49918.9,
-   "bas": 46858.8,
+   "haut": 51340.0,
+   "bas": 49081.9,
    "verdict": "dans le range"
   },
   {
    "actif": "ETH",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "range_annonce": [
-    1477.3593,
-    1652.6407
+    1501.6964,
+    1678.9436
    ],
-   "haut": 1602.62,
-   "bas": 1519.98,
-   "verdict": "dans le range"
-  },
-  {
-   "actif": "S&P 500",
-   "date": "2026-12-24",
-   "range_annonce": [
-    7256.2706,
-    7500.6092
-   ],
-   "haut": 7436.58984375,
-   "bas": 7393.8701171875,
-   "verdict": "dans le range"
-  },
-  {
-   "actif": "Nasdaq 100",
-   "date": "2026-12-24",
-   "range_annonce": [
-    27225.8449,
-    28504.2333
-   ],
-   "haut": 28118.44921875,
-   "bas": 27938.33984375,
-   "verdict": "dans le range"
-  },
-  {
-   "actif": "CAC 40",
-   "date": "2026-12-24",
-   "range_annonce": [
-    8279.5054,
-    8467.3755
-   ],
-   "haut": 8388.83984375,
-   "bas": 8368.0498046875,
-   "verdict": "dans le range"
-  },
-  {
-   "actif": "Brent",
-   "date": "2026-12-24",
-   "range_annonce": [
-    85.152,
-    90.808
-   ],
-   "haut": 90.91999816894531,
-   "bas": 89.4800033569336,
-   "verdict": "cassé à la hausse"
-  },
-  {
-   "actif": "or",
-   "date": "2026-12-24",
-   "range_annonce": [
-    3580.9996,
-    3760.4003
-   ],
-   "haut": 3677.60009765625,
-   "bas": 3621.39990234375,
-   "verdict": "dans le range"
-  },
-  {
-   "actif": "cuivre",
-   "date": "2026-12-24",
-   "range_annonce": [
-    5.4176,
-    5.6104
-   ],
-   "haut": 5.460999965667725,
-   "bas": 5.454999923706055,
-   "verdict": "dans le range"
-  },
-  {
-   "actif": "blé",
-   "date": "2026-12-24",
-   "range_annonce": [
-    541.8036,
-    564.6964
-   ],
-   "haut": 555.75,
-   "bas": 549.25,
+   "haut": 1625.42,
+   "bas": 1554.62,
    "verdict": "dans le range"
   }
  ],
@@ -2861,37 +2775,10 @@
    "actif": "BTC",
    "horizon": "jour",
    "range": [
-    47602.18,
-    52265.42
+    46673.63,
+    51487.97
    ],
    "raison": "actif principal"
-  },
-  {
-   "actif": "S&P 500",
-   "horizon": "jour",
-   "range": [
-    7314.38,
-    7547.48
-   ],
-   "raison": "actif principal"
-  },
-  {
-   "actif": "CAC 40",
-   "horizon": "jour",
-   "range": [
-    8287.24,
-    8477.16
-   ],
-   "raison": "actif principal"
-  },
-  {
-   "actif": "Brent",
-   "horizon": "jour",
-   "range": [
-    87.88,
-    93.72
-   ],
-   "raison": "range de la veille cassé à la hausse"
   }
  ],
  "erreurs": []

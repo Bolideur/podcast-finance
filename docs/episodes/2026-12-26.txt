@@ -1,0 +1,57 @@
+VIVIENNE : Bonjour Erwan ! Samedi vingt-six décembre. Les Bourses sont fermées jusqu'à lundi, donc on te fait un format court, avec Rémy, qui digère encore.
+RÉMY : Salut Erwan. Je digère, mais j'ai trois histoires. Le bitcoin a eu son cadeau de Noël, et il l'a déjà en partie rendu. L'Asie, elle, travaillait hier, et elle a donné un premier avis sur la loi américaine des puces. Et puis on profite du calme pour regarder l'année deux mille vingt-six, parce que les valeurs dites sûres y ont passé un très mauvais moment.
+
+VIVIENNE : Le bitcoin d'abord. Hier matin, on te laissait avec un prix posé pile sur son chiffre rond, et une question : est-ce que ça tient ?
+RÉMY : Eh bien, pour l'instant, non. Il a poussé encore un peu vers midi, puis il a calé, et cette nuit il a lâché prise. On le retrouve autour de quarante-neuf mille cent dollars, en baisse de près de deux pour cent sur vingt-quatre heures. Ce n'est pas une chute, c'est une hausse qui n'a pas trouvé de relais.
+VIVIENNE : Ce qu'on craignait un peu, avec les fonds américains fermés pour Noël. Et les parieurs de Polymarket ont vite refroidi : les cinquante-deux mille cinq cents avant le Nouvel An, c'est maintenant une chance sur trois.
+RÉMY : Et il y a une étude qui tombe bien. Le cabinet Glassnode a regardé quinze grandes chutes passées du bitcoin. La plupart du temps, le prix finit par rebondir et sortir par le haut. Mais une fois sur deux, cette sortie était un piège, et il est retombé sous son plancher dans les trois mois.
+VIVIENNE : Donc un rebond, même joli, ça ne prouve pas que le pire est passé.
+RÉMY : Voilà. Glassnode voulait justement voir si le bitcoin tiendrait au-dessus de cinquante et un mille dollars pendant les fêtes. Il est monté tout près, et il est reparti. Le plancher à garder en tête, lui, c'est le creux de début décembre, vers quarante et un mille. On en est encore loin.
+VIVIENNE : Et pour ce samedi ?
+RÉMY : Entre quarante-six mille sept cents et cinquante et un mille cinq cents dollars, il n'y a rien à lire dans les mouvements. Surtout un week-end de fêtes, où quelques gros ordres suffisent à faire bouger le prix.
+
+VIVIENNE : L'autre info crypto, c'est un casse de Noël. Coinbase, la grande plateforme américaine, s'est fait voler de l'argent hier.
+RÉMY : Oui, et la méthode est intéressante. Personne n'a forcé les comptes des clients. Des voleurs ont trouvé un défaut dans la façon dont Coinbase enregistre les dépôts, et ils s'en sont servis pour repartir avec l'argent de l'entreprise.
+VIVIENNE : Coinbase parle d'un « petit montant », sans donner de chiffre. Les analystes qui suivent les transactions, eux, parlent plutôt de quatre-vingts millions de dollars.
+RÉMY : L'entreprise n'a pas confirmé ce total. Elle dit que la faille est bouchée, et que l'argent des clients n'a pas été touché. L'action, elle, venait de prendre presque neuf pour cent dans la semaine. On verra lundi si le marché hausse les épaules.
+VIVIENNE : Si tu as un compte chez eux, donc, rien n'indique qu'il soit concerné. Mais une faille aussi bête chez un géant pareil, ce n'est pas très rassurant.
+
+VIVIENNE : Et l'ether a eu droit à son propre incident, le même jour.
+RÉMY : Oui, chez Launchnodes, un des prestataires de Lido, le plus connu des services qui font travailler les ethers des épargnants contre une rémunération. Il a subi une intrusion, et il débranche toutes ses machines par précaution. Près de trois cents millions de dollars d'ether seraient à déménager chez d'autres, selon une estimation que Lido n'a pas confirmée.
+VIVIENNE : Lido assure que les clés n'ont pas été volées, et que les clients n'ont rien à faire. Le déménagement prendrait quand même une vingtaine de jours.
+RÉMY : Le prix n'a pas paniqué. L'ether recule à peu près comme le bitcoin, vers mille cinq cent soixante-cinq dollars. Mais sur la semaine, il fait du surplace, alors que le bitcoin garde plus de quatre pour cent de hausse.
+
+VIVIENNE : Deuxième histoire, les puces. Jeudi soir, Donald Trump a promis de signer la loi, et on se demandait qui allait réagir en premier. C'est Tokyo et Shanghai, qui étaient ouvertes le jour de Noël.
+RÉMY : Et la réponse est plutôt négative, sans être dramatique. Les deux places perdent moins de un pour cent. Mais ceux qui fabriquent les machines à produire des puces ont davantage souffert. Tokyo Electron, le grand japonais du secteur, cède près de deux pour cent, et le chinois Naura presque quatre.
+VIVIENNE : Tokyo Electron, c'est un peu le cousin japonais d'ASML, non ? Il vend lui aussi beaucoup de machines à la Chine.
+RÉMY : Exactement, et c'est pour ça que je le regarde. Ça donne une petite idée de l'humeur qui attend ASML lundi matin. Une idée seulement, parce qu'il y avait très peu de monde. Et ce n'était pas la débandade partout : SMIC, le principal fondeur chinois, a même fini en hausse à Shanghai.
+VIVIENNE : Du côté de Pékin, le ton s'est durci. Le ministère du Commerce a promis hier des contre-mesures.
+RÉMY : Sans dire lesquelles, et c'est tout le suspense. À notre connaissance, ce matin, la signature n'est pas encore officielle. Tant qu'elle ne l'est pas, la Chine montre les dents, mais elle ne mord pas. Le vrai signal, ce sera le texte de sa riposte, et surtout la place qu'y prendront les terres rares.
+VIVIENNE : Et toujours à Tokyo, le soufflé Nissan est un peu retombé. L'action a rendu plus de deux pour cent, faute d'annonce sur Toyota. À surveiller lundi pour Renault, qui avait grimpé avec lui.
+
+VIVIENNE : Restons au Japon une minute, parce qu'il y a un chiffre qui aurait semblé impossible il y a quelques années. À Tokyo, les prix montent de trois virgule un pour cent sur un an.
+RÉMY : C'est hors produits frais, et ça accélère. La banque centrale a déjà relevé ses taux trois fois cette année, et elle se réunit de nouveau fin janvier. Pendant des décennies, l'argent japonais a été presque gratuit, et il est allé se placer partout dans le monde, y compris dans la dette française. Plus il rapporte chez lui, moins il a de raisons de voyager.
+VIVIENNE : Et pour un pays qui emprunte autant que nous, perdre un prêteur fidèle, ça finit par se payer.
+
+VIVIENNE : Dans le Golfe, la guerre des communiqués continue. Les Gardiens de la révolution affirment que quatre pétroliers de plus ont explosé sur des mines hier.
+RÉMY : Et comme les fois précédentes, on n'a pas trouvé de confirmation indépendante. Ce qui est nouveau, c'est la menace. Ils préviennent que leurs actions contre les navires en infraction ne se limiteront pas au détroit d'Ormuz. En face, Donald Trump a lancé le soir du réveillon que le régime ne ferait pas long feu s'il ne se tenait pas bien.
+VIVIENNE : Et le pétrole n'a pas encore pu réagir, puisque le marché était fermé hier.
+RÉMY : Il rouvre dans la nuit de dimanche à lundi. Ce sera le premier vrai vote sur cette escalade.
+
+VIVIENNE : Troisième histoire, le bilan de l'année, et il est assez cruel. Avec une guerre dans le Golfe et de l'inflation partout, sur le papier, l'or devait briller.
+RÉMY : Et il perd seize pour cent depuis janvier. Le Conseil mondial de l'or parle de sa pire année depuis deux mille treize. L'argent métal fait bien pire, avec quarante pour cent de baisse. Et le bitcoin, que certains appellent l'or numérique, encore un peu plus.
+VIVIENNE : Donc les trois placements qu'on achète pour se protéger ont tous fait perdre de l'argent, l'année où il fallait se protéger.
+RÉMY : BlackRock l'avait relevé dans ses perspectives : ni l'or ni le bitcoin n'ont servi de bouclier quand les marchés ont tangué. Le coupable, d'après le Conseil mondial de l'or, c'est surtout le dollar fort et la hausse des taux. Il y a quand même une consolation pour nous. Comme l'euro a baissé, un Français qui détient de l'or perd à peu près deux fois moins.
+VIVIENNE : Et au passage, ceux qui ont continué d'en acheter, ce sont les Asiatiques. Leurs fonds en or ont attiré près de dix-neuf milliards de dollars jusqu'à fin novembre, bien plus que les fonds nord-américains.
+
+VIVIENNE : Même exercice avec la Bourse de Paris. Hier, on te disait qu'elle finissait l'année loin derrière l'Europe, et on parlait du budget et de la présidentielle. Mais il y a une autre raison, et elle porte un sac à main.
+RÉMY : Le luxe, oui. LVMH et Hermès ont perdu plus de quarante pour cent chacun cette année, et Kering, la maison de Gucci, la moitié de sa valeur. Ce sont des poids lourds de l'indice, donc quand ils plongent, tout le CAC traîne. La clientèle chinoise a freiné, et la guerre au Moyen-Orient a pesé sur les ventes.
+VIVIENNE : Et ce n'est même pas le bonnet d'âne. Stellantis a perdu plus des deux tiers de sa valeur, malgré son rebond de ces derniers jours.
+RÉMY : En face, il y a de très belles années. STMicroelectronics gagne près de quatre-vingt-dix pour cent. Ses composants servent à alimenter les centres de données de l'intelligence artificielle, et il a doublé son objectif de ventes dans ce domaine au mois de juin. TotalEnergies prend plus de quarante pour cent, porté par le pétrole cher.
+VIVIENNE : Une année où il valait mieux vendre des barils que des sacs, en somme. Et à New York, il y a une surprise du même genre ?
+RÉMY : Une énorme. Nvidia, la vedette de l'intelligence artificielle, perd à peu près un quart de sa valeur sur l'année, pendant que son rival AMD a plus que doublé. L'indice américain a donc monté sans son champion. C'est plutôt sain, parce que ça veut dire que le reste du marché a pris le relais.
+
+VIVIENNE : Pour la suite, garde trois rendez-vous. Lundi, la réouverture, avec le pétrole dans la nuit, puis ASML et Renault à neuf heures.
+RÉMY : Mercredi soir, le compte rendu de la Fed. On y cherchera combien de ses membres veulent encore monter les taux. Et jeudi, la Chine publie le moral de ses industriels, qui était encore dans le rouge en novembre.
+VIVIENNE : Merci Rémy. Erwan, bon week-end, bonne route si tu rentres de chez la famille, et à demain !
+RÉMY : À demain Erwan, et courage pour les restes de dinde !
