@@ -1,56 +1,52 @@
 {
- "date": "2026-12-26",
- "genere_a": "2026-12-26T09:50+01:00",
+ "date": "2026-12-27",
+ "genere_a": "2026-12-27T09:50+01:00",
  "BTC": {
-  "prix": 49080.8,
-  "var_24h_pct": -1.69,
-  "var_7j_pct": 4.34,
-  "haut_30j": 62139.1,
+  "prix": 49796.5,
+  "var_24h_pct": 1.44,
+  "var_7j_pct": 7.31,
+  "haut_30j": 61457.4,
   "bas_30j": 40702.6,
-  "mm50": 56073.85,
-  "mm200": 68381.9,
+  "mm50": 55559.05,
+  "mm200": 68324.65,
   "seances_recentes": {
-   "2026-12-24": [
-    49918.9,
-    46858.8
-   ],
    "2026-12-25": [
     51340.0,
     49081.9
    ],
    "2026-12-26": [
     50085.4,
-    48709.4
+    48627.7
+   ],
+   "2026-12-27": [
+    49849.9,
+    49100.5
    ]
   },
   "ranges": {
    "day": [
-    46673.6286,
-    51487.9714
+    47424.5071,
+    52168.4929
    ],
    "week": [
-    42712.023,
-    55449.577
+    43520.7968,
+    56072.2032
    ],
-   "atr14": 2407.1714
+   "atr14": 2371.9929
   },
-  "funding_8h_pct": -0.0018,
-  "open_interest": 34857.342400000176,
-  "dvol": 61.13
+  "funding_8h_pct": 0.0034,
+  "open_interest": 35094.04950000015,
+  "dvol": 61.06
  },
  "ETH": {
-  "prix": 1566.08,
-  "var_24h_pct": -1.49,
-  "var_7j_pct": 0.18,
-  "haut_30j": 1752.33,
+  "prix": 1599.58,
+  "var_24h_pct": 2.15,
+  "var_7j_pct": 3.84,
+  "haut_30j": 1724.84,
   "bas_30j": 1240.01,
-  "mm50": 1649.3,
-  "mm200": 2034.84,
+  "mm50": 1636.79,
+  "mm200": 2034.8,
   "seances_recentes": {
-   "2026-12-24": [
-    1602.62,
-    1519.98
-   ],
    "2026-12-25": [
     1625.42,
     1554.62
@@ -58,22 +54,26 @@
    "2026-12-26": [
     1592.88,
     1551.26
+   ],
+   "2026-12-27": [
+    1600.58,
+    1572.88
    ]
   },
   "ranges": {
    "day": [
-    1474.2571,
-    1657.9029
+    1508.5643,
+    1690.5957
    ],
    "week": [
-    1323.1396,
-    1809.0204
+    1358.7751,
+    1840.3849
    ],
-   "atr14": 91.8229
+   "atr14": 91.0157
   },
-  "funding_8h_pct": -0.0016,
-  "open_interest": 688328.3630000018,
-  "dvol": 66.68
+  "funding_8h_pct": -0.0,
+  "open_interest": 720457.2450000009,
+  "dvol": 67.21
  },
  "indices": {
   "S&P 500": {
@@ -171,22 +171,22 @@
    }
   },
   "future S&P 500": {
-   "dernier": 7494.25,
+   "dernier": 7490.25,
    "date_derniere_seance": "2026-12-24",
    "seance_du_jour": false,
-   "var_jour_pct": 0.71,
-   "var_semaine_pct": 4.14,
-   "var_mois_pct": 3.83,
+   "var_jour_pct": -0.05,
+   "var_semaine_pct": 3.35,
+   "var_mois_pct": 3.05,
    "haut_52s": 7897.5,
    "bas_52s": 6353.25,
    "seances_recentes": {
     "2026-12-22": [
-     7431.239851053824,
-     7344.239969870755
+     7483.899317878145,
+     7396.282935620059
     ],
     "2026-12-23": [
-     7454.989818618168,
-     7353.739956896493
+     7507.817583149749,
+     7405.850241728701
     ],
     "2026-12-24": [
      7499.75,
@@ -195,22 +195,22 @@
    }
   },
   "future Nasdaq 100": {
-   "dernier": 28272.5,
+   "dernier": 28246.5,
    "date_derniere_seance": "2026-12-24",
    "seance_du_jour": false,
-   "var_jour_pct": 0.46,
-   "var_semaine_pct": 3.24,
-   "var_mois_pct": 7.6,
+   "var_jour_pct": -0.09,
+   "var_semaine_pct": 2.67,
+   "var_mois_pct": 7.01,
    "haut_52s": 31616.5,
    "bas_52s": 22961.5,
    "seances_recentes": {
     "2026-12-22": [
-     28277.981646442186,
-     27577.732100932564
+     28408.636683067427,
+     27705.15171817182
     ],
     "2026-12-23": [
-     28204.98169382212,
-     27584.982096227024
+     28335.29944288552,
+     27712.435211203585
     ],
     "2026-12-24": [
      28389.5,
@@ -1328,83 +1328,83 @@
  "matieres_premieres": {
   "énergie": {
    "Brent": {
-    "dernier": 90.8,
+    "dernier": 87.94,
     "date_derniere_seance": "2026-12-24",
     "seance_du_jour": false,
-    "var_jour_pct": 0.17,
-    "var_semaine_pct": 1.27,
-    "var_mois_pct": -0.66,
+    "var_jour_pct": -0.32,
+    "var_semaine_pct": 0.78,
+    "var_mois_pct": -1.13,
     "haut_52s": 126.1,
     "bas_52s": 59.45,
     "seances_recentes": {
      "2026-12-22": [
-      94.19999694824219,
-      90.12999725341797
+      91.6744756242728,
+      87.71359345971216
      ],
      "2026-12-23": [
-      93.87000274658203,
-      90.18000030517578
+      91.35332863514002,
+      87.7622559193514
      ],
      "2026-12-24": [
-      90.91999816894531,
-      89.4800033569336
+      88.51000213623047,
+      87.41000366210938
      ]
     },
     "ranges": {
      "day": [
-      87.8793,
-      93.7207
+      85.1191,
+      90.7609
      ],
      "week": [
-      84.2691,
-      97.3309
+      81.6323,
+      94.2477
      ],
-     "atr14": 2.9207
+     "atr14": 2.8209
     },
-    "dernier_eur": 85.0614
+    "dernier_eur": 82.3822
    },
    "WTI": {
-    "dernier": 80.93,
+    "dernier": 80.63,
     "date_derniere_seance": "2026-12-24",
     "seance_du_jour": false,
-    "var_jour_pct": -0.44,
-    "var_semaine_pct": -0.71,
-    "var_mois_pct": -1.37,
+    "var_jour_pct": -0.37,
+    "var_semaine_pct": -0.64,
+    "var_mois_pct": -1.29,
     "haut_52s": 119.48,
     "bas_52s": 55.76,
     "seances_recentes": {
      "2026-12-22": [
-      85.08012145470254,
-      81.18011444536806
+      84.70347946197519,
+      80.82073743048197
      ],
      "2026-12-23": [
-      84.49011665786371,
-      80.63011062029842
+      84.11608656294047,
+      80.27316842253694
      ],
      "2026-12-24": [
       81.43000030517578,
       80.23999786376953
      ]
     },
-    "dernier_eur": 75.8152
+    "dernier_eur": 75.5342
    },
    "gaz européen TTF": {
     "dernier": 63.84,
     "date_derniere_seance": "2026-12-24",
     "seance_du_jour": false,
-    "var_jour_pct": -3.98,
-    "var_semaine_pct": -8.51,
-    "var_mois_pct": -30.34,
+    "var_jour_pct": -0.05,
+    "var_semaine_pct": -4.76,
+    "var_mois_pct": -27.49,
     "haut_52s": 103.944,
     "bas_52s": 27.15,
     "seances_recentes": {
      "2026-12-22": [
-      70.22095519556578,
-      69.77108024537084
+      67.45716071578968,
+      67.02499218813593
      ],
      "2026-12-23": [
-      69.82106211354464,
-      66.48796635576282
+      67.0730068428054,
+      63.87109687750201
      ],
      "2026-12-24": [
       63.84000015258789,
@@ -1414,74 +1414,74 @@
     "dernier_eur": 63.84
    },
    "gaz américain": {
-    "dernier": 3.444,
+    "dernier": 3.126,
     "date_derniere_seance": "2026-12-24",
     "seance_du_jour": false,
-    "var_jour_pct": -2.79,
-    "var_semaine_pct": -4.52,
-    "var_mois_pct": 3.64,
+    "var_jour_pct": 0.03,
+    "var_semaine_pct": -1.74,
+    "var_mois_pct": 6.65,
     "haut_52s": 7.827,
     "bas_52s": 2.483,
     "seances_recentes": {
      "2026-12-22": [
-      3.6540000438690186,
-      3.4839999675750732
+      3.2229043726828963,
+      3.072960754000274
      ],
      "2026-12-23": [
-      3.578000068664551,
-      3.4679999351501465
+      3.155870806872942,
+      3.0588483911523623
      ],
      "2026-12-24": [
-      3.555999994277954,
-      3.384999990463257
+      3.191999912261963,
+      3.055999994277954
      ]
     },
-    "dernier_eur": 3.2263
+    "dernier_eur": 2.9284
    },
    "fioul / diesel": {
-    "dernier": 3.16,
+    "dernier": 3.1781,
     "date_derniere_seance": "2026-12-24",
     "seance_du_jour": false,
-    "var_jour_pct": -3.85,
-    "var_semaine_pct": -5.51,
-    "var_mois_pct": -14.66,
+    "var_jour_pct": 0.23,
+    "var_semaine_pct": -1.5,
+    "var_mois_pct": -11.04,
     "haut_52s": 5.4275,
     "bas_52s": 2.0469,
     "seances_recentes": {
      "2026-12-22": [
-      3.4598000049591064,
-      3.3447000980377197
+      3.3379999260983633,
+      3.2269520388659165
      ],
      "2026-12-23": [
-      3.4258999824523926,
-      3.261899948120117
+      3.3052933325207148,
+      3.147066816046756
      ],
      "2026-12-24": [
-      3.310699939727783,
-      3.1565001010894775
+      3.3185999393463135,
+      3.1659998893737793
      ]
     },
-    "dernier_eur": 2.9603
+    "dernier_eur": 2.9772
    }
   },
   "refuges": {
    "or": {
-    "dernier": 3646.7,
+    "dernier": 3651.5,
     "date_derniere_seance": "2026-12-24",
     "seance_du_jour": false,
-    "var_jour_pct": 0.78,
-    "var_semaine_pct": -2.35,
-    "var_mois_pct": 2.38,
+    "var_jour_pct": 0.13,
+    "var_semaine_pct": -2.98,
+    "var_mois_pct": 1.73,
     "haut_52s": 5586.2002,
-    "bas_52s": 3425.1843,
+    "bas_52s": 3451.7851,
     "seances_recentes": {
      "2026-12-22": [
-      3646.383283372197,
-      3583.883568224586
+      3674.701950788828,
+      3611.7168482012926
      ],
      "2026-12-23": [
-      3642.1833513421802,
-      3581.5837740187635
+      3670.4694011020574,
+      3609.399193254517
      ],
      "2026-12-24": [
       3677.60009765625,
@@ -1490,104 +1490,104 @@
     },
     "ranges": {
      "day": [
-      3556.9277,
-      3736.4722
+      3561.2645,
+      3741.7355
      ],
      "week": [
-      3445.9631,
-      3847.4368
+      3449.7272,
+      3853.2728
      ],
-     "atr14": 89.7722
+     "atr14": 90.2355
     },
-    "dernier_eur": 3416.2284
+    "dernier_eur": 3420.725
    },
    "argent": {
-    "dernier": 42.424,
+    "dernier": 42.81,
     "date_derniere_seance": "2026-12-24",
     "seance_du_jour": false,
-    "var_jour_pct": 2.32,
-    "var_semaine_pct": -2.07,
-    "var_mois_pct": 4.08,
+    "var_jour_pct": 0.13,
+    "var_semaine_pct": -4.17,
+    "var_mois_pct": 1.86,
     "haut_52s": 121.3,
-    "bas_52s": 40.052,
+    "bas_52s": 40.93,
     "seances_recentes": {
      "2026-12-22": [
-      41.09000015258789,
-      40.869998931884766
+      42.3705777093247,
+      42.14372010934095
      ],
      "2026-12-23": [
-      41.46099853515625,
-      40.7599983215332
+      42.75313832602639,
+      42.030291309349074
      ],
      "2026-12-24": [
-      42.435001373291016,
-      42.28499984741211
+      43.064998626708984,
+      41.849998474121094
      ]
     },
-    "dernier_eur": 39.7428
+    "dernier_eur": 40.1044
    }
   },
   "industrie": {
    "cuivre": {
-    "dernier": 5.455,
+    "dernier": 5.5125,
     "date_derniere_seance": "2026-12-24",
     "seance_du_jour": false,
-    "var_jour_pct": 0.81,
-    "var_semaine_pct": 0.8,
-    "var_mois_pct": 1.72,
+    "var_jour_pct": -0.02,
+    "var_semaine_pct": -0.03,
+    "var_mois_pct": 0.89,
     "haut_52s": 6.83,
-    "bas_52s": 5.191,
+    "bas_52s": 5.268,
     "seances_recentes": {
      "2026-12-22": [
-      5.432499885559082,
-      5.361000061035156
+      5.535405320811186,
+      5.462551106831563
      ],
      "2026-12-23": [
-      5.413000106811523,
-      5.367499828338623
+      5.515536166405716,
+      5.469173996343495
      ],
      "2026-12-24": [
-      5.460999965667725,
-      5.454999923706055
+      5.547999858856201,
+      5.4730000495910645
      ]
     },
     "ranges": {
      "day": [
-      5.3614,
-      5.5486
+      5.4154,
+      5.6096
      ],
      "week": [
-      5.2458,
-      5.6642
+      5.2955,
+      5.7295
      ],
-     "atr14": 0.0936
+     "atr14": 0.0971
     },
-    "dernier_eur": 5.1102
+    "dernier_eur": 5.1641
    },
    "aluminium": {
-    "dernier": 2735.5,
+    "dernier": 2624.5,
     "date_derniere_seance": "2026-12-24",
     "seance_du_jour": false,
-    "var_jour_pct": -0.75,
+    "var_jour_pct": -0.76,
     "var_semaine_pct": -6.41,
     "var_mois_pct": -4.77,
     "haut_52s": 4195.0,
-    "bas_52s": 2735.5,
+    "bas_52s": 2624.5,
     "seances_recentes": {
      "2026-12-22": [
-      2852.75,
-      2852.75
+      2737.079577844331,
+      2737.079577844331
      ],
      "2026-12-23": [
-      2756.25,
-      2756.25
+      2644.4923622586757,
+      2644.4923622586757
      ],
      "2026-12-24": [
-      2735.5,
-      2735.5
+      2689.75,
+      2624.5
      ]
     },
-    "dernier_eur": 2562.6163
+    "dernier_eur": 2458.6315
    },
    "minerai de fer": {
     "dernier": 88.81,
@@ -1617,22 +1617,22 @@
   },
   "alimentaire": {
    "blé": {
-    "dernier": 550.25,
+    "dernier": 549.75,
     "date_derniere_seance": "2026-12-24",
     "seance_du_jour": false,
-    "var_jour_pct": -0.54,
-    "var_semaine_pct": -0.41,
-    "var_mois_pct": -3.42,
+    "var_jour_pct": -0.09,
+    "var_semaine_pct": 0.04,
+    "var_mois_pct": -2.98,
     "haut_52s": 775.75,
     "bas_52s": 501.5,
     "seances_recentes": {
      "2026-12-22": [
-      558.7485936087194,
-      545.4986269593851
+      555.7209116328394,
+      542.5427423636937
      ],
      "2026-12-23": [
-      554.998603047587,
-      544.7486288471587
+      551.991241084968,
+      541.7968082541195
      ],
      "2026-12-24": [
       555.75,
@@ -1641,144 +1641,144 @@
     },
     "ranges": {
      "day": [
-      538.625,
-      561.875
+      538.1855,
+      561.3145
      ],
      "week": [
-      524.2558,
-      576.2442
+      523.891,
+      575.609
      ],
-     "atr14": 11.625
+     "atr14": 11.5645
     },
-    "eur_par_tonne": 189.4
+    "eur_par_tonne": 189.23
    },
    "maïs": {
-    "dernier": 445.75,
+    "dernier": 446.0,
     "date_derniere_seance": "2026-12-24",
     "seance_du_jour": false,
-    "var_jour_pct": -0.28,
-    "var_semaine_pct": 0.96,
-    "var_mois_pct": 2.71,
+    "var_jour_pct": 0.06,
+    "var_semaine_pct": 1.3,
+    "var_mois_pct": 3.05,
     "haut_52s": 544.5,
     "bas_52s": 398.5,
     "seances_recentes": {
      "2026-12-22": [
-      449.50161346625146,
-      439.50157757156285
+      448.2433908599552,
+      438.27134656941115
      ],
      "2026-12-23": [
-      447.2516053899465,
-      441.00158295576614
+      445.99968089458275,
+      439.76715321299275
      ],
      "2026-12-24": [
       448.75,
       445.5
      ]
     },
-    "eur_par_tonne": 164.39
+    "eur_par_tonne": 164.49
    },
    "soja": {
-    "dernier": 1279.0,
+    "dernier": 1276.0,
     "date_derniere_seance": "2026-12-24",
     "seance_du_jour": false,
-    "var_jour_pct": -0.45,
-    "var_semaine_pct": 1.55,
-    "var_mois_pct": 3.65,
+    "var_jour_pct": -0.04,
+    "var_semaine_pct": 1.96,
+    "var_mois_pct": 4.07,
     "haut_52s": 1332.25,
     "bas_52s": 1022.0,
     "seances_recentes": {
      "2026-12-22": [
-      1297.75,
-      1261.75
+      1289.414332963664,
+      1253.645567032867
      ],
      "2026-12-23": [
-      1285.0,
-      1269.0
+      1276.7462283631733,
+      1260.8489990605967
      ],
      "2026-12-24": [
-      1289.75,
-      1278.0
+      1289.0,
+      1275.75
      ]
     },
-    "eur_par_tonne": 440.25
+    "eur_par_tonne": 439.22
    },
    "riz": {
-    "dernier": 19.58,
+    "dernier": 20.055,
     "date_derniere_seance": "2026-12-24",
     "seance_du_jour": false,
-    "var_jour_pct": 1.08,
-    "var_semaine_pct": 4.48,
-    "var_mois_pct": 3.96,
-    "haut_52s": 19.59,
+    "var_jour_pct": -0.02,
+    "var_semaine_pct": 3.34,
+    "var_mois_pct": 2.81,
+    "haut_52s": 20.148,
     "bas_52s": 9.33,
     "seances_recentes": {
      "2026-12-22": [
-      19.364999771118164,
-      19.014999389648438
+      20.054835783457712,
+      19.69236739938927
      ],
      "2026-12-23": [
-      19.43000030517578,
-      19.174999237060547
+      20.122151820213197,
+      19.85806689348448
      ],
      "2026-12-24": [
-      19.59000015258789,
-      19.225000381469727
+      20.079999923706055,
+      19.709999084472656
      ]
     },
-    "dernier_eur": 18.3425
+    "dernier_eur": 18.7875
    },
    "sucre": {
-    "dernier": 17.5,
+    "dernier": 17.48,
     "date_derniere_seance": "2026-12-24",
     "seance_du_jour": false,
-    "var_jour_pct": -0.97,
-    "var_semaine_pct": -1.47,
-    "var_mois_pct": -0.91,
+    "var_jour_pct": -0.11,
+    "var_semaine_pct": -0.62,
+    "var_mois_pct": -0.06,
     "haut_52s": 21.29,
     "bas_52s": 13.22,
     "seances_recentes": {
      "2026-12-22": [
-      17.651588891386467,
-      17.351562641257665
+      17.480141962845032,
+      17.1830298174681
      ],
      "2026-12-23": [
-      17.801602016450865,
-      17.371564899938353
+      17.628698035533496,
+      17.202837797558015
      ],
      "2026-12-24": [
       17.739999771118164,
       17.469999313354492
      ]
     },
-    "dernier_eur": 16.394
+    "dernier_eur": 16.3753
    },
    "café": {
-    "dernier": 293.15,
+    "dernier": 285.0,
     "date_derniere_seance": "2026-12-24",
     "seance_du_jour": false,
-    "var_jour_pct": -0.79,
-    "var_semaine_pct": 1.39,
-    "var_mois_pct": 9.15,
+    "var_jour_pct": 0.0,
+    "var_semaine_pct": 2.2,
+    "var_mois_pct": 10.02,
     "haut_52s": 383.85,
     "bas_52s": 242.7,
     "seances_recentes": {
      "2026-12-22": [
-      291.0191303148137,
-      279.6683780628792
+      280.7073839004779,
+      269.75882541053863
      ],
      "2026-12-23": [
-      296.01945901438097,
-      282.51857152554936
+      285.53053482660295,
+      272.5080273260653
      ],
      "2026-12-24": [
-      297.5,
-      291.25
+      285.8999938964844,
+      282.3999938964844
      ]
     },
-    "dernier_eur": 274.6229
+    "dernier_eur": 266.988
    },
    "cacao": {
-    "dernier": 5692.0,
+    "dernier": 5776.0,
     "date_derniere_seance": "2026-12-24",
     "seance_du_jour": false,
     "var_jour_pct": null,
@@ -1792,7 +1792,7 @@
       5683.0
      ]
     },
-    "dernier_eur": 5332.2654
+    "dernier_eur": 5410.9565
    }
   },
   "fret_devises": {
@@ -1869,12 +1869,12 @@
     }
    },
    "dollar / yuan": {
-    "dernier": 6.6803,
-    "date_derniere_seance": "2026-12-26",
+    "dernier": 6.6808,
+    "date_derniere_seance": "2026-12-27",
     "seance_du_jour": true,
-    "var_jour_pct": -0.37,
-    "var_semaine_pct": -0.37,
-    "var_mois_pct": 0.24,
+    "var_jour_pct": -0.36,
+    "var_semaine_pct": -0.36,
+    "var_mois_pct": 0.25,
     "haut_52s": 6.9965,
     "bas_52s": 6.648,
     "seances_recentes": {
@@ -1886,7 +1886,7 @@
       6.7052001953125,
       6.7052001953125
      ],
-     "2026-12-26": [
+     "2026-12-27": [
       6.680799961090088,
       6.671299934387207
      ]
@@ -2540,233 +2540,191 @@
   {
    "question": "Will Satoshi move any Bitcoin in 2026?",
    "probabilites": {
-    "Yes": 1.1,
-    "No": 99.0
+    "Yes": 0.8,
+    "No": 99.2
    },
    "variation_24h_pts": -0.4,
-   "volume_24h_usd": 496332,
+   "volume_24h_usd": 199555,
    "echeance": "2027-01-01T04:59:00Z"
-  },
-  {
-   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "probabilites": {
-    "Yes": 4.2,
-    "No": 95.9
-   },
-   "variation_24h_pts": 1.3,
-   "volume_24h_usd": 156476,
-   "echeance": "2027-01-01T05:00:00Z"
-  },
-  {
-   "question": "Will Bitcoin dip to $25,000 by December 31, 2026?",
-   "probabilites": {
-    "Yes": 0.2,
-    "No": 99.8
-   },
-   "variation_24h_pts": -0.1,
-   "volume_24h_usd": 153811,
-   "echeance": "2027-01-01T05:00:00Z"
-  },
-  {
-   "question": "Will Bitcoin reach $52,500 in December?",
-   "probabilites": {
-    "Yes": 33.5,
-    "No": 66.5
-   },
-   "variation_24h_pts": -14.5,
-   "volume_24h_usd": 90575,
-   "echeance": "2027-01-01T05:00:00Z"
   },
   {
    "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
    "probabilites": {
-    "Yes": 16.5,
-    "No": 83.5
+    "Yes": 17.5,
+    "No": 82.5
    },
-   "variation_24h_pts": 0.0,
-   "volume_24h_usd": 80510,
+   "variation_24h_pts": 1.0,
+   "volume_24h_usd": 161160,
    "echeance": "2027-07-01T03:59:00Z"
   },
   {
-   "question": "Will Bitcoin reach $57,500 in December?",
+   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
    "probabilites": {
-    "Yes": 5.1,
-    "No": 94.8
+    "Yes": 89.5,
+    "No": 10.5
    },
-   "variation_24h_pts": -2.6,
-   "volume_24h_usd": 80425,
-   "echeance": "2027-01-01T05:00:00Z"
+   "variation_24h_pts": 0.0,
+   "volume_24h_usd": 120179,
+   "echeance": "2027-01-28T04:59:00Z"
   },
   {
-   "question": "Will Bitcoin reach $52,000 December 21-27?",
+   "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
    "probabilites": {
-    "Yes": 11.5,
-    "No": 88.5
+    "Yes": 0.4,
+    "No": 99.7
    },
-   "variation_24h_pts": -24.1,
-   "volume_24h_usd": 79088,
-   "echeance": "2026-12-28T05:00:00Z"
+   "variation_24h_pts": 0.0,
+   "volume_24h_usd": 95584,
+   "echeance": "2027-01-28T04:59:00Z"
+  },
+  {
+   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+   "probabilites": {
+    "Yes": 9.5,
+    "No": 90.5
+   },
+   "variation_24h_pts": 0.0,
+   "volume_24h_usd": 82954,
+   "echeance": "2027-01-28T04:59:00Z"
   },
   {
    "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
    "probabilites": {
-    "Yes": 1.1,
-    "No": 99.0
+    "Yes": 0.7,
+    "No": 99.4
    },
-   "variation_24h_pts": -0.2,
-   "volume_24h_usd": 76161,
+   "variation_24h_pts": -0.4,
+   "volume_24h_usd": 76736,
    "echeance": "2027-01-01T05:00:00Z"
+  },
+  {
+   "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+   "probabilites": {
+    "Yes": 0.5,
+    "No": 99.5
+   },
+   "variation_24h_pts": 0.0,
+   "volume_24h_usd": 70345,
+   "echeance": "2027-01-28T04:59:00Z"
+  },
+  {
+   "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
+   "probabilites": {
+    "Yes": 0.8,
+    "No": 99.2
+   },
+   "variation_24h_pts": 0.0,
+   "volume_24h_usd": 56786,
+   "echeance": "2027-01-28T04:59:00Z"
   }
  ],
  "actus": [
   {
-   "titre": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "date_utc": 1798250400,
-   "resume": ""
-  },
-  {
-   "titre": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798235446,
-   "resume": ""
-  },
-  {
-   "titre": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "titre": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798230600,
-   "resume": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
+   "date_utc": 1798352820,
+   "resume": "“I have no other income beyond Social Security, which I started receiving at 62.”"
+  },
+  {
+   "titre": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798315080,
+   "resume": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
   },
   {
    "titre": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
    "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798229520,
+   "date_utc": 1798313400,
    "resume": "“Her employer does not offer any retirement plan.”"
+  },
+  {
+   "titre": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798312500,
+   "resume": "“I cannot get my head around spending.”"
+  },
+  {
+   "titre": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798310700,
+   "resume": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
+  },
+  {
+   "titre": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798310280,
+   "resume": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop."
+  },
+  {
+   "titre": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798309800,
+   "resume": "“We’re both married, and over the decades we’ve raised children.”"
   },
   {
    "titre": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
    "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798226100,
+   "date_utc": 1798308900,
    "resume": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”"
   },
   {
-   "titre": "Is it fair to ask a family member for a loan right before Christmas?",
+   "titre": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
    "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798223580,
-   "resume": "“I participate in a 12-step program and enabling is something we don’t do.”"
+   "date_utc": 1798308720,
+   "resume": "“She makes $40,000 a year, and I make close to $150,000.”"
   },
   {
-   "titre": "Bitcoin went mainstream, but can it stay revolutionary?",
+   "titre": "US crypto regulation: The year in review and what’s at stake in 2027",
    "source": "Cointelegraph.com News",
-   "date_utc": 1798221600,
-   "resume": ""
-  },
-  {
-   "titre": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "date_utc": 1798218000,
-   "resume": ""
-  },
-  {
-   "titre": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798214698,
-   "resume": ""
-  },
-  {
-   "titre": "It’s time to update the store-of-value definition in the age of AI and hacking",
-   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "date_utc": 1798210800,
-   "resume": ""
-  },
-  {
-   "titre": "Coinbase exploited for more than $80 million through deposit-processing bug",
-   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "date_utc": 1798208670,
-   "resume": ""
-  },
-  {
-   "titre": "Here’s what happened in crypto today",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798205618,
-   "resume": ""
-  },
-  {
-   "titre": "Coinbase confirms exploit on Christmas, says user funds safe",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798205501,
-   "resume": ""
-  },
-  {
-   "titre": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798205400,
-   "resume": "“I have no other income beyond Social Security, which I started receiving at 62.”"
-  },
-  {
-   "titre": "The SEC is breaking down the barriers between Wall Street and crypto",
-   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "date_utc": 1798203600,
-   "resume": ""
-  },
-  {
-   "titre": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "date_utc": 1798201800,
-   "resume": ""
-  },
-  {
-   "titre": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
-   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "date_utc": 1798198200,
+   "date_utc": 1798308000,
    "resume": ""
   },
   {
    "titre": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
    "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798198200,
+   "date_utc": 1798308000,
    "resume": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
   },
   {
-   "titre": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798193100,
-   "resume": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties."
-  },
-  {
-   "titre": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798191745,
+   "titre": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+   "date_utc": 1798306200,
    "resume": ""
   },
   {
-   "titre": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+   "titre": "AI models built to catch bitcoin criminals look far better on paper than they are",
    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "date_utc": 1798191478,
+   "date_utc": 1798288200,
+   "resume": ""
+  },
+  {
+   "titre": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798286400,
    "resume": ""
   }
  ],
  "bilan_ranges": [
   {
    "actif": "BTC",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "range_annonce": [
-    47602.1786,
-    52265.4214
+    46673.6286,
+    51487.9714
    ],
-   "haut": 51340.0,
-   "bas": 49081.9,
+   "haut": 50085.4,
+   "bas": 48627.7,
    "verdict": "dans le range"
   },
   {
    "actif": "ETH",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "range_annonce": [
-    1501.6964,
-    1678.9436
+    1474.2571,
+    1657.9029
    ],
-   "haut": 1625.42,
-   "bas": 1554.62,
+   "haut": 1592.88,
+   "bas": 1551.26,
    "verdict": "dans le range"
   }
  ],
@@ -2775,8 +2733,8 @@
    "actif": "BTC",
    "horizon": "jour",
    "range": [
-    46673.63,
-    51487.97
+    47424.51,
+    52168.49
    ],
    "raison": "actif principal"
   }
