@@ -1,54 +1,71 @@
-VIVIENNE : Bonjour Erwan ! Dimanche vingt-sept décembre. Les Bourses ouvrent demain, alors ce matin, on fait le tour de ce qui a bougé pendant que tout le monde digérait.
-RÉMY : Salut Erwan. Trois histoires aujourd'hui. Le bitcoin revient frapper à la même porte, et on a appris deux ou trois choses qui refroidissent un peu l'ambiance. La Chine a publié cette nuit les profits de ses usines, et on dirait deux pays différents. Et l'Iran a désigné une nouvelle cible, qui n'a rien à voir avec le pétrole.
+VIVIENNE : Bonjour Erwan ! Lundi vingt-huit décembre. Tout le monde est revenu au bureau, et l'actualité n'a pas attendu.
+RÉMY : Salut Erwan. Trois histoires ce matin. Donald Trump ne signera pas la loi sur les puces, et pourtant elle va s'appliquer. Les États-Unis ont frappé Cuba, il y a quelques heures. Et le bitcoin a pris les deux nouvelles de plein fouet, avec un vieux fantôme qui se réveille par-dessus.
 
-VIVIENNE : Le bitcoin, pour commencer. Hier, on le laissait en petite forme, après son cadeau de Noël à moitié rendu.
-RÉMY : Il s'est refait dans la nuit. On le trouve vers quarante-neuf mille huit cents dollars, en hausse de un et demi pour cent sur vingt-quatre heures. Donc il est de nouveau au pied des cinquante mille, qu'il a franchis vendredi sans réussir à s'y installer.
-VIVIENNE : Il y a une chose qu'il faut nuancer, d'ailleurs. Vendredi, on te parlait de la belle journée des ETF américains, avec de vrais acheteurs derrière la hausse.
-RÉMY : Oui, et maintenant on a le total de la semaine. Il est presque nul. Moins de huit millions de dollars d'entrées nettes, parce que la bonne journée du réveillon a tout juste compensé les sorties d'avant. Les gros investisseurs ont arrêté de partir, mais ils ne sont pas vraiment revenus.
-VIVIENNE : Et le fameux rallye du Père Noël, est-ce qu'il existe au moins pour le bitcoin ?
-RÉMY : CoinDesk a vérifié sur onze ans, et la réponse est plutôt non. En moyenne, le bitcoin gagne plus de six pour cent pendant les fêtes, ça fait rêver. Sauf que tout vient de deux années folles, deux mille seize et deux mille vingt. Si tu les enlèves, la moyenne devient légèrement négative.
-VIVIENNE : C'est le piège classique de la moyenne. Un milliardaire entre dans un café, et tout le monde devient riche.
-RÉMY : Exactement. Et la même enquête donne un chiffre plus utile pour toi. En décembre, il y a presque un tiers d'ordres en moins autour du prix, par rapport à novembre. Quand le carnet est aussi vide, un seul gros acheteur ou un seul gros vendeur fait bouger le cours bien plus que d'habitude.
-VIVIENNE : Donc un joli mouvement de dimanche soir, ça se regarde avec des pincettes.
-RÉMY : Voilà. Aujourd'hui, de quarante-sept mille quatre cents à cinquante-deux mille deux cents dollars, on reste dans l'ordinaire. Le niveau qui compte, c'est le sommet de vendredi, un peu au-dessus de cinquante et un mille trois cents. Tant qu'il n'est pas dépassé, le bitcoin tourne en rond. Et le premier vrai test, c'est demain après-midi, quand les ETF rouvrent.
+VIVIENNE : Le bitcoin, donc. Hier, il était au pied des cinquante mille, et on se demandait s'il allait passer.
+RÉMY : Il n'est pas passé. Il tourne autour de quarante-huit mille deux cents dollars, en baisse d'environ trois pour cent sur vingt-quatre heures. Ça s'est joué en deux temps. Il a d'abord glissé dans la nuit, quand on a compris que la loi sur les puces irait jusqu'au bout. Puis il y a eu Cuba, et il est descendu un moment sous les quarante-huit mille.
+VIVIENNE : Donc encore une fois, quand ça chauffe, il se comporte comme une action de la tech, pas comme un abri.
+RÉMY : C'est ça. Et au milieu de tout ça, il y a eu Mt. Gox. C'était la plus grosse plateforme de bitcoins du monde, elle a fait faillite en deux mille quatorze, et elle rembourse ses clients au compte-gouttes depuis. Cette nuit, elle a déplacé presque tout ce qui lui reste, environ un milliard sept cents millions de dollars. Elle n'avait rien bougé depuis juin.
+VIVIENNE : Et là, tout le monde imagine des milliers de gens qui attendent depuis plus de dix ans, et qui vont vendre en même temps.
+RÉMY : C'est la crainte, oui. Mais un déplacement, ce n'est pas une vente. Les bitcoins sont partis vers des adresses que personne n'a identifiées, et l'administrateur n'a rien expliqué. Il a jusqu'à fin octobre deux mille vingt-sept pour finir les remboursements. Le vrai signal, ce serait de voir ces bitcoins arriver sur une plateforme d'échange. Pour l'instant, aucun n'a été repéré là-bas.
+VIVIENNE : Pour la semaine, alors, quels sont les repères ?
+RÉMY : Entre quarante-deux mille et cinquante-quatre mille quatre cents dollars, c'est une semaine normale. C'est large, parce que le bitcoin est nerveux en ce moment. Le premier test, c'est cet après-midi. Les ETF américains rouvrent, et on verra si les gros investisseurs profitent de la baisse, ou s'ils regardent ailleurs.
 
-VIVIENNE : L'ether, lui, a mieux fini sa semaine qu'on ne le pensait.
-RÉMY : Il prend un peu plus de deux pour cent depuis hier, et il retrouve les mille six cents dollars. Surtout, ses ETF ont attiré près de dix-sept millions sur la semaine, donc plus que ceux du bitcoin, alors que le marché est bien plus petit. Ce n'est pas une ruée, mais c'est un petit signe d'intérêt. Et le prix a déjà effacé l'ennui de sécurité chez Lido, dont on te parlait hier.
+VIVIENNE : Toujours côté bitcoin, une première historique, et elle n'est pas glorieuse. Fabriquer des bitcoins devient plus facile.
+RÉMY : Le réseau règle tout seul la difficulté du calcul, selon le nombre de machines branchées. Hier, il l'a encore baissée de presque six pour cent. Et sauf surprise, deux mille vingt-six sera la première année de son histoire où elle finit plus bas qu'elle n'a commencé.
+VIVIENNE : Autrement dit, des mineurs débranchent.
+RÉMY : Oui, parce qu'au prix actuel, beaucoup ne gagnent plus leur vie. Certains reconvertissent leurs hangars pour l'intelligence artificielle, vu qu'ils ont déjà l'électricité. Le réseau n'est pas en danger pour autant, et ceux qui restent touchent une part un peu plus grosse. Mais ça dit bien à quel point l'année a été dure.
 
-VIVIENNE : Un mot de politique, parce que l'année prochaine va compter pour les cryptos. La grande loi américaine qui devait fixer les règles du jeu est toujours coincée.
-RÉMY : Elle s'appelle le CLARITY Act. Elle devait dire une bonne fois pour toutes quelle autorité surveille quel actif. Le Sénat l'a bloquée en septembre, et les démocrates, qui ont gagné les élections de novembre, prennent le Congrès début janvier. Beaucoup de spécialistes interrogés par Cointelegraph s'attendent donc à ce que ça ralentisse.
-VIVIENNE : En revanche, une autre loi arrive pour de bon, celle sur les stablecoins, ces jetons calés sur le dollar. Elle entre en vigueur le dix-huit janvier.
-RÉMY : Et ça, c'est concret. Les émetteurs auront des règles sur leurs réserves, et les banques pourront s'y intéresser plus sereinement. Pour le bitcoin lui-même, ça ne change pas grand-chose. Pour la tuyauterie autour, c'est important.
+VIVIENNE : L'ether, lui, tombe un peu plus fort que le bitcoin. Quatre pour cent de moins depuis hier.
+RÉMY : Il revient vers mille cinq cent trente-cinq dollars, et il rend donc tout son joli week-end. Dans une mauvaise nuit, c'est presque toujours lui qui amplifie le mouvement. La petite avance de ses ETF, dont on te parlait hier, sera elle aussi à vérifier ce soir.
 
-VIVIENNE : Deuxième histoire, la Chine. Son bureau des statistiques travaille le dimanche, et il a publié les profits de l'industrie pour novembre.
-RÉMY : Et le coup de frein est net. Les profits montaient de vingt pour cent en octobre, ils ne montent plus que de cinq. C'est le rythme le plus faible depuis août. Mais ce qui est frappant, c'est ce qu'il y a derrière cette moyenne.
-VIVIENNE : Encore une moyenne qui cache tout, décidément.
-RÉMY : C'est l'épisode ! D'un côté, tu as les fabricants d'électronique, portés par l'intelligence artificielle. Leurs profits ont doublé depuis le début de l'année. De l'autre, tu as les constructeurs automobiles, qui perdent plus d'un quart des leurs. Et les fabricants de meubles, c'est encore pire, avec plus de quarante pour cent de baisse.
-VIVIENNE : Les meubles, c'est logique, quand on n'achète plus d'appartements, on n'achète plus de canapés. Mais les voitures, ils en vendent pourtant partout.
-RÉMY : Ils en vendent, mais ils gagnent mal leur vie avec, parce que la demande chez eux s'affaiblit. Et ça, c'est une mauvaise nouvelle pour les marques européennes. Un constructeur chinois qui souffre à la maison, il cherche encore plus de clients à l'étranger.
-VIVIENNE : Ça veut dire aussi que l'industrie chinoise dépend de plus en plus d'un seul moteur, l'électronique. Et c'est exactement celui que vise la loi américaine sur les puces.
-RÉMY : C'est tout l'enjeu de la semaine. À notre connaissance, Donald Trump n'a toujours pas signé, et la plupart des médias lui donnent jusqu'au premier janvier. S'il ne fait rien, le texte devient une loi quand même. Donc la vraie inconnue, ce n'est plus la loi, c'est la réponse de Pékin.
-VIVIENNE : Et pendant ce temps-là, la Corée avance ses pions. SK Hynix a annoncé ce matin qu'il lançait la production d'une nouvelle génération de mémoire pour l'intelligence artificielle.
-RÉMY : C'est la mémoire ultrarapide qu'on colle à côté des processeurs de Nvidia. SK Hynix prend de vitesse son rival Samsung, attendu en mars d'après la presse coréenne. Mais un analyste cité par Reuters calme le jeu : pour l'instant, ce sont surtout des échantillons. Les gros volumes dépendront de la prochaine puce de Nvidia, au mieux au second semestre. Demain, regarde quand même la Bourse de Séoul, ça peut donner le ton pour tout le secteur.
+VIVIENNE : La grande histoire du jour, c'est la loi sur les puces. Jeudi, Donald Trump disait qu'il allait la signer. Hier soir, il a changé d'avis.
+RÉMY : Mais il a changé d'avis à moitié. Il la trouve, je cite, « mauvaise et dangereuse », donc il refuse d'y mettre son nom. Seulement, il ne la bloque pas non plus. Elle deviendra une loi toute seule, vers le deux janvier.
+VIVIENNE : Donc il laisse passer un texte en expliquant que c'est une catastrophe. C'est pratique, si ça tourne mal, ce ne sera pas sa faute.
+RÉMY : Et il a déjà désigné les victimes, ce sont les agriculteurs américains. Il affirme que la Chine s'apprêtait à doubler ses achats agricoles, et que maintenant, c'est mort. Le soja perd près de deux pour cent ce matin à Chicago. Attention quand même, Pékin n'a annoncé aucune annulation. Pour l'instant, on n'a que la parole de Trump.
+VIVIENNE : Et les fabricants de puces, on attendait leur réaction depuis trois jours.
+RÉMY : Elle est négative, mais sans panique. C'est Séoul qui a le plus souffert, avec deux pour cent de baisse. Et SK Hynix, qui annonçait fièrement sa nouvelle mémoire hier, perd presque quatre pour cent. Une bonne nouvelle technique ne pèse pas lourd face à une loi. Chez nous, ASML abandonne environ un et demi, et STMicroelectronics un peu plus.
+VIVIENNE : ASML, qui craignait de perdre une partie de ses clients chinois… Un et demi pour cent, finalement, ce n'est pas énorme.
+RÉMY : Non, parce que le plus dur était déjà attendu. Ce que le marché ne sait pas mesurer, c'est la riposte. Pékin a promis des contre-mesures sans les détailler, et la piste la plus redoutée reste celle des terres rares. La Chine raffine à elle seule neuf dixièmes de celles qui servent à fabriquer des aimants. D'ailleurs, les petites sociétés américaines du secteur ont bondi cette nuit. Les investisseurs se placent déjà.
+VIVIENNE : Et ces aimants, on en trouve dans la plupart des voitures électriques. Donc si Pékin ferme le robinet, ça se verra vite dans les usines européennes.
+RÉMY : Et il y a une affaire liée, à Singapour. La justice vient d'inculper Megaspeed, une société soupçonnée d'avoir aidé des entreprises chinoises à contourner les interdictions sur les puces de Nvidia. C'est exactement le genre de trafic que la nouvelle loi veut empêcher. L'audience est repoussée à fin février, donc Nvidia va traîner ce dossier un moment.
 
-VIVIENNE : Troisième histoire, l'Iran. Ce matin, la marine iranienne parle de deux nouveaux pétroliers en feu, à l'est d'Ormuz. Et toujours personne d'indépendant pour le confirmer.
-RÉMY : Non, donc je préfère te donner le seul chiffre solide que j'ai trouvé. L'agence maritime britannique compte les bateaux qui passent. À la mi-décembre, elle en a vérifié cent soixante-quatorze en une semaine. C'est environ quatre-vingts pour cent de moins qu'avant la guerre.
-VIVIENNE : Donc le détroit est ouvert, comme le dit Washington, mais presque plus personne ne l'emprunte. Les deux camps ont un peu raison.
-RÉMY : Et la nouveauté, c'est la menace des Gardiens de la révolution. Si les États-Unis frappent de nouveau, ils disent qu'ils couperont les exportations de pétrole du Golfe, et qu'ils viseront aussi les centres de données américains de la région. Ceux où l'on fait tourner l'intelligence artificielle.
-VIVIENNE : On pourrait croire à de la communication, mais ils l'ont déjà fait.
-RÉMY : Oui, en mars. Des drones ont touché deux centres d'Amazon aux Émirats, et un troisième a été abîmé à Bahreïn. En septembre, Amazon n'avait toujours pas réussi à tout remettre en route. Or le porte-parole des Gardiens parle de centaines de milliards de dollars investis par les Américains dans ces centres. Un conflit là-bas, maintenant, ce n'est plus seulement un problème de station-service, c'est aussi un problème pour les géants de la tech.
-VIVIENNE : C'est quand même une menace avec un « si ». Donald Trump disait cette semaine qu'il n'avait pas de projet immédiat d'attaquer.
-RÉMY : Tout à fait. Le premier avis du marché, on l'aura cette nuit, avec la réouverture du pétrole. Jeudi, le Brent valait un peu plus de quatre-vingt-deux euros le baril. S'il ne bouge pas malgré tout ça, c'est que les traders ne croient plus aux communiqués.
+VIVIENNE : Deuxième gros sujet, Cuba. Ce matin, vers huit heures chez nous, des avions américains ont frappé le port de La Havane.
+RÉMY : Washington dit avoir détruit un chantier naval, une installation militaire, et des stocks de drones d'attaque. Donald Trump parle d'un succès total, et il promet bien pire si Cuba riposte. Mais tout ça vient du camp américain. On n'a pas encore de bilan humain, ni de confirmation indépendante des dégâts.
+VIVIENNE : Côté cubain, l'ambassadeur à Madrid parle d'une action criminelle et illégale. Et c'est un pays qui manquait déjà d'essence et d'électricité, après des mois de pression américaine.
+RÉMY : Pour les marchés, Cuba ne pèse presque rien. L'île ne vend pas de pétrole au monde, elle en achète. Du coup, le Brent n'a quasiment pas bougé, un peu au-dessus de quatre-vingt-deux euros le baril. Et l'or, qu'on attendrait en hausse un jour pareil, recule de presque un pour cent.
+VIVIENNE : Ça répond aussi à la question qu'on posait hier sur l'Iran. Le pétrole a rouvert, et il n'a pas bronché, malgré les pétroliers en feu.
+RÉMY : Oui, les traders ne réagissent plus aux communiqués. Ils attendent autre chose. D'après Reuters, le vice-président américain, J.D. Vance, a proposé à Téhéran de se parler directement, et il n'a pas eu de réponse. Le ministre iranien des Affaires étrangères, lui, dit qu'il n'y a aucune négociation sérieuse. Le risque, maintenant, c'est surtout que les Américains aient deux crises à gérer en même temps.
 
-VIVIENNE : Avant de te laisser, deux nouvelles bien françaises. D'abord Renault, qui demande à plus de mille propriétaires d'Alpine de ne plus prendre leur voiture.
-RÉMY : C'est l'A trois cent quatre-vingt-dix, le modèle électrique. Une pièce du moteur arrière peut surchauffer, et la marque n'exclut pas un départ de feu. En nombre de voitures, c'est minuscule pour un groupe comme Renault. Mais c'est la vitrine sportive et haut de gamme de la maison, et l'action sortait d'une très belle semaine, avec plus de neuf pour cent de hausse. À surveiller demain à l'ouverture.
-VIVIENNE : Et puis le budget de la France. Il est voté, mais il n'est pas encore en vigueur, parce que le Conseil constitutionnel doit donner son feu vert.
-RÉMY : Il a été saisi de tous les côtés, y compris par le Premier ministre. Le gros point de doute, c'est la fiscalité des indemnités de départ, quand on quitte son entreprise. La question, c'est de savoir si on peut appliquer la nouvelle règle à des sommes déjà touchées en deux mille vingt-six. Des députés contestent aussi ce qui change pour l'abattement des retraités.
-VIVIENNE : La décision est attendue avant la fin du mois, donc dans les tout prochains jours. Si tu as des proches concernés, c'est le moment d'écouter les infos.
+VIVIENNE : Une brève sur la Chine, pour compléter les profits des usines dont on parlait hier. Le minerai de fer traîne à ses plus bas depuis quatre ans.
+RÉMY : La raison est simple. D'après le cabinet Mysteel, moins d'une aciérie chinoise sur dix gagne de l'argent aujourd'hui. Il y a un an, c'était plus d'une sur trois. Elles achètent le strict minimum, et le minerai s'entasse dans les ports. Donc ce n'est pas qu'une histoire de meubles et de voitures, c'est tout ce qui touche au bâtiment qui reste en panne.
 
-VIVIENNE : Pour la semaine qui vient, on t'a déjà parlé du compte rendu de la Fed, mercredi soir. Mais il y a un rendez-vous plus discret juste avant.
-RÉMY : Demain et mardi, l'État américain doit emprunter cent quatre-vingt-trois milliards de dollars, en deux jours, avec la moitié des traders en vacances. Son taux à dix ans est déjà juste au-dessus de cinq pour cent. Si les acheteurs se font prier, les taux montent encore, et ça pèse sur tout le reste, les actions comme le bitcoin.
-VIVIENNE : C'est un des risques que BlackRock met en avant pour deux mille vingt-sept. Trop d'emprunteurs en même temps, les États d'un côté, l'intelligence artificielle de l'autre, et l'argent qui devient plus cher pour tout le monde.
-RÉMY : Donc pour demain, trois choses à regarder. Le pétrole dans la nuit, les valeurs des puces à l'ouverture en Europe, et ces enchères américaines en fin de journée.
-VIVIENNE : Merci Rémy. Bon dimanche Erwan, profite du calme, parce que demain, tout le monde est de retour !
-RÉMY : Enfin, tout le monde sauf les Anglais. À demain Erwan !
+VIVIENNE : On est lundi, donc on regarde le classement des marchés porteurs. Et la tête n'a pas changé de main.
+RÉMY : La cybersécurité reste première, avec vingt-trois points d'avance sur l'indice américain en un mois. Ensuite, tu as la défense européenne, la défense américaine, la communication, tirée par Meta, et le cloud. En clair, on paie pour se protéger, sur les écrans comme sur le terrain. Et une nuit comme celle-ci ne va pas casser cette tendance.
+VIVIENNE : En bas, on retrouve les mineurs de bitcoin, bons derniers, et tu viens de nous expliquer pourquoi. Juste devant, les banques régionales américaines.
+RÉMY : Et la surprise, c'est le troisième bonnet d'âne : les semi-conducteurs. Mardi dernier, quand on t'a donné la liste, ils n'y étaient pas. Ils ont pris sept points de retard en une seule semaine. L'intelligence artificielle continue de faire rêver, mais plus forcément ceux qui en fabriquent les composants.
+VIVIENNE : C'est un peu ce que dit BlackRock dans son dernier commentaire de l'année. Les occasions s'élargissent, au-delà de ceux qui construisent l'intelligence artificielle, vers ceux qui s'en servent.
+
+VIVIENNE : Wall Street rouvre cet après-midi, après trois jours de pause, et le réveil s'annonce un peu frais.
+RÉMY : Les futures du Nasdaq perdent un pour cent, ceux du S&P cinq cents, moitié moins. L'indice de la peur remonte aussi, vers dix-sept, mais il partait de très bas, donc ça reste un niveau tranquille. Pour la semaine, tant que le S&P navigue entre sept mille cent soixante-dix et sept mille six cent quatre-vingt-dix points, il n'y a rien d'anormal.
+VIVIENNE : Il y a une action que je regarderais en particulier, c'est Coinbase. C'est sa première séance depuis le vol de Noël.
+RÉMY : Oui, et ça tombe un mauvais jour, avec le bitcoin qui baisse. Donc si elle recule, il sera difficile de savoir ce qui vient du piratage. Un enquêteur spécialisé a repéré un peu d'argent lié au vol, bloqué sur la plateforme Bybit. Mais c'est une miette, environ six cent mille dollars.
+VIVIENNE : Et ce soir, il y a les grandes enchères de la dette américaine, dont on te parlait hier.
+RÉMY : La première tombe à dix-sept heures trente chez nous, la seconde à dix-neuf heures. Rien qu'aujourd'hui, ça fait près de cent quarante milliards de dollars à placer. Et les prêteurs ont une raison d'être exigeants. Sur Polymarket, on donne presque neuf chances sur dix à une nouvelle hausse des taux de la Fed fin janvier.
+
+VIVIENNE : En Europe, Londres est encore fermée, mais Paris travaille. Et vu la nuit qu'on vient de passer, l'ouverture est étonnamment calme.
+RÉMY : Le CAC quarante est même en très légère hausse, un peu sous les huit mille quatre cents points. Les puces le tirent vers le bas, mais l'énergie, les banques et la défense compensent. Pour la semaine, compte de huit mille cent quatre-vingt-cinq à huit mille six cents points. En sortir demanderait une vraie nouvelle, parce qu'il y a très peu de monde, et que la semaine s'arrête jeudi en début d'après-midi.
+VIVIENNE : La star du moment, à Paris, c'est Thales. Encore en tête ce matin, et plus de vingt pour cent de hausse en un mois.
+RÉMY : Et si tu repenses au classement de tout à l'heure, c'est logique. Thales vend des radars et des missiles, mais aussi du chiffrement et de la sécurité informatique. Il coche les deux cases que les investisseurs s'arrachent en ce moment. Je n'ai pas vu d'annonce de l'entreprise ce matin, c'est vraiment le thème qui le porte.
+VIVIENNE : À l'inverse, EssilorLuxottica a une petite épine dans le pied. Jeudi, un tribunal d'Amsterdam a interdit à Meta de vendre ses lunettes connectées aux Pays-Bas.
+RÉMY : Ce sont les Ray-Ban et les Oakley avec une caméra, qu'EssilorLuxottica fabrique. Le juge estime qu'on peut filmer des gens sans qu'ils s'en rendent compte. Meta va faire appel, et la plainte contre EssilorLuxottica, elle, a été rejetée. L'action ne bouge pratiquement pas ce matin.
+VIVIENNE : Les Pays-Bas, c'est petit. Mais si d'autres pays suivent, c'est le produit vedette du groupe qui est touché.
+RÉMY : Exactement, et c'est le point à suivre. L'Europe de l'Ouest représente un peu moins d'une paire vendue sur cinq. Et l'action a déjà perdu huit pour cent en un mois, donc le marché n'est pas d'humeur à pardonner.
+
+VIVIENNE : Une dernière pour la route, avec un nom que tu connais sous un autre. Plesio, l'ancien groupe Casino, pourrait quitter la Bourse.
+RÉMY : Il a signé avec ses créanciers. On efface plus d'un milliard d'euros de dettes, on remet de l'argent frais, et l'actionnaire principal compte racheter les titres qui restent. L'action bondit de plus d'un quart ce matin, mais regarde le prix : elle vaut onze centimes.
+VIVIENNE : Une page de la grande distribution française qui se tourne, donc, au plus tard fin mars.
+
+VIVIENNE : Pour finir, qu'est-ce qu'on surveille d'ici demain matin ?
+RÉMY : La réponse de La Havane, et celle de Pékin. Pour Cuba, une riposte changerait complètement l'ambiance. Pour la Chine, guette les mots « terres rares ». Et côté bitcoin, regarde si l'argent de Mt. Gox continue de voyager.
+VIVIENNE : Merci Rémy. Erwan, bonne route, et bonne reprise si tu travailles cette semaine !
+RÉMY : Et si tu ne travailles pas, on ne dira rien à personne. À demain Erwan !

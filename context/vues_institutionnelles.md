@@ -15,3 +15,7 @@ Sources : [Trustnet, 02/12/2026](https://www.trustnet.com/news/13489589/the-thre
 - Taux et inflation : l'inflation reste tenace ; la Fed a peu de marge pour baisser et un risque de resserrement existe. BCE et dollar : pas de vue publiée.
 - Or et bitcoin : pas de vue tactique ; BlackRock note qu'ils n'ont pas protégé lors des ventes d'actifs risqués.
 - Risques : afflux d'émissions souveraines et liées à l'IA qui renchérit le coût du capital ; refinancement des projets IA et du private equity ; écartement des spreads sur le crédit IA long ; forte volatilité du thème IA.
+
+## Suivi hebdomadaire
+- 28/12/2026 : dernier « Weekly Commentary » disponible, celui du 14/12/2026 ([BlackRock](https://www.blackrock.com/sg/en/insights/global-weekly-commentary)), le dernier de l'année ; reprise le 04/01/2027.
+  Aucune vue changée. Il confirme la surpondération des actions US, voit les occasions s'élargir au-delà des constructeurs de l'IA (adoption, électrification, services publics) et invite à se méfier des récits extrêmes.
