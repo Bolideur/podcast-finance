@@ -1,0 +1,70 @@
+VIVIENNE : Bonjour Erwan ! Mardi vingt-neuf décembre. Hier, on t'avait laissé avec deux questions. Est-ce que Cuba allait riposter, et est-ce que Pékin allait se venger.
+RÉMY : Salut Erwan. Pour Cuba, la réponse est venue, mais elle est diplomatique, pas militaire. Pour Pékin, toujours rien de concret, et les puces en profitent pour rebondir. Et la troisième histoire, c'est l'argent. OpenAI en brûle plus que prévu, au moment où il coûte de plus en plus cher à tout le monde.
+
+VIVIENNE : On démarre avec le bitcoin. Il a repris un peu de couleurs, à quarante-huit mille sept cents dollars.
+RÉMY : Oui, un pour cent de mieux sur vingt-quatre heures, rien de spectaculaire. Ce qui compte, c'est qui achetait. Hier, on se demandait si les gros investisseurs allaient profiter de la baisse ou regarder ailleurs. Eh bien ils ont acheté. Les ETF américains ont attiré près de cent cinquante millions de dollars, et c'est leur troisième séance positive de suite.
+VIVIENNE : Avec Cuba et Mt. Gox le même jour, c'est plutôt solide.
+RÉMY : C'est encourageant, mais regarde l'année entière. Il est sorti plus de sept milliards de ces fonds en deux mille vingt-six. Ce sera leur première année négative depuis leur lancement. Et le bitcoin lui-même s'apprête à finir deux années de suite dans le rouge, ce qui ne lui est jamais arrivé.
+VIVIENNE : Et pendant que les ETF achètent, un très gros client habituel a passé son tour.
+RÉMY : C'est Strategy, la société de Michael Saylor. La semaine d'avant, elle achetait encore. La semaine dernière, zéro bitcoin. Elle a vendu pour trois cents millions de dollars de ses propres actions, et la plus grande partie a servi à racheter d'autres titres maison, des actions à gros dividende qu'elle avait émises pour financer ses achats.
+VIVIENNE : Donc elle s'occupe de sa propre plomberie avant d'acheter du bitcoin.
+RÉMY : C'est ça. Elle n'a rien vendu de son stock, et une semaine ne fait pas une tendance. Mais si la pause dure, le marché perd un acheteur très régulier. L'action a d'ailleurs lâché plus de trois pour cent hier.
+VIVIENNE : Et pour la journée ?
+RÉMY : Tant qu'on reste entre quarante-six mille cinq cents et cinquante mille neuf cents dollars, c'est une journée banale. Le vrai obstacle, ça reste les cinquante mille. Il a essayé deux fois depuis Noël, et deux fois il est redescendu.
+
+VIVIENNE : On te devait aussi des nouvelles de Coinbase, qui retrouvait la Bourse après son vol de Noël. L'action a perdu un peu moins de quatre pour cent.
+RÉMY : Et on en apprend davantage sur le voleur. D'après BitOK, une société qui piste les transactions, il s'est entraîné pendant dix-neuf mois. Il a fait des centaines de petits essais sur plusieurs plateformes, avant de trouver la faille chez Coinbase.
+VIVIENNE : On est loin du petit malin qui tombe sur une porte ouverte.
+RÉMY : Très loin. Et cette société estime le butin à près de quatre-vingt-huit millions de dollars. Coinbase, de son côté, parle toujours d'un petit montant, et répète que l'argent des clients n'a pas été touché. L'entreprise n'a pas confirmé cette enquête, donc prends-la comme une piste sérieuse, pas comme un verdict.
+
+VIVIENNE : L'ether remonte lui aussi, à mille cinq cent soixante dollars. Mais on voulait vérifier si ses ETF gardaient leur petite avance sur ceux du bitcoin.
+RÉMY : Et c'est non. Ils ont perdu une dizaine de millions hier. Tout vient d'un seul vieux fonds, celui de Grayscale, et les dix autres affichent exactement zéro. Personne ne fuit, mais personne n'entre non plus. Pour l'instant, l'ether suit le bitcoin, il n'a pas d'histoire à lui.
+
+VIVIENNE : Passons à Cuba. La Havane a donc rompu ses relations diplomatiques avec Washington, et demandé aux diplomates américains de partir.
+RÉMY : Et elle promet de répondre avec force si les États-Unis recommencent. Côté bilan, le président cubain parle d'un blessé. Donald Trump, lui, souffle le chaud et le froid. Il dit qu'il pourrait aller « jusqu'au bout », alors que des responsables américains assurent à la chaîne CBS qu'aucune autre frappe n'est prévue.
+VIVIENNE : Même des alliés prennent leurs distances. Londres dit ne pas avoir vu de preuve qui justifie l'attaque, et Rome demande de reprendre le dialogue. Le Conseil de sécurité de l'ONU se réunit en urgence cet après-midi, à seize heures chez nous.
+RÉMY : Les marchés, eux, ont déjà tranché : pas de riposte militaire, donc pas de panique. L'argument de la Maison Blanche mérite quand même qu'on s'y arrête. Elle explique que Cuba menaçait les exportations de gaz américain, parce que les bateaux qui partent du Texas et de la Louisiane passent tout près de l'île.
+VIVIENNE : Et justement, le gaz américain s'est effondré hier. Treize pour cent en une seule journée.
+RÉMY : Sauf que Cuba n'y est presque pour rien. Le vrai coupable, c'est la météo. L'hiver s'annonce plus doux que prévu aux États-Unis, et les réserves sont déjà bien remplies. Aucun méthanier n'a été gêné près de Cuba, et plusieurs experts de l'énergie jugent la menace très exagérée.
+VIVIENNE : Et est-ce que ça nous fait du gaz moins cher, à nous ?
+RÉMY : Pas du tout, chez nous il a même augmenté de plus de quatre pour cent hier. Le gaz américain doit être liquéfié puis transporté, et les usines qui font ça sont limitées. Donc quand il fait doux au Texas, ça reste surtout une bonne nouvelle pour les Texans.
+
+VIVIENNE : Deuxième dossier, les puces. Hier matin, tout le secteur reculait à cause de la loi américaine contre la Chine. Depuis, il se reprend.
+RÉMY : Séoul a rebondi de presque deux pour cent, et SK Hynix fait un peu mieux. En Europe, ASML avait déjà effacé toutes ses pertes hier soir, et elle avance encore d'un pour cent ce matin, comme STMicroelectronics. On n'a pas de bonne nouvelle précise, c'est surtout que la mauvaise n'est pas arrivée.
+VIVIENNE : Pékin parle de contre-mesures « résolues », mais sans en annoncer une seule.
+RÉMY : Voilà, et il y a une date à noter, le dix janvier. Tu te souviens que les deux pays ont prolongé leur trêve commerciale jusqu'en juillet. Seulement, le texte chinois qui suspend les restrictions sur les terres rares, lui, porte encore la date du dix janvier. Pékin a promis de le mettre à jour, et ce n'est pas encore fait.
+VIVIENNE : Donc si le renouvellement arrive sans histoire, la Chine protège la trêve. Et s'il traîne, ou s'il arrive avec des conditions…
+RÉMY : Là, il faudra s'inquiéter. Ce sera beaucoup plus parlant que les déclarations. En attendant, certains parient déjà sur le bras de fer. À New York, la société USA Rare Earth a bondi de treize pour cent hier.
+
+VIVIENNE : Troisième histoire, l'argent. Et ça commence avec OpenAI, la société derrière ChatGPT.
+RÉMY : D'après le Financial Times, elle a raté ses propres objectifs de ventes au quatrième trimestre. Et elle a brûlé treize milliards et demi de dollars en trois mois. Du coup, elle revoit ses ambitions à la baisse. Elle voulait lever trente milliards auprès des investisseurs, elle en vise maintenant vingt au maximum.
+VIVIENNE : Vingt milliards, pour n'importe qui d'autre, ce serait un triomphe.
+RÉMY : Oui, mais au rythme du dernier trimestre, ça paie à peine plus de quatre mois. Et surtout, OpenAI a promis des sommes énormes à ses fournisseurs. Le plus exposé, c'est Oracle, qui s'endette pour lui construire des centres de données. L'action a perdu environ deux pour cent hier.
+VIVIENNE : C'est toute la chaîne qui est fragile. Si le client ralentit, celui qui a emprunté pour le servir se retrouve avec la facture.
+RÉMY : Et ça se voit dans notre classement des marchés porteurs. Le cloud et les centres de données viennent de sortir des cinq premiers. À leur place, on trouve la santé européenne. Mais ne t'emballe pas, elle a plutôt reculé face au marché ce mois-ci. Elle tient grâce à son très bel automne, et elle monte parce que le cloud descend.
+
+VIVIENNE : Et cet argent, justement, il coûte cher. On te parlait des grosses enchères de la dette américaine, la première journée est passée.
+RÉMY : Tout a été vendu, sans accident, mais sans enthousiasme. Pour prêter sur cinq ans, les investisseurs ont exigé près de quatre virgule neuf pour cent, et la demande était la plus faible depuis septembre. Il reste un morceau ce soir, à dix-neuf heures : quarante-quatre milliards de dollars, sur sept ans.
+VIVIENNE : Et si rien ne bouge d'ici jeudi, le taux américain à dix ans finira l'année au-dessus de cinq pour cent. La dernière fois, c'était en deux mille un.
+RÉMY : C'est ce qui rend Donald Trump furieux. Il vient d'écrire que l'ennemi le plus dangereux de l'Amérique, ce n'est ni la Chine ni la Russie, c'est la Réserve fédérale.
+VIVIENNE : À quelques heures des frappes sur Cuba, quand même.
+RÉMY : Et le plus drôle, c'est qu'il a choisi lui-même son président, Kevin Warsh. Sauf que la dernière hausse des taux a été votée à l'unanimité, douze voix sur douze. Wall Street n'a donc pas bronché, parce que personne n'imagine la Fed changer de cap pour un message en ligne. Demain soir, son compte rendu dira surtout si certains voulaient aller encore plus vite.
+
+VIVIENNE : Ce qui nous amène à Wall Street, qui a rouvert hier en petite baisse. Le S&P cinq cents a cédé moins de deux dixièmes, et le Nasdaq à peine plus.
+RÉMY : Et sous la surface, il y a eu un échange de places. La tech a pesé, avec Meta et Alphabet qui reculent d'environ un pour cent. De l'autre côté, les pétrolières et les valeurs du quotidien ont monté, Chevron et Coca-Cola par exemple. C'est le réflexe classique quand on préfère du solide à du rêve.
+VIVIENNE : Ce matin, les futures sont presque immobiles.
+RÉMY : Oui, donc rien d'écrit d'avance. Cet après-midi, il faudrait voir le S&P sous sept mille trois cents points, ou au-dessus de sept mille cinq cent trente, pour parler d'une séance vraiment agitée. Garde juste en tête qu'il y a peu de monde, et que les mouvements peuvent être exagérés.
+
+VIVIENNE : Chez nous, la Bourse de Paris avance tranquillement. Si elle tient jusqu'à ce soir, ce sera sa huitième hausse de suite.
+RÉMY : Le CAC quarante gagne à peine plus d'un dixième de pour cent, vers huit mille quatre cent dix. Il grimpe à tout petits pas, mais il ne redescend pas. Entre huit mille trois cent vingt-cinq et huit mille cinq cents points, il reste dans son rythme habituel. La hausse d'aujourd'hui vient surtout des banques, Société Générale en tête avec un pour cent.
+VIVIENNE : Dans l'automobile, c'est moins confortable. Stellantis a été la lanterne rouge hier, avec plus de deux pour cent de baisse à Paris.
+RÉMY : La pression vient de Rome. Le ministre italien de l'Industrie demande au groupe de revoir ses projets pour ses usines italiennes, et les deux camps se retrouvent le vingt-deux janvier. L'Italie prépare aussi des aides au secteur, donc on imagine le marchandage. Mais Stellantis réduit déjà la production cet hiver pour écouler ses stocks. Promettre des voitures à Turin quand on en a trop sur les parkings, c'est compliqué.
+VIVIENNE : Et Renault, après son rappel des Alpine électriques ? On se demandait dimanche si l'action allait souffrir.
+RÉMY : Un peu, elle a perdu un et demi pour cent hier, et elle en reprend un petit bout ce matin. Pour le marché, c'est une affaire d'image, pas une affaire d'argent.
+VIVIENNE : Un dernier point français, et il concerne tout le monde. L'État emprunte maintenant à quatre virgule soixante-quinze pour cent sur dix ans, contre trois virgule trois pour l'Allemagne.
+RÉMY : Et ça monte encore ce matin, des deux côtés du Rhin. Pour toi, c'est une chaîne assez directe. Quand l'État paie plus cher, les banques aussi, et les crédits immobiliers finissent par suivre. Si tu as un projet d'achat, c'est ce taux-là qui donne la direction, bien plus que le CAC quarante.
+
+VIVIENNE : On te laisse avec trois rendez-vous. Le Conseil de sécurité cet après-midi, l'enchère américaine ce soir, et demain soir le compte rendu de la Fed.
+RÉMY : Et si tu ne dois en suivre qu'un, prends l'enchère. Si les acheteurs traînent encore des pieds, les taux remontent, et toute la chaîne dont on vient de parler se tend d'un cran, d'OpenAI jusqu'au bitcoin.
+VIVIENNE : Merci Rémy. Bonne route Erwan, et à demain, pour l'avant-dernier épisode de l'année !
+RÉMY : Déjà ! À demain Erwan.
