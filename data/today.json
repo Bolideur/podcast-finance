@@ -1,95 +1,91 @@
 {
- "date": "2026-12-29",
- "genere_a": "2026-12-29T09:50+01:00",
+ "date": "2026-12-30",
+ "genere_a": "2026-12-30T09:50+01:00",
  "BTC": {
-  "prix": 48713.8,
-  "var_24h_pct": 1.04,
-  "var_7j_pct": 1.56,
+  "prix": 48740.1,
+  "var_24h_pct": 0.03,
+  "var_7j_pct": 3.69,
   "haut_30j": 61457.4,
   "bas_30j": 40702.6,
-  "mm50": 54501.83,
-  "mm200": 68174.82,
+  "mm50": 53988.81,
+  "mm200": 68093.04,
   "seances_recentes": {
-   "2026-12-27": [
-    50355.5,
-    48900.8
-   ],
    "2026-12-28": [
     49425.5,
     47647.3
    ],
    "2026-12-29": [
     49247.9,
-    48242.0
+    47684.0
+   ],
+   "2026-12-30": [
+    48826.9,
+    47626.5
    ]
   },
   "ranges": {
    "day": [
-    46480.9,
-    50946.7
+    46577.6857,
+    50902.5143
    ],
    "week": [
-    42806.1019,
-    54621.4981
+    43018.8896,
+    54461.3104
    ],
-   "atr14": 2232.9
+   "atr14": 2162.4143
   },
-  "funding_8h_pct": 0.0009,
-  "open_interest": 33495.699300000124,
-  "dvol": 60.02
+  "funding_8h_pct": 0.0015,
+  "open_interest": 33617.521700000136,
+  "dvol": null
  },
  "ETH": {
-  "prix": 1560.76,
-  "var_24h_pct": 1.78,
-  "var_7j_pct": 1.05,
+  "prix": 1576.21,
+  "var_24h_pct": 1.0,
+  "var_7j_pct": 3.4,
   "haut_30j": 1724.84,
   "bas_30j": 1240.01,
-  "mm50": 1613.9,
-  "mm200": 2033.67,
+  "mm50": 1603.91,
+  "mm200": 2033.03,
   "seances_recentes": {
-   "2026-12-27": [
-    1616.59,
-    1566.16
-   ],
    "2026-12-28": [
     1582.45,
     1520.53
    ],
    "2026-12-29": [
     1585.64,
-    1542.86
+    1522.76
+   ],
+   "2026-12-30": [
+    1579.52,
+    1532.57
    ]
   },
   "ranges": {
    "day": [
-    1474.4436,
-    1647.0764
+    1492.9264,
+    1659.4936
    ],
    "week": [
-    1332.3882,
-    1789.1318
+    1355.8624,
+    1796.5576
    ],
-   "atr14": 86.3164
+   "atr14": 83.2836
   },
-  "funding_8h_pct": 0.0013,
-  "open_interest": 684430.1200000013,
-  "dvol": 66.79
+  "funding_8h_pct": 0.0006,
+  "open_interest": 694927.3820000011,
+  "dvol": null
  },
  "indices": {
   "S&P 500": {
-   "dernier": 7418.9702,
-   "date_derniere_seance": "2026-12-28",
+   "dernier": 7393.3999,
+   "date_derniere_seance": "2026-12-29",
    "seance_du_jour": false,
-   "var_jour_pct": -0.16,
-   "var_semaine_pct": 1.61,
-   "var_mois_pct": 3.29,
+   "var_jour_pct": -0.34,
+   "var_semaine_pct": 0.6,
+   "var_mois_pct": 1.31,
    "haut_52s": 7844.52,
    "bas_52s": 6316.9102,
    "seances_recentes": {
-    "2026-12-23": [
-     7380.31005859375,
-     7301.81982421875
-    ],
     "2026-12-24": [
      7436.58984375,
      7393.8701171875
@@ -97,34 +93,34 @@
     "2026-12-28": [
      7422.5498046875,
      7379.10009765625
+    ],
+    "2026-12-29": [
+     7418.02978515625,
+     7376.740234375
     ]
    },
    "ranges": {
     "day": [
-     7305.6009,
-     7532.3395
+     7281.672,
+     7505.1278
     ],
     "week": [
-     7165.4687,
-     7672.4717
+     7143.5688,
+     7643.2311
     ],
-    "atr14": 113.3693
+    "atr14": 111.7279
    }
   },
   "Nasdaq 100": {
-   "dernier": 27924.6309,
-   "date_derniere_seance": "2026-12-28",
+   "dernier": 27755.7695,
+   "date_derniere_seance": "2026-12-29",
    "seance_du_jour": false,
-   "var_jour_pct": -0.28,
-   "var_semaine_pct": 0.35,
-   "var_mois_pct": 7.21,
+   "var_jour_pct": -0.6,
+   "var_semaine_pct": -0.51,
+   "var_mois_pct": 3.85,
    "haut_52s": 31361.3691,
    "bas_52s": 22841.4199,
    "seances_recentes": {
-    "2026-12-23": [
-     27879.91015625,
-     27413.8203125
-    ],
     "2026-12-24": [
      28118.44921875,
      27938.33984375
@@ -132,183 +128,187 @@
     "2026-12-28": [
      27949.279296875,
      27651.7109375
+    ],
+    "2026-12-29": [
+     27943.5,
+     27697.759765625
     ]
    },
    "ranges": {
     "day": [
-     27340.2211,
-     28509.0406
+     27177.4884,
+     28334.0506
     ],
     "week": [
-     26617.851,
-     29231.4108
+     26462.6937,
+     29048.8454
     ],
-    "atr14": 584.4097
+    "atr14": 578.2811
    }
   },
   "VIX": {
-   "dernier": 15.54,
-   "date_derniere_seance": "2026-12-29",
+   "dernier": 15.81,
+   "date_derniere_seance": "2026-12-30",
    "seance_du_jour": true,
-   "var_jour_pct": 0.71,
-   "var_semaine_pct": -8.59,
-   "var_mois_pct": -34.73,
+   "var_jour_pct": 1.67,
+   "var_semaine_pct": -8.88,
+   "var_mois_pct": -28.01,
    "haut_52s": 40.03,
    "bas_52s": 13.8,
    "seances_recentes": {
-    "2026-12-24": [
-     15.6899995803833,
-     14.6899995803833
-    ],
     "2026-12-28": [
      17.290000915527344,
      15.420000076293945
     ],
     "2026-12-29": [
-     15.569999694824219,
-     15.5
+     16.059999465942383,
+     15.40999984741211
+    ],
+    "2026-12-30": [
+     15.850000381469727,
+     15.779999732971191
     ]
    }
   },
   "future S&P 500": {
-   "dernier": 7485.75,
-   "date_derniere_seance": "2026-12-29",
+   "dernier": 7453.75,
+   "date_derniere_seance": "2026-12-30",
    "seance_du_jour": true,
-   "var_jour_pct": 0.07,
-   "var_semaine_pct": 0.96,
-   "var_mois_pct": 2.43,
+   "var_jour_pct": -0.02,
+   "var_semaine_pct": 0.95,
+   "var_mois_pct": 1.4,
    "haut_52s": 7897.5,
    "bas_52s": 6353.25,
    "seances_recentes": {
-    "2026-12-24": [
-     7499.7145489898385,
-     7439.964831425634
-    ],
     "2026-12-28": [
-     7497.964557262017,
-     7440.964826698675
+     7498.017453040793,
+     7441.017320362302
     ],
     "2026-12-29": [
-     7488.0,
-     7467.0
+     7488.017429763865,
+     7438.017313379223
+    ],
+    "2026-12-30": [
+     7471.0,
+     7446.5
     ]
    }
   },
   "future Nasdaq 100": {
-   "dernier": 28241.5,
-   "date_derniere_seance": "2026-12-29",
+   "dernier": 28063.0,
+   "date_derniere_seance": "2026-12-30",
    "seance_du_jour": true,
-   "var_jour_pct": 0.2,
-   "var_semaine_pct": 0.23,
-   "var_mois_pct": 5.52,
+   "var_jour_pct": 0.15,
+   "var_semaine_pct": 0.89,
+   "var_mois_pct": 3.55,
    "haut_52s": 31616.5,
    "bas_52s": 22961.5,
    "seances_recentes": {
-    "2026-12-24": [
-     28389.599169836303,
-     28057.84801097147
-    ],
     "2026-12-28": [
-     28283.098797811876,
-     27861.0973236869
+     28282.93818681872,
+     27860.93910910994
     ],
     "2026-12-29": [
-     28258.75,
-     28130.25
+     28262.188232168348,
+     27962.68888673285
+    ],
+    "2026-12-30": [
+     28169.5,
+     27973.5
     ]
    }
   },
   "CAC 40": {
-   "dernier": 8412.8301,
-   "date_derniere_seance": "2026-12-29",
+   "dernier": 8405.21,
+   "date_derniere_seance": "2026-12-30",
    "seance_du_jour": true,
-   "var_jour_pct": 0.14,
-   "var_semaine_pct": 2.33,
-   "var_mois_pct": 3.15,
+   "var_jour_pct": 0.11,
+   "var_semaine_pct": 1.67,
+   "var_mois_pct": 3.13,
    "haut_52s": 8755.0303,
    "bas_52s": 7505.27,
    "seances_recentes": {
-    "2026-12-24": [
-     8388.83984375,
-     8368.0498046875
-    ],
     "2026-12-28": [
      8402.26953125,
      8372.9599609375
     ],
     "2026-12-29": [
      8416.330078125,
-     8402.7802734375
+     8385.5703125
+    ],
+    "2026-12-30": [
+     8420.75,
+     8403.2099609375
     ]
    },
    "ranges": {
     "day": [
-     8325.6579,
-     8500.0022
+     8321.8271,
+     8488.5928
     ],
     "week": [
-     8217.9072,
-     8607.7529
+     8218.7602,
+     8591.6598
     ],
-    "atr14": 87.1722
+    "atr14": 83.3829
    }
   },
   "DAX": {
-   "dernier": 26504.3105,
-   "date_derniere_seance": "2026-12-29",
+   "dernier": 26584.0098,
+   "date_derniere_seance": "2026-12-30",
    "seance_du_jour": true,
-   "var_jour_pct": 0.19,
-   "var_semaine_pct": 4.08,
-   "var_mois_pct": 5.11,
+   "var_jour_pct": 0.34,
+   "var_semaine_pct": 3.09,
+   "var_mois_pct": 4.49,
    "haut_52s": 27001.6699,
    "bas_52s": 21863.8105,
    "seances_recentes": {
-    "2026-12-23": [
-     26419.689453125,
-     26116.009765625
-    ],
     "2026-12-28": [
      26473.5703125,
      26308.4609375
     ],
     "2026-12-29": [
-     26536.640625,
-     26485.580078125
+     26545.619140625,
+     26434.69921875
+    ],
+    "2026-12-30": [
+     26604.330078125,
+     26540.490234375
     ]
    },
    "ranges": {
     "day": [
-     26175.357,
-     26833.2641
+     26266.6169,
+     26901.4026
     ],
     "week": [
-     25768.7481,
-     27239.873
+     25874.2978,
+     27293.7218
     ],
-    "atr14": 328.9535
+    "atr14": 317.3929
    }
   },
   "Euro Stoxx 50": {
-   "dernier": 6309.1001,
-   "date_derniere_seance": "2026-12-29",
+   "dernier": 6309.23,
+   "date_derniere_seance": "2026-12-30",
    "seance_du_jour": true,
-   "var_jour_pct": 0.29,
-   "var_semaine_pct": 3.08,
-   "var_mois_pct": 4.89,
+   "var_jour_pct": 0.2,
+   "var_semaine_pct": 2.42,
+   "var_mois_pct": 3.61,
    "haut_52s": 6577.2002,
    "bas_52s": 5376.8101,
    "seances_recentes": {
-    "2026-12-23": [
-     6261.9599609375,
-     6187.52978515625
-    ],
     "2026-12-28": [
      6290.64013671875,
      6242.5400390625
     ],
     "2026-12-29": [
      6314.5498046875,
-     6302.68994140625
+     6288.509765625
+    ],
+    "2026-12-30": [
+     6315.14013671875,
+     6300.009765625
     ]
    }
   }
@@ -317,188 +317,188 @@
   "CAC 40": {
    "top_hausses": [
     {
-     "nom": "Société Générale",
-     "ticker": "GLE.PA",
-     "dernier": 71.23,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 1.09,
-     "var_semaine_pct": 4.23,
-     "var_mois_pct": 10.66
-    },
-    {
-     "nom": "STMicroelectronics",
-     "ticker": "STMPA.PA",
-     "dernier": 42.36,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.91,
-     "var_semaine_pct": -2.41,
-     "var_mois_pct": 14.02
-    },
-    {
-     "nom": "Teleperformance",
-     "ticker": "TEP.PA",
-     "dernier": 64.08,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.88,
-     "var_semaine_pct": 3.42,
-     "var_mois_pct": -6.78
-    },
-    {
-     "nom": "Crédit Agricole",
-     "ticker": "ACA.PA",
-     "dernier": 15.905,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.66,
-     "var_semaine_pct": 3.38,
-     "var_mois_pct": 1.82
-    },
-    {
      "nom": "Capgemini",
      "ticker": "CAP.PA",
-     "dernier": 130.9,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.65,
-     "var_semaine_pct": 2.55,
-     "var_mois_pct": 7.52
+     "dernier": 132.25,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 1.11,
+     "var_semaine_pct": 3.77,
+     "var_mois_pct": 10.67
+    },
+    {
+     "nom": "Stellantis",
+     "ticker": "STLAP.PA",
+     "dernier": 2.934,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 1.03,
+     "var_semaine_pct": 2.91,
+     "var_mois_pct": -14.36
+    },
+    {
+     "nom": "Dassault Systèmes",
+     "ticker": "DSY.PA",
+     "dernier": 23.96,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.59,
+     "var_semaine_pct": 2.57,
+     "var_mois_pct": 7.59
+    },
+    {
+     "nom": "Sanofi",
+     "ticker": "SAN.PA",
+     "dernier": 101.04,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.54,
+     "var_semaine_pct": 1.75,
+     "var_mois_pct": 3.15
+    },
+    {
+     "nom": "Air Liquide",
+     "ticker": "AI.PA",
+     "dernier": 186.9,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.48,
+     "var_semaine_pct": 1.54,
+     "var_mois_pct": -2.8
     }
    ],
    "top_baisses": [
     {
-     "nom": "L'Oréal",
-     "ticker": "OR.PA",
-     "dernier": 452.45,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.87,
-     "var_semaine_pct": 0.38,
-     "var_mois_pct": 1.95
+     "nom": "Kering",
+     "ticker": "KER.PA",
+     "dernier": 145.76,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -2.94,
+     "var_semaine_pct": -3.02,
+     "var_mois_pct": -15.75
     },
     {
-     "nom": "Accor",
-     "ticker": "AC.PA",
-     "dernier": 49.87,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.7,
-     "var_semaine_pct": 0.18,
-     "var_mois_pct": 2.42
+     "nom": "Schneider Electric",
+     "ticker": "SU.PA",
+     "dernier": 237.3,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -0.5,
+     "var_semaine_pct": 2.44,
+     "var_mois_pct": 5.3
     },
     {
-     "nom": "Danone",
-     "ticker": "BN.PA",
-     "dernier": 66.72,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.66,
-     "var_semaine_pct": 1.24,
-     "var_mois_pct": -3.0
+     "nom": "Safran",
+     "ticker": "SAF.PA",
+     "dernier": 329.9,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -0.39,
+     "var_semaine_pct": 1.95,
+     "var_mois_pct": 8.45
     },
     {
-     "nom": "Veolia",
-     "ticker": "VIE.PA",
-     "dernier": 35.9,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.58,
-     "var_semaine_pct": 1.87,
-     "var_mois_pct": 2.63
+     "nom": "LVMH",
+     "ticker": "MC.PA",
+     "dernier": 371.35,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -0.26,
+     "var_semaine_pct": 1.05,
+     "var_mois_pct": -6.17
     },
     {
-     "nom": "Pernod Ricard",
-     "ticker": "RI.PA",
-     "dernier": 67.18,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.53,
-     "var_semaine_pct": -0.15,
-     "var_mois_pct": -3.67
+     "nom": "Hermès",
+     "ticker": "RMS.PA",
+     "dernier": 1202.5,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -0.21,
+     "var_semaine_pct": 1.65,
+     "var_mois_pct": -5.24
     }
    ],
    "poids_lourds": [
     {
      "nom": "Air Liquide",
      "ticker": "AI.PA",
-     "dernier": 186.0,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.29,
-     "var_semaine_pct": 2.05,
-     "var_mois_pct": -3.1
+     "dernier": 186.9,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.48,
+     "var_semaine_pct": 1.54,
+     "var_mois_pct": -2.8
     },
     {
      "nom": "Airbus",
      "ticker": "AIR.PA",
-     "dernier": 209.9,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.24,
-     "var_semaine_pct": 1.28,
-     "var_mois_pct": 7.25
+     "dernier": 209.1,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.07,
+     "var_semaine_pct": 0.82,
+     "var_mois_pct": 8.04
     },
     {
      "nom": "BNP Paribas",
      "ticker": "BNP.PA",
-     "dernier": 97.07,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.63,
-     "var_semaine_pct": 4.07,
-     "var_mois_pct": 5.6
+     "dernier": 97.02,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.1,
+     "var_semaine_pct": 3.22,
+     "var_mois_pct": 6.22
     },
     {
      "nom": "Hermès",
      "ticker": "RMS.PA",
-     "dernier": 1212.5,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.33,
-     "var_semaine_pct": 2.28,
-     "var_mois_pct": -5.53
+     "dernier": 1202.5,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -0.21,
+     "var_semaine_pct": 1.65,
+     "var_mois_pct": -5.24
     },
     {
      "nom": "L'Oréal",
      "ticker": "OR.PA",
-     "dernier": 452.45,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.87,
-     "var_semaine_pct": 0.38,
-     "var_mois_pct": 1.95
+     "dernier": 452.5,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.23,
+     "var_semaine_pct": 0.52,
+     "var_mois_pct": 1.43
     },
     {
      "nom": "LVMH",
      "ticker": "MC.PA",
-     "dernier": 376.8,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.35,
-     "var_semaine_pct": 1.89,
-     "var_mois_pct": -6.02
+     "dernier": 371.35,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -0.26,
+     "var_semaine_pct": 1.05,
+     "var_mois_pct": -6.17
     },
     {
      "nom": "Safran",
      "ticker": "SAF.PA",
-     "dernier": 330.7,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.03,
-     "var_semaine_pct": 2.89,
-     "var_mois_pct": 8.39
+     "dernier": 329.9,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -0.39,
+     "var_semaine_pct": 1.95,
+     "var_mois_pct": 8.45
     },
     {
      "nom": "Sanofi",
      "ticker": "SAN.PA",
-     "dernier": 100.76,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.08,
-     "var_semaine_pct": 3.22,
-     "var_mois_pct": 3.18
+     "dernier": 101.04,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.54,
+     "var_semaine_pct": 1.75,
+     "var_mois_pct": 3.15
     },
     {
      "nom": "Schneider Electric",
      "ticker": "SU.PA",
-     "dernier": 238.35,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.59,
-     "var_semaine_pct": 2.96,
-     "var_mois_pct": 8.24
+     "dernier": 237.3,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -0.5,
+     "var_semaine_pct": 2.44,
+     "var_mois_pct": 5.3
     },
     {
      "nom": "TotalEnergies",
      "ticker": "TTE.PA",
-     "dernier": 80.05,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.49,
-     "var_semaine_pct": 2.69,
-     "var_mois_pct": 1.9
+     "dernier": 80.65,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.2,
+     "var_semaine_pct": 2.31,
+     "var_mois_pct": 1.91
     }
    ],
    "resultats_a_venir": [],
@@ -506,362 +506,362 @@
     {
      "nom": "Accor",
      "ticker": "AC.PA",
-     "dernier": 49.87,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.7,
-     "var_semaine_pct": 0.18,
-     "var_mois_pct": 2.42
+     "dernier": 49.96,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.18,
+     "var_semaine_pct": 1.44,
+     "var_mois_pct": 1.98
     },
     {
      "nom": "Air Liquide",
      "ticker": "AI.PA",
-     "dernier": 186.0,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.29,
-     "var_semaine_pct": 2.05,
-     "var_mois_pct": -3.1
+     "dernier": 186.9,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.48,
+     "var_semaine_pct": 1.54,
+     "var_mois_pct": -2.8
     },
     {
      "nom": "Airbus",
      "ticker": "AIR.PA",
-     "dernier": 209.9,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.24,
-     "var_semaine_pct": 1.28,
-     "var_mois_pct": 7.25
+     "dernier": 209.1,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.07,
+     "var_semaine_pct": 0.82,
+     "var_mois_pct": 8.04
     },
     {
      "nom": "ArcelorMittal",
      "ticker": "MT.AS",
      "dernier": 57.52,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.49,
-     "var_semaine_pct": 2.46,
-     "var_mois_pct": 5.62
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.24,
+     "var_semaine_pct": 2.35,
+     "var_mois_pct": 4.77
     },
     {
      "nom": "AXA",
      "ticker": "CS.PA",
-     "dernier": 48.94,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.08,
-     "var_semaine_pct": 3.69,
-     "var_mois_pct": 6.72
+     "dernier": 49.19,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.47,
+     "var_semaine_pct": 2.39,
+     "var_mois_pct": 7.54
     },
     {
      "nom": "BNP Paribas",
      "ticker": "BNP.PA",
-     "dernier": 97.07,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.63,
-     "var_semaine_pct": 4.07,
-     "var_mois_pct": 5.6
+     "dernier": 97.02,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.1,
+     "var_semaine_pct": 3.22,
+     "var_mois_pct": 6.22
     },
     {
      "nom": "Bouygues",
      "ticker": "EN.PA",
-     "dernier": 48.33,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.15,
-     "var_semaine_pct": 2.74,
-     "var_mois_pct": 12.06
+     "dernier": 48.25,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.1,
+     "var_semaine_pct": 0.92,
+     "var_mois_pct": 10.59
     },
     {
      "nom": "Bureau Veritas",
      "ticker": "BVI.PA",
-     "dernier": 32.77,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.06,
-     "var_semaine_pct": 1.39,
-     "var_mois_pct": 2.34
+     "dernier": 32.94,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.46,
+     "var_semaine_pct": 1.48,
+     "var_mois_pct": 3.23
     },
     {
      "nom": "Capgemini",
      "ticker": "CAP.PA",
-     "dernier": 130.9,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.65,
-     "var_semaine_pct": 2.55,
-     "var_mois_pct": 7.52
+     "dernier": 132.25,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 1.11,
+     "var_semaine_pct": 3.77,
+     "var_mois_pct": 10.67
     },
     {
      "nom": "Carrefour",
      "ticker": "CA.PA",
-     "dernier": 13.29,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.0,
-     "var_semaine_pct": 1.68,
-     "var_mois_pct": -3.97
+     "dernier": 13.345,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.41,
+     "var_semaine_pct": 1.79,
+     "var_mois_pct": -2.98
     },
     {
      "nom": "Crédit Agricole",
      "ticker": "ACA.PA",
-     "dernier": 15.905,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.66,
-     "var_semaine_pct": 3.38,
-     "var_mois_pct": 1.82
+     "dernier": 15.915,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.13,
+     "var_semaine_pct": 2.81,
+     "var_mois_pct": 2.08
     },
     {
      "nom": "Danone",
      "ticker": "BN.PA",
-     "dernier": 66.72,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.66,
-     "var_semaine_pct": 1.24,
-     "var_mois_pct": -3.0
+     "dernier": 66.2,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.0,
+     "var_semaine_pct": -0.03,
+     "var_mois_pct": -2.16
     },
     {
      "nom": "Dassault Systèmes",
      "ticker": "DSY.PA",
-     "dernier": 23.71,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.25,
-     "var_semaine_pct": 0.3,
-     "var_mois_pct": 4.68
+     "dernier": 23.96,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.59,
+     "var_semaine_pct": 2.57,
+     "var_mois_pct": 7.59
     },
     {
      "nom": "Edenred",
      "ticker": "EDEN.PA",
-     "dernier": 25.73,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.63,
-     "var_semaine_pct": 2.14,
-     "var_mois_pct": 2.06
+     "dernier": 25.61,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -0.04,
+     "var_semaine_pct": 0.87,
+     "var_mois_pct": 1.87
     },
     {
      "nom": "Engie",
      "ticker": "ENGI.PA",
-     "dernier": 26.73,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.11,
-     "var_semaine_pct": 3.09,
-     "var_mois_pct": 6.83
+     "dernier": 26.59,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.11,
+     "var_semaine_pct": 1.37,
+     "var_mois_pct": 5.27
     },
     {
      "nom": "EssilorLuxottica",
      "ticker": "EL.PA",
-     "dernier": 158.3,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.22,
-     "var_semaine_pct": 1.31,
-     "var_mois_pct": -8.55
+     "dernier": 157.4,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.45,
+     "var_semaine_pct": -0.19,
+     "var_mois_pct": -6.31
     },
     {
      "nom": "Eurofins",
      "ticker": "ERF.PA",
-     "dernier": 93.86,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.49,
-     "var_semaine_pct": 1.06,
-     "var_mois_pct": 9.19
+     "dernier": 94.78,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.4,
+     "var_semaine_pct": 1.28,
+     "var_mois_pct": 9.17
     },
     {
      "nom": "Hermès",
      "ticker": "RMS.PA",
-     "dernier": 1212.5,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.33,
-     "var_semaine_pct": 2.28,
-     "var_mois_pct": -5.53
+     "dernier": 1202.5,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -0.21,
+     "var_semaine_pct": 1.65,
+     "var_mois_pct": -5.24
     },
     {
      "nom": "Kering",
      "ticker": "KER.PA",
-     "dernier": 151.8,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.05,
-     "var_semaine_pct": -1.68,
-     "var_mois_pct": -15.15
+     "dernier": 145.76,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -2.94,
+     "var_semaine_pct": -3.02,
+     "var_mois_pct": -15.75
     },
     {
      "nom": "L'Oréal",
      "ticker": "OR.PA",
-     "dernier": 452.45,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.87,
-     "var_semaine_pct": 0.38,
-     "var_mois_pct": 1.95
+     "dernier": 452.5,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.23,
+     "var_semaine_pct": 0.52,
+     "var_mois_pct": 1.43
     },
     {
      "nom": "Legrand",
      "ticker": "LR.PA",
-     "dernier": 139.15,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.58,
-     "var_semaine_pct": 2.32,
-     "var_mois_pct": 11.77
+     "dernier": 138.3,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -0.14,
+     "var_semaine_pct": 2.18,
+     "var_mois_pct": 8.05
     },
     {
      "nom": "LVMH",
      "ticker": "MC.PA",
-     "dernier": 376.8,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.35,
-     "var_semaine_pct": 1.89,
-     "var_mois_pct": -6.02
+     "dernier": 371.35,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -0.26,
+     "var_semaine_pct": 1.05,
+     "var_mois_pct": -6.17
     },
     {
      "nom": "Michelin",
      "ticker": "ML.PA",
-     "dernier": 33.06,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.15,
-     "var_semaine_pct": 2.26,
-     "var_mois_pct": 6.0
+     "dernier": 32.82,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.03,
+     "var_semaine_pct": 0.24,
+     "var_mois_pct": 5.36
     },
     {
      "nom": "Orange",
      "ticker": "ORA.PA",
-     "dernier": 17.16,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.29,
-     "var_semaine_pct": 2.11,
-     "var_mois_pct": 11.18
+     "dernier": 17.305,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.41,
+     "var_semaine_pct": 1.58,
+     "var_mois_pct": 12.85
     },
     {
      "nom": "Pernod Ricard",
      "ticker": "RI.PA",
-     "dernier": 67.18,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.53,
-     "var_semaine_pct": -0.15,
-     "var_mois_pct": -3.67
+     "dernier": 67.28,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.3,
+     "var_semaine_pct": -0.65,
+     "var_mois_pct": -2.38
     },
     {
      "nom": "Publicis",
      "ticker": "PUB.PA",
-     "dernier": 105.6,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.05,
-     "var_semaine_pct": 1.64,
-     "var_mois_pct": 2.87
+     "dernier": 105.85,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.47,
+     "var_semaine_pct": 1.58,
+     "var_mois_pct": 4.44
     },
     {
      "nom": "Renault",
      "ticker": "RNO.PA",
-     "dernier": 28.95,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.56,
-     "var_semaine_pct": 2.37,
-     "var_mois_pct": -1.19
+     "dernier": 29.03,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.24,
+     "var_semaine_pct": 2.47,
+     "var_mois_pct": -0.85
     },
     {
      "nom": "Safran",
      "ticker": "SAF.PA",
-     "dernier": 330.7,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.03,
-     "var_semaine_pct": 2.89,
-     "var_mois_pct": 8.39
+     "dernier": 329.9,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -0.39,
+     "var_semaine_pct": 1.95,
+     "var_mois_pct": 8.45
     },
     {
      "nom": "Saint-Gobain",
      "ticker": "SGO.PA",
-     "dernier": 73.6,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.33,
-     "var_semaine_pct": 2.54,
-     "var_mois_pct": -1.26
+     "dernier": 73.24,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -0.08,
+     "var_semaine_pct": 1.47,
+     "var_mois_pct": -0.14
     },
     {
      "nom": "Sanofi",
      "ticker": "SAN.PA",
-     "dernier": 100.76,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.08,
-     "var_semaine_pct": 3.22,
-     "var_mois_pct": 3.18
+     "dernier": 101.04,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.54,
+     "var_semaine_pct": 1.75,
+     "var_mois_pct": 3.15
     },
     {
      "nom": "Schneider Electric",
      "ticker": "SU.PA",
-     "dernier": 238.35,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.59,
-     "var_semaine_pct": 2.96,
-     "var_mois_pct": 8.24
+     "dernier": 237.3,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -0.5,
+     "var_semaine_pct": 2.44,
+     "var_mois_pct": 5.3
     },
     {
      "nom": "Société Générale",
      "ticker": "GLE.PA",
-     "dernier": 71.23,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 1.09,
-     "var_semaine_pct": 4.23,
-     "var_mois_pct": 10.66
+     "dernier": 71.09,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.2,
+     "var_semaine_pct": 3.12,
+     "var_mois_pct": 10.17
     },
     {
      "nom": "Stellantis",
      "ticker": "STLAP.PA",
-     "dernier": 2.9175,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.45,
-     "var_semaine_pct": 3.0,
-     "var_mois_pct": -18.51
+     "dernier": 2.934,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 1.03,
+     "var_semaine_pct": 2.91,
+     "var_mois_pct": -14.36
     },
     {
      "nom": "STMicroelectronics",
      "ticker": "STMPA.PA",
-     "dernier": 42.36,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.91,
-     "var_semaine_pct": -2.41,
-     "var_mois_pct": 14.02
+     "dernier": 42.245,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.34,
+     "var_semaine_pct": 1.15,
+     "var_mois_pct": 9.93
     },
     {
      "nom": "Teleperformance",
      "ticker": "TEP.PA",
-     "dernier": 64.08,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.88,
-     "var_semaine_pct": 3.42,
-     "var_mois_pct": -6.78
+     "dernier": 64.82,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.34,
+     "var_semaine_pct": 5.12,
+     "var_mois_pct": 1.19
     },
     {
      "nom": "Thales",
      "ticker": "HO.PA",
-     "dernier": 287.8,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.56,
-     "var_semaine_pct": 3.53,
-     "var_mois_pct": 20.32
+     "dernier": 286.8,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -0.03,
+     "var_semaine_pct": 2.32,
+     "var_mois_pct": 20.55
     },
     {
      "nom": "TotalEnergies",
      "ticker": "TTE.PA",
-     "dernier": 80.05,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": 0.49,
-     "var_semaine_pct": 2.69,
-     "var_mois_pct": 1.9
+     "dernier": 80.65,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.2,
+     "var_semaine_pct": 2.31,
+     "var_mois_pct": 1.91
     },
     {
      "nom": "Unibail-Rodamco-Westfield",
      "ticker": "URW.PA",
-     "dernier": 96.14,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.37,
-     "var_semaine_pct": 2.17,
-     "var_mois_pct": 3.18
+     "dernier": 96.66,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.08,
+     "var_semaine_pct": 1.85,
+     "var_mois_pct": 4.36
     },
     {
      "nom": "Veolia",
      "ticker": "VIE.PA",
-     "dernier": 35.9,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.58,
-     "var_semaine_pct": 1.87,
-     "var_mois_pct": 2.63
+     "dernier": 35.77,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": -0.03,
+     "var_semaine_pct": 0.42,
+     "var_mois_pct": 1.91
     },
     {
      "nom": "Vinci",
      "ticker": "DG.PA",
-     "dernier": 116.55,
-     "date_derniere_seance": "2026-12-29",
-     "var_jour_pct": -0.04,
-     "var_semaine_pct": 3.14,
-     "var_mois_pct": 1.0
+     "dernier": 116.225,
+     "date_derniere_seance": "2026-12-30",
+     "var_jour_pct": 0.06,
+     "var_semaine_pct": 1.77,
+     "var_mois_pct": 1.02
     }
    ],
    "tickers_invalides": []
@@ -871,186 +871,186 @@
     {
      "nom": "Chevron",
      "ticker": "CVX",
-     "dernier": 213.21,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 1.66,
-     "var_semaine_pct": 6.3,
-     "var_mois_pct": 1.07
-    },
-    {
-     "nom": "Broadcom",
-     "ticker": "AVGO",
-     "dernier": 404.12,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 1.44,
-     "var_semaine_pct": 3.34,
-     "var_mois_pct": 34.32
-    },
-    {
-     "nom": "UnitedHealth",
-     "ticker": "UNH",
-     "dernier": 355.21,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 1.39,
-     "var_semaine_pct": 2.28,
-     "var_mois_pct": 2.61
-    },
-    {
-     "nom": "Coca-Cola",
-     "ticker": "KO",
-     "dernier": 94.86,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 0.84,
-     "var_semaine_pct": 1.58,
-     "var_mois_pct": -2.8
+     "dernier": 215.13,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": 0.9,
+     "var_semaine_pct": 5.31,
+     "var_mois_pct": 1.26
     },
     {
      "nom": "ExxonMobil",
      "ticker": "XOM",
-     "dernier": 161.4,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 0.77,
-     "var_semaine_pct": 4.59,
-     "var_mois_pct": 2.1
+     "dernier": 162.84,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": 0.89,
+     "var_semaine_pct": 4.45,
+     "var_mois_pct": 1.66
+    },
+    {
+     "nom": "Palantir",
+     "ticker": "PLTR",
+     "dernier": 208.53,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": 0.83,
+     "var_semaine_pct": 0.72,
+     "var_mois_pct": 21.12
+    },
+    {
+     "nom": "AbbVie",
+     "ticker": "ABBV",
+     "dernier": 295.04,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": 0.62,
+     "var_semaine_pct": 2.68,
+     "var_mois_pct": 1.08
+    },
+    {
+     "nom": "Costco",
+     "ticker": "COST",
+     "dernier": 1056.83,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": 0.36,
+     "var_semaine_pct": 2.55,
+     "var_mois_pct": -3.73
     }
    ],
    "top_baisses": [
     {
-     "nom": "Tesla",
-     "ticker": "TSLA",
-     "dernier": 385.83,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -1.95,
-     "var_semaine_pct": -1.91,
-     "var_mois_pct": 1.5
+     "nom": "Netflix",
+     "ticker": "NFLX",
+     "dernier": 63.03,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -2.43,
+     "var_semaine_pct": -0.06,
+     "var_mois_pct": 3.45
     },
     {
      "nom": "Oracle",
      "ticker": "ORCL",
-     "dernier": 117.71,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -1.94,
-     "var_semaine_pct": -2.28,
-     "var_mois_pct": 13.31
-    },
-    {
-     "nom": "Netflix",
-     "ticker": "NFLX",
-     "dernier": 64.6,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -1.51,
-     "var_semaine_pct": 4.99,
-     "var_mois_pct": 8.74
-    },
-    {
-     "nom": "Meta",
-     "ticker": "META",
-     "dernier": 729.11,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -1.06,
-     "var_semaine_pct": 2.34,
-     "var_mois_pct": 19.55
+     "dernier": 115.26,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -2.08,
+     "var_semaine_pct": -4.73,
+     "var_mois_pct": 7.59
     },
     {
      "nom": "Alphabet",
      "ticker": "GOOGL",
-     "dernier": 290.16,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.94,
-     "var_semaine_pct": 2.72,
-     "var_mois_pct": 6.25
+     "dernier": 285.55,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -1.59,
+     "var_semaine_pct": -1.59,
+     "var_mois_pct": 3.85
+    },
+    {
+     "nom": "Broadcom",
+     "ticker": "AVGO",
+     "dernier": 397.98,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -1.52,
+     "var_semaine_pct": -0.45,
+     "var_mois_pct": 27.42
+    },
+    {
+     "nom": "AMD",
+     "ticker": "AMD",
+     "dernier": 476.95,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -1.48,
+     "var_semaine_pct": -5.54,
+     "var_mois_pct": 12.35
     }
    ],
    "poids_lourds": [
     {
      "nom": "Apple",
      "ticker": "AAPL",
-     "dernier": 343.76,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.55,
-     "var_semaine_pct": 1.78,
-     "var_mois_pct": -3.32
+     "dernier": 343.4,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.1,
+     "var_semaine_pct": 0.41,
+     "var_mois_pct": -4.22
     },
     {
      "nom": "Microsoft",
      "ticker": "MSFT",
-     "dernier": 463.73,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.62,
-     "var_semaine_pct": 2.56,
-     "var_mois_pct": -5.35
+     "dernier": 461.84,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.41,
+     "var_semaine_pct": 0.67,
+     "var_mois_pct": -6.29
     },
     {
      "nom": "Nvidia",
      "ticker": "NVDA",
-     "dernier": 141.85,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 0.01,
-     "var_semaine_pct": 0.45,
-     "var_mois_pct": -4.99
+     "dernier": 140.11,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -1.23,
+     "var_semaine_pct": -0.94,
+     "var_mois_pct": -6.9
     },
     {
      "nom": "Amazon",
      "ticker": "AMZN",
-     "dernier": 274.04,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.06,
-     "var_semaine_pct": 3.65,
-     "var_mois_pct": 12.11
+     "dernier": 273.99,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.02,
+     "var_semaine_pct": 1.62,
+     "var_mois_pct": 7.82
     },
     {
      "nom": "Alphabet",
      "ticker": "GOOGL",
-     "dernier": 290.16,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.94,
-     "var_semaine_pct": 2.72,
-     "var_mois_pct": 6.25
+     "dernier": 285.55,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -1.59,
+     "var_semaine_pct": -1.59,
+     "var_mois_pct": 3.85
     },
     {
      "nom": "Meta",
      "ticker": "META",
-     "dernier": 729.11,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -1.06,
-     "var_semaine_pct": 2.34,
-     "var_mois_pct": 19.55
+     "dernier": 722.07,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.97,
+     "var_semaine_pct": -0.06,
+     "var_mois_pct": 14.8
     },
     {
      "nom": "Broadcom",
      "ticker": "AVGO",
-     "dernier": 404.12,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 1.44,
-     "var_semaine_pct": 3.34,
-     "var_mois_pct": 34.32
+     "dernier": 397.98,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -1.52,
+     "var_semaine_pct": -0.45,
+     "var_mois_pct": 27.42
     },
     {
      "nom": "Tesla",
      "ticker": "TSLA",
-     "dernier": 385.83,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -1.95,
-     "var_semaine_pct": -1.91,
-     "var_mois_pct": 1.5
+     "dernier": 384.24,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.41,
+     "var_semaine_pct": -1.86,
+     "var_mois_pct": -3.94
     },
     {
      "nom": "Berkshire Hathaway",
      "ticker": "BRK-B",
-     "dernier": 589.19,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 0.23,
-     "var_semaine_pct": 2.26,
-     "var_mois_pct": 1.7
+     "dernier": 590.88,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": 0.29,
+     "var_semaine_pct": 2.27,
+     "var_mois_pct": 1.74
     },
     {
      "nom": "JPMorgan",
      "ticker": "JPM",
-     "dernier": 311.42,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.03,
-     "var_semaine_pct": 2.36,
-     "var_mois_pct": -1.68
+     "dernier": 311.19,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.07,
+     "var_semaine_pct": 1.72,
+     "var_mois_pct": -3.64
     }
    ],
    "resultats_a_venir": [],
@@ -1058,272 +1058,272 @@
     {
      "nom": "Apple",
      "ticker": "AAPL",
-     "dernier": 343.76,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.55,
-     "var_semaine_pct": 1.78,
-     "var_mois_pct": -3.32
+     "dernier": 343.4,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.1,
+     "var_semaine_pct": 0.41,
+     "var_mois_pct": -4.22
     },
     {
      "nom": "Microsoft",
      "ticker": "MSFT",
-     "dernier": 463.73,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.62,
-     "var_semaine_pct": 2.56,
-     "var_mois_pct": -5.35
+     "dernier": 461.84,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.41,
+     "var_semaine_pct": 0.67,
+     "var_mois_pct": -6.29
     },
     {
      "nom": "Nvidia",
      "ticker": "NVDA",
-     "dernier": 141.85,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 0.01,
-     "var_semaine_pct": 0.45,
-     "var_mois_pct": -4.99
+     "dernier": 140.11,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -1.23,
+     "var_semaine_pct": -0.94,
+     "var_mois_pct": -6.9
     },
     {
      "nom": "Amazon",
      "ticker": "AMZN",
-     "dernier": 274.04,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.06,
-     "var_semaine_pct": 3.65,
-     "var_mois_pct": 12.11
+     "dernier": 273.99,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.02,
+     "var_semaine_pct": 1.62,
+     "var_mois_pct": 7.82
     },
     {
      "nom": "Alphabet",
      "ticker": "GOOGL",
-     "dernier": 290.16,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.94,
-     "var_semaine_pct": 2.72,
-     "var_mois_pct": 6.25
+     "dernier": 285.55,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -1.59,
+     "var_semaine_pct": -1.59,
+     "var_mois_pct": 3.85
     },
     {
      "nom": "Meta",
      "ticker": "META",
-     "dernier": 729.11,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -1.06,
-     "var_semaine_pct": 2.34,
-     "var_mois_pct": 19.55
+     "dernier": 722.07,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.97,
+     "var_semaine_pct": -0.06,
+     "var_mois_pct": 14.8
     },
     {
      "nom": "Broadcom",
      "ticker": "AVGO",
-     "dernier": 404.12,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 1.44,
-     "var_semaine_pct": 3.34,
-     "var_mois_pct": 34.32
+     "dernier": 397.98,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -1.52,
+     "var_semaine_pct": -0.45,
+     "var_mois_pct": 27.42
     },
     {
      "nom": "Tesla",
      "ticker": "TSLA",
-     "dernier": 385.83,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -1.95,
-     "var_semaine_pct": -1.91,
-     "var_mois_pct": 1.5
+     "dernier": 384.24,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.41,
+     "var_semaine_pct": -1.86,
+     "var_mois_pct": -3.94
     },
     {
      "nom": "Berkshire Hathaway",
      "ticker": "BRK-B",
-     "dernier": 589.19,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 0.23,
-     "var_semaine_pct": 2.26,
-     "var_mois_pct": 1.7
+     "dernier": 590.88,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": 0.29,
+     "var_semaine_pct": 2.27,
+     "var_mois_pct": 1.74
     },
     {
      "nom": "JPMorgan",
      "ticker": "JPM",
-     "dernier": 311.42,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.03,
-     "var_semaine_pct": 2.36,
-     "var_mois_pct": -1.68
+     "dernier": 311.19,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.07,
+     "var_semaine_pct": 1.72,
+     "var_mois_pct": -3.64
     },
     {
      "nom": "Eli Lilly",
      "ticker": "LLY",
-     "dernier": 1346.24,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.26,
-     "var_semaine_pct": 2.38,
-     "var_mois_pct": -3.3
+     "dernier": 1350.39,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": 0.31,
+     "var_semaine_pct": 2.73,
+     "var_mois_pct": -3.02
     },
     {
      "nom": "Visa",
      "ticker": "V",
-     "dernier": 447.08,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.07,
-     "var_semaine_pct": 4.41,
-     "var_mois_pct": 5.35
+     "dernier": 446.89,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.04,
+     "var_semaine_pct": 3.28,
+     "var_mois_pct": 4.03
     },
     {
      "nom": "ExxonMobil",
      "ticker": "XOM",
-     "dernier": 161.4,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 0.77,
-     "var_semaine_pct": 4.59,
-     "var_mois_pct": 2.1
+     "dernier": 162.84,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": 0.89,
+     "var_semaine_pct": 4.45,
+     "var_mois_pct": 1.66
     },
     {
      "nom": "UnitedHealth",
      "ticker": "UNH",
-     "dernier": 355.21,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 1.39,
-     "var_semaine_pct": 2.28,
-     "var_mois_pct": 2.61
+     "dernier": 353.85,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.38,
+     "var_semaine_pct": 1.47,
+     "var_mois_pct": 0.69
     },
     {
      "nom": "Mastercard",
      "ticker": "MA",
-     "dernier": 682.01,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.51,
-     "var_semaine_pct": 4.16,
-     "var_mois_pct": 3.34
+     "dernier": 683.18,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": 0.17,
+     "var_semaine_pct": 3.67,
+     "var_mois_pct": 2.43
     },
     {
      "nom": "Costco",
      "ticker": "COST",
-     "dernier": 1053.08,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 0.12,
-     "var_semaine_pct": 1.16,
-     "var_mois_pct": -3.1
+     "dernier": 1056.83,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": 0.36,
+     "var_semaine_pct": 2.55,
+     "var_mois_pct": -3.73
     },
     {
      "nom": "Walmart",
      "ticker": "WMT",
-     "dernier": 124.33,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.3,
-     "var_semaine_pct": 2.09,
-     "var_mois_pct": -5.77
+     "dernier": 124.61,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": 0.23,
+     "var_semaine_pct": 2.42,
+     "var_mois_pct": -6.4
     },
     {
      "nom": "Netflix",
      "ticker": "NFLX",
-     "dernier": 64.6,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -1.51,
-     "var_semaine_pct": 4.99,
-     "var_mois_pct": 8.74
+     "dernier": 63.03,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -2.43,
+     "var_semaine_pct": -0.06,
+     "var_mois_pct": 3.45
     },
     {
      "nom": "Oracle",
      "ticker": "ORCL",
-     "dernier": 117.71,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -1.94,
-     "var_semaine_pct": -2.28,
-     "var_mois_pct": 13.31
+     "dernier": 115.26,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -2.08,
+     "var_semaine_pct": -4.73,
+     "var_mois_pct": 7.59
     },
     {
      "nom": "Johnson & Johnson",
      "ticker": "JNJ",
-     "dernier": 259.13,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 0.53,
-     "var_semaine_pct": 1.98,
-     "var_mois_pct": -5.41
+     "dernier": 259.8,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": 0.26,
+     "var_semaine_pct": 2.11,
+     "var_mois_pct": -5.7
     },
     {
      "nom": "Procter & Gamble",
      "ticker": "PG",
-     "dernier": 175.35,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.65,
-     "var_semaine_pct": 0.61,
-     "var_mois_pct": 1.22
+     "dernier": 175.31,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.02,
+     "var_semaine_pct": 1.3,
+     "var_mois_pct": 1.42
     },
     {
      "nom": "Home Depot",
      "ticker": "HD",
-     "dernier": 331.55,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.26,
-     "var_semaine_pct": -0.2,
-     "var_mois_pct": -8.22
+     "dernier": 330.36,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.36,
+     "var_semaine_pct": 0.85,
+     "var_mois_pct": -8.78
     },
     {
      "nom": "Bank of America",
      "ticker": "BAC",
-     "dernier": 47.23,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.46,
-     "var_semaine_pct": 1.44,
-     "var_mois_pct": -2.7
+     "dernier": 47.19,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.08,
+     "var_semaine_pct": 0.62,
+     "var_mois_pct": -3.83
     },
     {
      "nom": "AbbVie",
      "ticker": "ABBV",
-     "dernier": 293.21,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 0.2,
-     "var_semaine_pct": 2.82,
-     "var_mois_pct": -0.43
+     "dernier": 295.04,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": 0.62,
+     "var_semaine_pct": 2.68,
+     "var_mois_pct": 1.08
     },
     {
      "nom": "Palantir",
      "ticker": "PLTR",
-     "dernier": 206.82,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.64,
-     "var_semaine_pct": 1.25,
-     "var_mois_pct": 26.43
+     "dernier": 208.53,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": 0.83,
+     "var_semaine_pct": 0.72,
+     "var_mois_pct": 21.12
     },
     {
      "nom": "AMD",
      "ticker": "AMD",
-     "dernier": 484.13,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 0.63,
-     "var_semaine_pct": -5.6,
-     "var_mois_pct": 19.24
+     "dernier": 476.95,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -1.48,
+     "var_semaine_pct": -5.54,
+     "var_mois_pct": 12.35
     },
     {
      "nom": "Salesforce",
      "ticker": "CRM",
-     "dernier": 156.03,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.41,
-     "var_semaine_pct": -1.03,
-     "var_mois_pct": -20.88
+     "dernier": 156.29,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": 0.17,
+     "var_semaine_pct": 0.61,
+     "var_mois_pct": -21.15
     },
     {
      "nom": "Coca-Cola",
      "ticker": "KO",
-     "dernier": 94.86,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 0.84,
-     "var_semaine_pct": 1.58,
-     "var_mois_pct": -2.8
+     "dernier": 94.7,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -0.17,
+     "var_semaine_pct": 2.07,
+     "var_mois_pct": -2.77
     },
     {
      "nom": "Chevron",
      "ticker": "CVX",
-     "dernier": 213.21,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": 1.66,
-     "var_semaine_pct": 6.3,
-     "var_mois_pct": 1.07
+     "dernier": 215.13,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": 0.9,
+     "var_semaine_pct": 5.31,
+     "var_mois_pct": 1.26
     },
     {
      "nom": "GE Aerospace",
      "ticker": "GE",
-     "dernier": 359.23,
-     "date_derniere_seance": "2026-12-28",
-     "var_jour_pct": -0.25,
-     "var_semaine_pct": 5.83,
-     "var_mois_pct": 13.33
+     "dernier": 354.47,
+     "date_derniere_seance": "2026-12-29",
+     "var_jour_pct": -1.33,
+     "var_semaine_pct": 1.5,
+     "var_mois_pct": 9.42
     }
    ],
    "tickers_invalides": []
@@ -1332,80 +1332,76 @@
  "matieres_premieres": {
   "énergie": {
    "Brent": {
-    "dernier": 88.58,
-    "date_derniere_seance": "2026-12-29",
+    "dernier": 86.07,
+    "date_derniere_seance": "2026-12-30",
     "seance_du_jour": true,
-    "var_jour_pct": 0.67,
-    "var_semaine_pct": 0.16,
-    "var_mois_pct": -4.91,
+    "var_jour_pct": -1.27,
+    "var_semaine_pct": -6.04,
+    "var_mois_pct": -7.76,
     "haut_52s": 126.1,
     "bas_52s": 59.45,
     "seances_recentes": {
-     "2026-12-24": [
-      88.7420153136863,
-      87.33651548710557
-     ],
      "2026-12-28": [
-      89.74734053680824,
-      87.2584300948975
+      89.69656474047196,
+      87.20906243398832
      ],
      "2026-12-29": [
-      89.12999725341797,
-      87.94000244140625
+      89.0722499107523,
+      86.79935722243853
+     ],
+     "2026-12-30": [
+      87.13999938964844,
+      85.79000091552734
      ]
     },
     "ranges": {
      "day": [
-      85.8722,
-      91.2878
+      83.339,
+      88.801
      ],
      "week": [
-      82.5252,
-      94.6348
+      79.9633,
+      92.1767
      ],
-     "atr14": 2.7078
+     "atr14": 2.731
     },
-    "dernier_eur": 82.9286
+    "dernier_eur": 81.0435
    },
    "WTI": {
-    "dernier": 80.66,
-    "date_derniere_seance": "2026-12-29",
+    "dernier": 78.0,
+    "date_derniere_seance": "2026-12-30",
     "seance_du_jour": true,
-    "var_jour_pct": 0.96,
-    "var_semaine_pct": -1.56,
-    "var_mois_pct": -2.91,
+    "var_jour_pct": -1.18,
+    "var_semaine_pct": -7.52,
+    "var_mois_pct": -5.34,
     "haut_52s": 119.48,
     "bas_52s": 55.76,
     "seances_recentes": {
-     "2026-12-24": [
-      81.42985999487951,
-      80.23985960394107
-     ],
      "2026-12-28": [
-      82.1798587025705,
-      79.3498617478316
+      82.17978442353811,
+      79.34979002671837
      ],
      "2026-12-29": [
-      81.02999877929688,
-      79.91000366210938
+      81.17978705047454,
+      78.65979702727917
+     ],
+     "2026-12-30": [
+      78.8499984741211,
+      77.76000213623047
      ]
     },
-    "dernier_eur": 75.5139
+    "dernier_eur": 73.4448
    },
    "gaz européen TTF": {
-    "dernier": 66.748,
-    "date_derniere_seance": "2026-12-28",
+    "dernier": 64.014,
+    "date_derniere_seance": "2026-12-29",
     "seance_du_jour": false,
-    "var_jour_pct": 4.56,
-    "var_semaine_pct": -6.9,
-    "var_mois_pct": -23.54,
+    "var_jour_pct": -4.1,
+    "var_semaine_pct": -6.44,
+    "var_mois_pct": -23.06,
     "haut_52s": 103.944,
     "bas_52s": 27.15,
     "seances_recentes": {
-     "2026-12-23": [
-      69.83999633789062,
-      66.50599670410156
-     ],
      "2026-12-24": [
       63.84000015258789,
       63.84000015258789
@@ -1413,200 +1409,200 @@
      "2026-12-28": [
       66.74800109863281,
       66.74800109863281
+     ],
+     "2026-12-29": [
+      67.0,
+      63.93000030517578
      ]
     },
-    "dernier_eur": 66.748
+    "dernier_eur": 64.014
    },
    "gaz américain": {
-    "dernier": 2.759,
-    "date_derniere_seance": "2026-12-29",
+    "dernier": 2.73,
+    "date_derniere_seance": "2026-12-30",
     "seance_du_jour": true,
-    "var_jour_pct": -0.43,
-    "var_semaine_pct": -15.0,
-    "var_mois_pct": -14.81,
+    "var_jour_pct": -1.3,
+    "var_semaine_pct": -15.06,
+    "var_mois_pct": -10.14,
     "haut_52s": 7.827,
     "bas_52s": 2.483,
     "seances_recentes": {
-     "2026-12-24": [
-      3.298851829493609,
-      3.140217499815532
-     ],
      "2026-12-28": [
-      3.0390997430583964,
-      2.694000526710356
+      2.942032629781824,
+      2.6079556856712856
      ],
      "2026-12-29": [
-      2.7720000743865967,
-      2.7090001106262207
+      2.830673577040538,
+      2.5989751307155897
+     ],
+     "2026-12-30": [
+      2.808000087738037,
+      2.690000057220459
      ]
     },
-    "dernier_eur": 2.583
+    "dernier_eur": 2.5706
    },
    "fioul / diesel": {
-    "dernier": 3.1948,
-    "date_derniere_seance": "2026-12-29",
+    "dernier": 3.0661,
+    "date_derniere_seance": "2026-12-30",
     "seance_du_jour": true,
-    "var_jour_pct": 0.8,
-    "var_semaine_pct": -4.44,
-    "var_mois_pct": -14.48,
+    "var_jour_pct": -0.96,
+    "var_semaine_pct": -10.88,
+    "var_mois_pct": -16.37,
     "haut_52s": 5.4275,
     "bas_52s": 2.0469,
     "seances_recentes": {
-     "2026-12-24": [
-      3.3295047902878068,
-      3.1744290930773675
-     ],
      "2026-12-28": [
-      3.2466369121799743,
-      3.1395318401522543
+      3.246237243763886,
+      3.1391453566150576
      ],
      "2026-12-29": [
-      3.2158000469207764,
-      3.1673998832702637
+      3.211042689717189,
+      3.084342678738338
+     ],
+     "2026-12-30": [
+      3.0927999019622803,
+      3.0571999549865723
      ]
     },
-    "dernier_eur": 2.991
+    "dernier_eur": 2.887
    }
   },
   "refuges": {
    "or": {
-    "dernier": 3636.3,
-    "date_derniere_seance": "2026-12-29",
+    "dernier": 3567.1001,
+    "date_derniere_seance": "2026-12-30",
     "seance_du_jour": true,
-    "var_jour_pct": 0.92,
-    "var_semaine_pct": 0.01,
-    "var_mois_pct": -0.09,
+    "var_jour_pct": 0.08,
+    "var_semaine_pct": -1.11,
+    "var_mois_pct": -2.69,
     "haut_52s": 5586.2002,
     "bas_52s": 3425.2,
     "seances_recentes": {
-     "2026-12-24": [
-      3677.6156225122586,
-      3621.4151899526632
-     ],
      "2026-12-28": [
-      3659.915352479023,
-      3594.1152700200237
+      3659.913288681218,
+      3594.113243326374
      ],
      "2026-12-29": [
-      3637.699951171875,
-      3605.5
+      3637.7132563114837,
+      3550.212936274171
+     ],
+     "2026-12-30": [
+      3582.89990234375,
+      3541.300048828125
      ]
     },
     "ranges": {
      "day": [
-      3548.1865,
-      3724.4136
+      3482.3212,
+      3651.879
      ],
      "week": [
-      3439.2722,
-      3833.3279
+      3377.5288,
+      3756.6714
      ],
-     "atr14": 88.1136
+     "atr14": 84.7789
     },
-    "dernier_eur": 3404.3042
+    "dernier_eur": 3358.7815
    },
    "argent": {
-    "dernier": 43.105,
-    "date_derniere_seance": "2026-12-29",
+    "dernier": 41.485,
+    "date_derniere_seance": "2026-12-30",
     "seance_du_jour": true,
-    "var_jour_pct": 2.89,
-    "var_semaine_pct": 1.98,
-    "var_mois_pct": -0.96,
+    "var_jour_pct": 0.03,
+    "var_semaine_pct": 0.41,
+    "var_mois_pct": -4.13,
     "haut_52s": 121.3,
     "bas_52s": 40.052,
     "seances_recentes": {
-     "2026-12-24": [
-      42.78308359414789,
-      42.6318516485077
-     ],
      "2026-12-28": [
-      41.95635767555463,
-      41.89384883031558
+      41.958120033271804,
+      41.89560856237714
      ],
      "2026-12-29": [
-      43.119998931884766,
-      42.060001373291016
+      42.09423142461439,
+      41.472143635473
+     ],
+     "2026-12-30": [
+      41.880001068115234,
+      41.064998626708984
      ]
     },
-    "dernier_eur": 40.3549
+    "dernier_eur": 39.0623
    }
   },
   "industrie": {
    "cuivre": {
-    "dernier": 5.516,
-    "date_derniere_seance": "2026-12-29",
+    "dernier": 5.499,
+    "date_derniere_seance": "2026-12-30",
     "seance_du_jour": true,
-    "var_jour_pct": 1.15,
-    "var_semaine_pct": 0.75,
-    "var_mois_pct": -1.09,
+    "var_jour_pct": 1.17,
+    "var_semaine_pct": 0.97,
+    "var_mois_pct": -0.39,
     "haut_52s": 6.83,
-    "bas_52s": 5.2473,
+    "bas_52s": 5.2465,
     "seances_recentes": {
-     "2026-12-24": [
-      5.52021308200424,
-      5.514147982143846
-     ],
      "2026-12-28": [
-      5.48230656938237,
-      5.45147592626305
+      5.481489237050102,
+      5.450663190332156
      ],
      "2026-12-29": [
-      5.519000053405762,
-      5.434000015258789
+      5.435502460259252,
+      5.435502460259252
+     ],
+     "2026-12-30": [
+      5.499000072479248,
+      5.411499977111816
      ]
     },
     "ranges": {
      "day": [
-      5.4251,
-      5.6069
+      5.4143,
+      5.5837
      ],
      "week": [
-      5.3128,
-      5.7192
+      5.3096,
+      5.6884
      ],
-     "atr14": 0.0909
+     "atr14": 0.0847
     },
-    "dernier_eur": 5.1641
+    "dernier_eur": 5.1779
    },
    "aluminium": {
-    "dernier": 2655.75,
-    "date_derniere_seance": "2026-12-28",
-    "seance_du_jour": false,
-    "var_jour_pct": -2.92,
-    "var_semaine_pct": -9.33,
-    "var_mois_pct": -5.92,
+    "dernier": 2575.5,
+    "date_derniere_seance": "2026-12-30",
+    "seance_du_jour": true,
+    "var_jour_pct": -0.26,
+    "var_semaine_pct": -6.65,
+    "var_mois_pct": -5.79,
     "haut_52s": 4195.0,
-    "bas_52s": 2655.75,
+    "bas_52s": 2568.458,
     "seances_recentes": {
-     "2026-12-23": [
-      2756.25,
-      2756.25
-     ],
-     "2026-12-24": [
-      2735.5,
-      2735.5
-     ],
      "2026-12-28": [
-      2655.75,
-      2655.75
+      2568.4580293892905,
+      2568.4580293892905
+     ],
+     "2026-12-29": [
+      2582.239645474689,
+      2582.239645474689
+     ],
+     "2026-12-30": [
+      2578.25,
+      2570.25
      ]
     },
-    "dernier_eur": 2486.3133
+    "dernier_eur": 2425.0908
    },
    "minerai de fer": {
-    "dernier": 88.7,
-    "date_derniere_seance": "2026-12-28",
+    "dernier": 88.5,
+    "date_derniere_seance": "2026-12-29",
     "seance_du_jour": false,
-    "var_jour_pct": -0.12,
-    "var_semaine_pct": -0.9,
-    "var_mois_pct": -2.14,
+    "var_jour_pct": -0.23,
+    "var_semaine_pct": -0.74,
+    "var_mois_pct": -2.41,
     "haut_52s": 111.42,
-    "bas_52s": 88.7,
+    "bas_52s": 88.5,
     "seances_recentes": {
-     "2026-12-23": [
-      88.88999938964844,
-      88.88999938964844
-     ],
      "2026-12-24": [
       88.80999755859375,
       88.80999755859375
@@ -1614,112 +1610,112 @@
      "2026-12-28": [
       88.69999694824219,
       88.69999694824219
+     ],
+     "2026-12-29": [
+      88.5,
+      88.5
      ]
     },
-    "dernier_eur": 83.0409
+    "dernier_eur": 83.3316
    }
   },
   "alimentaire": {
    "blé": {
-    "dernier": 543.25,
-    "date_derniere_seance": "2026-12-29",
+    "dernier": 549.75,
+    "date_derniere_seance": "2026-12-30",
     "seance_du_jour": true,
-    "var_jour_pct": 0.98,
-    "var_semaine_pct": -2.56,
-    "var_mois_pct": -4.1,
+    "var_jour_pct": 0.27,
+    "var_semaine_pct": 0.41,
+    "var_mois_pct": -1.92,
     "haut_52s": 775.75,
     "bas_52s": 501.5,
     "seances_recentes": {
-     "2026-12-24": [
-      555.749099752954,
-      549.2491102821591
-     ],
      "2026-12-28": [
-      549.9991090672509,
-      536.7491305306307
+      549.9977940061196,
+      536.7478471505176
      ],
      "2026-12-29": [
-      543.25,
-      537.5
+      552.9977819734257,
+      537.4978441423442
+     ],
+     "2026-12-30": [
+      550.75,
+      546.75
      ]
     },
     "ranges": {
      "day": [
-      531.3572,
-      555.1428
+      537.9286,
+      561.5714
      ],
      "week": [
-      516.6568,
-      569.8432
+      523.3166,
+      576.1834
      ],
-     "atr14": 11.8928
+     "atr14": 11.8214
     },
-    "eur_par_tonne": 186.88
+    "eur_par_tonne": 190.2
    },
    "maïs": {
-    "dernier": 441.0,
-    "date_derniere_seance": "2026-12-29",
+    "dernier": 445.25,
+    "date_derniere_seance": "2026-12-30",
     "seance_du_jour": true,
-    "var_jour_pct": 0.8,
-    "var_semaine_pct": -1.73,
-    "var_mois_pct": -1.29,
+    "var_jour_pct": -0.11,
+    "var_semaine_pct": 0.56,
+    "var_mois_pct": 1.08,
     "haut_52s": 544.5,
     "bas_52s": 398.5,
     "seances_recentes": {
-     "2026-12-24": [
-      448.75,
-      445.5
-     ],
      "2026-12-28": [
-      445.75,
-      436.75
+      445.74923914784557,
+      436.74925450997546
      ],
      "2026-12-29": [
-      441.75,
-      437.25
+      446.9992370142164,
+      437.2492536565238
+     ],
+     "2026-12-30": [
+      445.75,
+      444.0
      ]
     },
-    "eur_par_tonne": 162.54
+    "eur_par_tonne": 165.05
    },
    "soja": {
-    "dernier": 1256.75,
-    "date_derniere_seance": "2026-12-29",
+    "dernier": 1258.25,
+    "date_derniere_seance": "2026-12-30",
     "seance_du_jour": true,
-    "var_jour_pct": 0.24,
-    "var_semaine_pct": -2.74,
-    "var_mois_pct": -0.51,
+    "var_jour_pct": -0.24,
+    "var_semaine_pct": -0.38,
+    "var_mois_pct": 0.14,
     "haut_52s": 1332.25,
     "bas_52s": 1022.0,
     "seances_recentes": {
-     "2026-12-24": [
-      1286.6748471153944,
-      1274.9528626582469
-     ],
      "2026-12-28": [
-      1275.9504783567274,
-      1246.7702191761691
+      1274.454691401166,
+      1245.308640014548
      ],
      "2026-12-29": [
-      1258.75,
-      1253.75
+      1269.2233488445934,
+      1253.0310980742502
+     ],
+     "2026-12-30": [
+      1264.0,
+      1256.75
      ]
     },
-    "eur_par_tonne": 432.32
+    "eur_par_tonne": 435.33
    },
    "riz": {
-    "dernier": 19.405,
-    "date_derniere_seance": "2026-12-28",
+    "dernier": 19.615,
+    "date_derniere_seance": "2026-12-29",
     "seance_du_jour": false,
-    "var_jour_pct": -0.89,
-    "var_semaine_pct": 0.21,
-    "var_mois_pct": 3.47,
-    "haut_52s": 19.6,
+    "var_jour_pct": 1.08,
+    "var_semaine_pct": 2.06,
+    "var_mois_pct": 4.28,
+    "haut_52s": 19.655,
     "bas_52s": 9.33,
     "seances_recentes": {
-     "2026-12-23": [
-      19.43000030517578,
-      19.174999237060547
-     ],
      "2026-12-24": [
       19.59000015258789,
       19.225000381469727
@@ -1727,49 +1723,49 @@
      "2026-12-28": [
       19.600000381469727,
       19.280000686645508
+     ],
+     "2026-12-29": [
+      19.655000686645508,
+      19.274999618530273
      ]
     },
-    "dernier_eur": 18.167
+    "dernier_eur": 18.4695
    },
    "sucre": {
-    "dernier": 17.06,
-    "date_derniere_seance": "2026-12-29",
+    "dernier": 17.18,
+    "date_derniere_seance": "2026-12-30",
     "seance_du_jour": true,
-    "var_jour_pct": -0.18,
-    "var_semaine_pct": -2.85,
-    "var_mois_pct": -9.11,
+    "var_jour_pct": 0.06,
+    "var_semaine_pct": -1.38,
+    "var_mois_pct": -8.03,
     "haut_52s": 21.29,
     "bas_52s": 13.22,
     "seances_recentes": {
-     "2026-12-24": [
-      17.740081138070323,
-      17.470079441912368
-     ],
      "2026-12-28": [
-      17.52008081565868,
-      16.970077148593504
+      17.52004259934197,
+      16.9700401319924
      ],
      "2026-12-29": [
-      17.149999618530273,
-      17.139999389648438
+      17.580042209603537,
+      17.06004050106136
+     ],
+     "2026-12-30": [
+      17.260000228881836,
+      17.170000076293945
      ]
     },
-    "dernier_eur": 15.9716
+    "dernier_eur": 16.1767
    },
    "café": {
-    "dernier": 287.8,
-    "date_derniere_seance": "2026-12-28",
+    "dernier": 282.85,
+    "date_derniere_seance": "2026-12-29",
     "seance_du_jour": false,
-    "var_jour_pct": -1.83,
-    "var_semaine_pct": -2.21,
-    "var_mois_pct": 4.41,
+    "var_jour_pct": -1.72,
+    "var_semaine_pct": -1.22,
+    "var_mois_pct": 0.71,
     "haut_52s": 383.85,
     "bas_52s": 242.7,
     "seances_recentes": {
-     "2026-12-23": [
-      296.0,
-      282.5
-     ],
      "2026-12-24": [
       297.5,
       291.25
@@ -1777,43 +1773,43 @@
      "2026-12-28": [
       292.0,
       285.54998779296875
+     ],
+     "2026-12-29": [
+      290.29998779296875,
+      281.6000061035156
      ]
     },
-    "dernier_eur": 269.4384
+    "dernier_eur": 266.3316
    },
    "cacao": {
-    "dernier": 5723.0,
-    "date_derniere_seance": "2026-12-28",
+    "dernier": 5560.0,
+    "date_derniere_seance": "2026-12-29",
     "seance_du_jour": false,
     "var_jour_pct": null,
     "var_semaine_pct": null,
     "var_mois_pct": null,
-    "haut_52s": 5800.0,
-    "bas_52s": 5645.0,
+    "haut_52s": 5659.0,
+    "bas_52s": 5464.0,
     "seances_recentes": {
-     "2026-12-28": [
-      5800.0,
-      5645.0
+     "2026-12-29": [
+      5659.0,
+      5464.0
      ]
     },
-    "dernier_eur": 5357.8729
+    "dernier_eur": 5235.296
    }
   },
   "fret_devises": {
    "fret maritime vrac (Baltic Dry)": {
-    "dernier": 14.41,
-    "date_derniere_seance": "2026-12-28",
+    "dernier": 15.4,
+    "date_derniere_seance": "2026-12-29",
     "seance_du_jour": false,
-    "var_jour_pct": -3.03,
-    "var_semaine_pct": -0.96,
-    "var_mois_pct": 15.1,
+    "var_jour_pct": 6.87,
+    "var_semaine_pct": 2.6,
+    "var_mois_pct": 19.94,
     "haut_52s": 16.71,
     "bas_52s": 8.45,
     "seances_recentes": {
-     "2026-12-23": [
-      15.0,
-      14.430000305175781
-     ],
      "2026-12-24": [
       14.899999618530273,
       14.789999961853027
@@ -1821,95 +1817,95 @@
      "2026-12-28": [
       15.25,
       14.40999984741211
+     ],
+     "2026-12-29": [
+      15.640000343322754,
+      14.380000114440918
      ]
     }
    },
    "dollar index": {
-    "dernier": 106.371,
-    "date_derniere_seance": "2026-12-29",
+    "dernier": 106.868,
+    "date_derniere_seance": "2026-12-30",
     "seance_du_jour": true,
-    "var_jour_pct": -0.03,
-    "var_semaine_pct": 0.2,
-    "var_mois_pct": 2.27,
-    "haut_52s": 106.65,
+    "var_jour_pct": 0.05,
+    "var_semaine_pct": 0.71,
+    "var_mois_pct": 2.37,
+    "haut_52s": 106.926,
     "bas_52s": 95.55,
     "seances_recentes": {
-     "2026-12-24": [
-      106.36000061035156,
-      105.97000122070312
-     ],
      "2026-12-28": [
       106.4800033569336,
       106.05999755859375
      ],
      "2026-12-29": [
-      106.49700164794922,
-      106.33599853515625
+      106.83000183105469,
+      106.2699966430664
+     ],
+     "2026-12-30": [
+      106.9260025024414,
+      106.6969985961914
      ]
     }
    },
    "euro / dollar": {
-    "dernier": 1.0681,
-    "date_derniere_seance": "2026-12-29",
+    "dernier": 1.062,
+    "date_derniere_seance": "2026-12-30",
     "seance_du_jour": true,
-    "var_jour_pct": -0.16,
-    "var_semaine_pct": 0.01,
-    "var_mois_pct": -2.65,
+    "var_jour_pct": -0.52,
+    "var_semaine_pct": -0.81,
+    "var_mois_pct": -2.86,
     "haut_52s": 1.2024,
-    "bas_52s": 1.0664,
+    "bas_52s": 1.061,
     "seances_recentes": {
-     "2026-12-24": [
-      1.071926236152649,
-      1.0673155784606934
-     ],
      "2026-12-28": [
       1.0711110830307007,
       1.066803216934204
      ],
      "2026-12-29": [
-      1.068261981010437,
-      1.066439151763916
+      1.0690613985061646,
+      1.063671350479126
+     ],
+     "2026-12-30": [
+      1.0636035203933716,
+      1.0610079765319824
      ]
     }
    },
    "dollar / yuan": {
-    "dernier": 6.6713,
-    "date_derniere_seance": "2026-12-29",
+    "dernier": 6.6617,
+    "date_derniere_seance": "2026-12-30",
     "seance_du_jour": true,
-    "var_jour_pct": -0.51,
-    "var_semaine_pct": -0.51,
-    "var_mois_pct": 0.11,
-    "haut_52s": 6.9835,
+    "var_jour_pct": -0.65,
+    "var_semaine_pct": -0.65,
+    "var_mois_pct": -0.03,
+    "haut_52s": 6.9775,
     "bas_52s": 6.648,
     "seances_recentes": {
-     "2026-12-24": [
-      6.7052001953125,
-      6.7052001953125
-     ],
      "2026-12-28": [
       6.7052001953125,
       6.7052001953125
      ],
      "2026-12-29": [
-      6.68149995803833,
-      6.660399913787842
+      6.7052001953125,
+      6.7052001953125
+     ],
+     "2026-12-30": [
+      6.671800136566162,
+      6.652400016784668
      ]
     }
    },
    "taux US 10 ans": {
-    "dernier": 5.036,
-    "date_derniere_seance": "2026-12-28",
+    "dernier": 5.064,
+    "date_derniere_seance": "2026-12-29",
     "seance_du_jour": false,
-    "var_jour_pct": 0.16,
-    "var_semaine_pct": 1.14,
-    "var_mois_pct": 3.88,
+    "var_jour_pct": 0.56,
+    "var_semaine_pct": 1.08,
+    "var_mois_pct": 2.59,
     "haut_52s": 5.364,
     "bas_52s": 3.956,
     "seances_recentes": {
-     "2026-12-23": [
-      5.041999816894531,
-      5.011000156402588
-     ],
      "2026-12-24": [
       5.035999774932861,
       5.01800012588501
@@ -1917,6 +1913,10 @@
      "2026-12-28": [
       5.050000190734863,
       5.008999824523926
+     ],
+     "2026-12-29": [
+      5.076000213623047,
+      5.053999900817871
      ]
     }
    }
@@ -1929,587 +1929,587 @@
     "nom": "cybersécurité",
     "famille": "thème",
     "relatif_pct": {
-     "1s": 0.68,
-     "1m": 22.23,
-     "3m": 20.52
+     "1s": 1.64,
+     "1m": 22.18,
+     "3m": 21.93
     },
-    "score": 14.48,
-    "volume_relatif": 1.01
+    "score": 15.25,
+    "volume_relatif": 0.93
    },
    {
     "ticker": "DFEN.DE",
     "nom": "défense européenne",
     "famille": "thème",
     "relatif_pct": {
-     "1s": 5.88,
-     "1m": 17.63,
-     "3m": 12.23
+     "1s": 5.21,
+     "1m": 21.04,
+     "3m": 12.38
     },
-    "score": 11.91,
-    "volume_relatif": 0.86
-   },
-   {
-    "ticker": "ITA",
-    "nom": "défense US",
-    "famille": "thème",
-    "relatif_pct": {
-     "1s": 1.49,
-     "1m": 6.53,
-     "3m": 11.71
-    },
-    "score": 6.58,
-    "volume_relatif": 0.58
-   },
-   {
-    "ticker": "XLC",
-    "nom": "communication US",
-    "famille": "secteur",
-    "relatif_pct": {
-     "1s": 1.03,
-     "1m": 7.74,
-     "3m": 8.68
-    },
-    "score": 5.82,
-    "volume_relatif": 0.79
-   },
-   {
-    "ticker": "EXV4.DE",
-    "nom": "santé européenne",
-    "famille": "secteur",
-    "relatif_pct": {
-     "1s": -0.29,
-     "1m": -2.3,
-     "3m": 17.36
-    },
-    "score": 4.92,
-    "volume_relatif": 0.47
+    "score": 12.88,
+    "volume_relatif": 0.83
    },
    {
     "ticker": "BOAT",
     "nom": "transport maritime",
     "famille": "thème",
     "relatif_pct": {
-     "1s": 3.78,
-     "1m": 5.37,
-     "3m": 4.53
+     "1s": 7.63,
+     "1m": 10.04,
+     "3m": 8.96
     },
-    "score": 4.56,
-    "volume_relatif": 0.54
+    "score": 8.88,
+    "volume_relatif": 0.44
    },
    {
-    "ticker": "SKYY",
-    "nom": "cloud et data centers",
+    "ticker": "EXV4.DE",
+    "nom": "santé européenne",
+    "famille": "secteur",
+    "relatif_pct": {
+     "1s": 0.85,
+     "1m": -0.62,
+     "3m": 16.66
+    },
+    "score": 5.63,
+    "volume_relatif": 0.59
+   },
+   {
+    "ticker": "ITA",
+    "nom": "défense US",
     "famille": "thème",
     "relatif_pct": {
-     "1s": -0.5,
-     "1m": 10.57,
-     "3m": 3.09
+     "1s": -0.11,
+     "1m": 5.34,
+     "3m": 11.18
     },
-    "score": 4.39,
-    "volume_relatif": 0.96
+    "score": 5.47,
+    "volume_relatif": 0.52
+   },
+   {
+    "ticker": "XLC",
+    "nom": "communication US",
+    "famille": "secteur",
+    "relatif_pct": {
+     "1s": 0.08,
+     "1m": 6.63,
+     "3m": 7.7
+    },
+    "score": 4.8,
+    "volume_relatif": 0.64
    },
    {
     "ticker": "XLRE",
     "nom": "immobilier US",
     "famille": "secteur",
     "relatif_pct": {
-     "1s": 0.38,
-     "1m": -0.28,
-     "3m": 12.71
+     "1s": 1.51,
+     "1m": 0.34,
+     "3m": 12.16
     },
-    "score": 4.27,
-    "volume_relatif": 0.61
+    "score": 4.67,
+    "volume_relatif": 0.57
    },
    {
-    "ticker": "EXH1.DE",
-    "nom": "pétrole et gaz européens",
-    "famille": "secteur",
+    "ticker": "SKYY",
+    "nom": "cloud et data centers",
+    "famille": "thème",
     "relatif_pct": {
-     "1s": 6.78,
-     "1m": 3.08,
-     "3m": 2.0
+     "1s": 0.01,
+     "1m": 9.67,
+     "3m": 3.45
     },
-    "score": 3.95,
-    "volume_relatif": 0.66
+    "score": 4.38,
+    "volume_relatif": 0.86
    },
    {
     "ticker": "XLU",
     "nom": "services publics US",
     "famille": "secteur",
     "relatif_pct": {
-     "1s": -0.08,
-     "1m": -3.24,
-     "3m": 14.6
+     "1s": 1.15,
+     "1m": -1.63,
+     "3m": 13.39
     },
-    "score": 3.76,
-    "volume_relatif": 0.43
+    "score": 4.3,
+    "volume_relatif": 0.41
    },
    {
-    "ticker": "IHI",
-    "nom": "medtech",
-    "famille": "thème",
+    "ticker": "EXH1.DE",
+    "nom": "pétrole et gaz européens",
+    "famille": "secteur",
     "relatif_pct": {
-     "1s": 0.74,
-     "1m": -4.07,
-     "3m": 13.86
+     "1s": 5.19,
+     "1m": 6.33,
+     "3m": 1.19
     },
-    "score": 3.51,
-    "volume_relatif": 0.81
+    "score": 4.24,
+    "volume_relatif": 0.4
    },
    {
     "ticker": "EXH9.DE",
     "nom": "services publics européens",
     "famille": "secteur",
     "relatif_pct": {
-     "1s": -0.38,
-     "1m": -0.38,
-     "3m": 11.12
+     "1s": -0.19,
+     "1m": 1.39,
+     "3m": 10.61
     },
-    "score": 3.45,
-    "volume_relatif": 0.37
+    "score": 3.94,
+    "volume_relatif": 0.39
    },
    {
-    "ticker": "EXH4.DE",
-    "nom": "industrie européenne",
-    "famille": "secteur",
-    "relatif_pct": {
-     "1s": 3.82,
-     "1m": 4.11,
-     "3m": 1.4
-    },
-    "score": 3.11,
-    "volume_relatif": 1.45
-   },
-   {
-    "ticker": "XLY",
-    "nom": "consommation cyclique US",
-    "famille": "secteur",
-    "relatif_pct": {
-     "1s": -0.9,
-     "1m": -2.42,
-     "3m": 12.17
-    },
-    "score": 2.95,
-    "volume_relatif": 0.57
-   },
-   {
-    "ticker": "PHO",
-    "nom": "eau",
+    "ticker": "IHI",
+    "nom": "medtech",
     "famille": "thème",
     "relatif_pct": {
-     "1s": -0.84,
-     "1m": -5.24,
-     "3m": 13.86
+     "1s": 0.37,
+     "1m": -2.9,
+     "3m": 13.66
     },
-    "score": 2.59,
-    "volume_relatif": 0.83
-   },
-   {
-    "ticker": "EXV5.DE",
-    "nom": "automobile européenne",
-    "famille": "secteur",
-    "relatif_pct": {
-     "1s": 3.31,
-     "1m": 3.17,
-     "3m": 0.81
-    },
-    "score": 2.43,
-    "volume_relatif": 0.37
-   },
-   {
-    "ticker": "PAVE",
-    "nom": "infrastructures US",
-    "famille": "thème",
-    "relatif_pct": {
-     "1s": 0.82,
-     "1m": 0.92,
-     "3m": 4.31
-    },
-    "score": 2.02,
-    "volume_relatif": 1.06
-   },
-   {
-    "ticker": "XLI",
-    "nom": "industrie US",
-    "famille": "secteur",
-    "relatif_pct": {
-     "1s": 0.61,
-     "1m": 0.83,
-     "3m": 3.97
-    },
-    "score": 1.8,
-    "volume_relatif": 0.61
-   },
-   {
-    "ticker": "XLV",
-    "nom": "santé US",
-    "famille": "secteur",
-    "relatif_pct": {
-     "1s": 0.25,
-     "1m": -4.56,
-     "3m": 9.34
-    },
-    "score": 1.68,
-    "volume_relatif": 0.61
+    "score": 3.71,
+    "volume_relatif": 0.78
    },
    {
     "ticker": "XLE",
     "nom": "énergie US",
     "famille": "secteur",
     "relatif_pct": {
-     "1s": 2.14,
-     "1m": -0.99,
-     "3m": 3.77
+     "1s": 3.63,
+     "1m": 1.02,
+     "3m": 6.17
     },
-    "score": 1.64,
-    "volume_relatif": 0.7
+    "score": 3.61,
+    "volume_relatif": 0.69
    },
    {
-    "ticker": "UFO",
-    "nom": "spatial",
+    "ticker": "EXV5.DE",
+    "nom": "automobile européenne",
+    "famille": "secteur",
+    "relatif_pct": {
+     "1s": 5.12,
+     "1m": 3.75,
+     "3m": 1.83
+    },
+    "score": 3.57,
+    "volume_relatif": 0.48
+   },
+   {
+    "ticker": "EXH4.DE",
+    "nom": "industrie européenne",
+    "famille": "secteur",
+    "relatif_pct": {
+     "1s": 2.35,
+     "1m": 7.25,
+     "3m": 0.91
+    },
+    "score": 3.5,
+    "volume_relatif": 1.22
+   },
+   {
+    "ticker": "PHO",
+    "nom": "eau",
     "famille": "thème",
     "relatif_pct": {
-     "1s": -1.83,
-     "1m": 7.16,
-     "3m": -0.98
+     "1s": 0.08,
+     "1m": -4.28,
+     "3m": 14.39
     },
-    "score": 1.45,
-    "volume_relatif": 0.65
+    "score": 3.4,
+    "volume_relatif": 0.63
+   },
+   {
+    "ticker": "XLY",
+    "nom": "consommation cyclique US",
+    "famille": "secteur",
+    "relatif_pct": {
+     "1s": 0.15,
+     "1m": -2.61,
+     "3m": 12.11
+    },
+    "score": 3.22,
+    "volume_relatif": 0.53
    },
    {
     "ticker": "XLP",
     "nom": "consommation de base US",
     "famille": "secteur",
     "relatif_pct": {
-     "1s": -1.44,
-     "1m": -6.55,
-     "3m": 11.96
+     "1s": 1.67,
+     "1m": -5.03,
+     "3m": 12.65
     },
-    "score": 1.32,
-    "volume_relatif": 0.56
+    "score": 3.1,
+    "volume_relatif": 0.45
    },
    {
-    "ticker": "EXV3.DE",
-    "nom": "tech européenne",
+    "ticker": "XLV",
+    "nom": "santé US",
     "famille": "secteur",
     "relatif_pct": {
-     "1s": 3.46,
-     "1m": 2.74,
-     "3m": -2.61
+     "1s": 1.45,
+     "1m": -2.67,
+     "3m": 10.05
     },
-    "score": 1.2,
-    "volume_relatif": 1.14
+    "score": 2.94,
+    "volume_relatif": 0.54
    },
    {
     "ticker": "INDA",
     "nom": "Inde",
     "famille": "zone",
     "relatif_pct": {
-     "1s": -3.84,
-     "1m": -6.03,
-     "3m": 13.32
+     "1s": -2.69,
+     "1m": -3.65,
+     "3m": 13.42
     },
-    "score": 1.15,
-    "volume_relatif": 0.74
+    "score": 2.36,
+    "volume_relatif": 0.73
    },
    {
-    "ticker": "GLUX.PA",
-    "nom": "luxe",
+    "ticker": "PAVE",
+    "nom": "infrastructures US",
     "famille": "thème",
     "relatif_pct": {
-     "1s": -0.55,
-     "1m": -4.31,
-     "3m": 8.21
+     "1s": 0.84,
+     "1m": 0.71,
+     "3m": 4.47
     },
-    "score": 1.12,
-    "volume_relatif": 0.22
+    "score": 2.01,
+    "volume_relatif": 1.02
+   },
+   {
+    "ticker": "XLI",
+    "nom": "industrie US",
+    "famille": "secteur",
+    "relatif_pct": {
+     "1s": 0.83,
+     "1m": 0.84,
+     "3m": 3.62
+    },
+    "score": 1.76,
+    "volume_relatif": 0.54
    },
    {
     "ticker": "XLF",
     "nom": "finance US",
     "famille": "secteur",
     "relatif_pct": {
-     "1s": 0.34,
-     "1m": -4.23,
-     "3m": 6.75
+     "1s": 1.25,
+     "1m": -3.4,
+     "3m": 7.25
     },
-    "score": 0.95,
-    "volume_relatif": 0.6
+    "score": 1.7,
+    "volume_relatif": 0.49
    },
    {
-    "ticker": "AIQ",
-    "nom": "intelligence artificielle",
-    "famille": "thème",
+    "ticker": "EXV3.DE",
+    "nom": "tech européenne",
+    "famille": "secteur",
     "relatif_pct": {
-     "1s": -1.43,
-     "1m": 7.58,
-     "3m": -4.93
+     "1s": 0.07,
+     "1m": 7.21,
+     "3m": -3.41
     },
-    "score": 0.41,
-    "volume_relatif": 0.6
+    "score": 1.29,
+    "volume_relatif": 0.82
    },
    {
     "ticker": "XLB",
     "nom": "matériaux US",
     "famille": "secteur",
     "relatif_pct": {
-     "1s": 0.25,
-     "1m": -5.9,
-     "3m": 4.25
+     "1s": 1.71,
+     "1m": -5.48,
+     "3m": 5.41
     },
-    "score": -0.47,
-    "volume_relatif": 0.61
+    "score": 0.55,
+    "volume_relatif": 0.57
    },
    {
-    "ticker": "BOTZ",
-    "nom": "robotique",
+    "ticker": "UFO",
+    "nom": "spatial",
     "famille": "thème",
     "relatif_pct": {
-     "1s": -0.29,
-     "1m": 4.38,
-     "3m": -6.97
+     "1s": -3.78,
+     "1m": 4.82,
+     "3m": -0.13
     },
-    "score": -0.96,
-    "volume_relatif": 1.25
+    "score": 0.3,
+    "volume_relatif": 0.57
    },
    {
-    "ticker": "TAN",
-    "nom": "solaire",
+    "ticker": "GLUX.PA",
+    "nom": "luxe",
     "famille": "thème",
     "relatif_pct": {
-     "1s": -2.26,
-     "1m": 6.07,
-     "3m": -7.14
+     "1s": -2.04,
+     "1m": -5.12,
+     "3m": 6.92
     },
-    "score": -1.11,
-    "volume_relatif": 0.65
+    "score": -0.08,
+    "volume_relatif": 0.18
    },
    {
-    "ticker": "JETS",
-    "nom": "compagnies aériennes",
+    "ticker": "AIQ",
+    "nom": "intelligence artificielle",
     "famille": "thème",
     "relatif_pct": {
-     "1s": -1.61,
-     "1m": -3.86,
-     "3m": 1.62
+     "1s": -1.66,
+     "1m": 4.9,
+     "3m": -5.79
     },
-    "score": -1.28,
-    "volume_relatif": 0.37
+    "score": -0.85,
+    "volume_relatif": 0.57
    },
    {
     "ticker": "XBI",
     "nom": "biotech",
     "famille": "thème",
     "relatif_pct": {
-     "1s": -3.59,
-     "1m": -4.12,
-     "3m": 2.61
+     "1s": -2.75,
+     "1m": -3.7,
+     "3m": 2.28
     },
-    "score": -1.7,
-    "volume_relatif": 0.72
+    "score": -1.39,
+    "volume_relatif": 0.67
    },
    {
     "ticker": "EWJ",
     "nom": "Japon",
     "famille": "zone",
     "relatif_pct": {
-     "1s": -0.63,
-     "1m": -0.71,
-     "3m": -4.12
+     "1s": -0.36,
+     "1m": -0.65,
+     "3m": -3.48
     },
-    "score": -1.82,
-    "volume_relatif": 0.52
-   },
-   {
-    "ticker": "IWM",
-    "nom": "petites capitalisations US",
-    "famille": "zone",
-    "relatif_pct": {
-     "1s": -1.46,
-     "1m": -3.91,
-     "3m": -1.13
-    },
-    "score": -2.17,
-    "volume_relatif": 0.61
-   },
-   {
-    "ticker": "KWEB",
-    "nom": "tech chinoise",
-    "famille": "zone",
-    "relatif_pct": {
-     "1s": -0.6,
-     "1m": 0.82,
-     "3m": -7.18
-    },
-    "score": -2.32,
-    "volume_relatif": 0.73
-   },
-   {
-    "ticker": "ICLN",
-    "nom": "énergies propres",
-    "famille": "thème",
-    "relatif_pct": {
-     "1s": -1.41,
-     "1m": 1.78,
-     "3m": -7.8
-    },
-    "score": -2.48,
-    "volume_relatif": 0.64
+    "score": -1.5,
+    "volume_relatif": 0.51
    },
    {
     "ticker": "MOO",
     "nom": "agro-industrie",
     "famille": "thème",
     "relatif_pct": {
-     "1s": -0.7,
-     "1m": -4.85,
-     "3m": -1.97
+     "1s": 0.85,
+     "1m": -4.66,
+     "3m": -1.05
     },
-    "score": -2.51,
+    "score": -1.62,
     "volume_relatif": 0.41
+   },
+   {
+    "ticker": "TAN",
+    "nom": "solaire",
+    "famille": "thème",
+    "relatif_pct": {
+     "1s": -0.73,
+     "1m": 2.98,
+     "3m": -7.41
+    },
+    "score": -1.72,
+    "volume_relatif": 0.57
+   },
+   {
+    "ticker": "JETS",
+    "nom": "compagnies aériennes",
+    "famille": "thème",
+    "relatif_pct": {
+     "1s": -1.42,
+     "1m": -4.59,
+     "3m": 0.85
+    },
+    "score": -1.72,
+    "volume_relatif": 0.43
+   },
+   {
+    "ticker": "IWM",
+    "nom": "petites capitalisations US",
+    "famille": "zone",
+    "relatif_pct": {
+     "1s": -0.98,
+     "1m": -3.95,
+     "3m": -0.84
+    },
+    "score": -1.92,
+    "volume_relatif": 0.54
    },
    {
     "ticker": "EXV1.DE",
     "nom": "banques européennes",
     "famille": "secteur",
     "relatif_pct": {
-     "1s": 4.8,
-     "1m": -3.09,
-     "3m": -9.6
+     "1s": 3.15,
+     "1m": 1.3,
+     "3m": -10.46
     },
-    "score": -2.63,
-    "volume_relatif": 0.51
+    "score": -2.0,
+    "volume_relatif": 0.46
    },
    {
-    "ticker": "XLK",
-    "nom": "tech US",
-    "famille": "secteur",
+    "ticker": "BOTZ",
+    "nom": "robotique",
+    "famille": "thème",
     "relatif_pct": {
-     "1s": -2.16,
-     "1m": 4.13,
-     "3m": -10.53
+     "1s": -1.42,
+     "1m": 2.32,
+     "3m": -7.39
     },
-    "score": -2.85,
-    "volume_relatif": 0.61
+    "score": -2.16,
+    "volume_relatif": 0.76
    },
    {
     "ticker": "EXV6.DE",
     "nom": "ressources de base européennes",
     "famille": "secteur",
     "relatif_pct": {
-     "1s": 2.24,
-     "1m": 3.1,
-     "3m": -14.0
+     "1s": 0.32,
+     "1m": 5.28,
+     "3m": -13.88
     },
-    "score": -2.89,
-    "volume_relatif": 0.84
-   },
-   {
-    "ticker": "FINX",
-    "nom": "fintech",
-    "famille": "thème",
-    "relatif_pct": {
-     "1s": -0.15,
-     "1m": -3.42,
-     "3m": -6.92
-    },
-    "score": -3.5,
-    "volume_relatif": 1.51
+    "score": -2.76,
+    "volume_relatif": 0.62
    },
    {
     "ticker": "XHB",
     "nom": "construction résidentielle US",
     "famille": "thème",
     "relatif_pct": {
-     "1s": -1.82,
-     "1m": -10.95,
-     "3m": 1.83
+     "1s": -0.31,
+     "1m": -10.22,
+     "3m": 1.8
     },
-    "score": -3.65,
-    "volume_relatif": 0.84
+    "score": -2.91,
+    "volume_relatif": 0.78
    },
    {
-    "ticker": "GDX",
-    "nom": "mines d'or",
-    "famille": "thème",
+    "ticker": "XLK",
+    "nom": "tech US",
+    "famille": "secteur",
     "relatif_pct": {
-     "1s": -2.14,
-     "1m": 0.46,
-     "3m": -9.33
+     "1s": -1.96,
+     "1m": 2.53,
+     "3m": -10.88
     },
-    "score": -3.67,
-    "volume_relatif": 0.58
+    "score": -3.44,
+    "volume_relatif": 0.55
    },
    {
-    "ticker": "URA",
-    "nom": "nucléaire et uranium",
+    "ticker": "ICLN",
+    "nom": "énergies propres",
     "famille": "thème",
     "relatif_pct": {
-     "1s": -1.18,
-     "1m": 6.49,
-     "3m": -20.75
+     "1s": -1.0,
+     "1m": -0.5,
+     "3m": -8.96
     },
-    "score": -5.15,
-    "volume_relatif": 0.84
+    "score": -3.49,
+    "volume_relatif": 0.66
    },
    {
-    "ticker": "REMX",
-    "nom": "terres rares",
+    "ticker": "FINX",
+    "nom": "fintech",
     "famille": "thème",
     "relatif_pct": {
-     "1s": 1.5,
-     "1m": 5.07,
-     "3m": -22.94
+     "1s": -0.93,
+     "1m": -4.97,
+     "3m": -7.44
     },
-    "score": -5.46,
-    "volume_relatif": 1.65
+    "score": -4.45,
+    "volume_relatif": 1.33
+   },
+   {
+    "ticker": "KWEB",
+    "nom": "tech chinoise",
+    "famille": "zone",
+    "relatif_pct": {
+     "1s": -2.9,
+     "1m": -3.26,
+     "3m": -7.42
+    },
+    "score": -4.53,
+    "volume_relatif": 0.72
    },
    {
     "ticker": "EEM",
     "nom": "pays émergents",
     "famille": "zone",
     "relatif_pct": {
-     "1s": -2.1,
-     "1m": -2.63,
-     "3m": -12.08
+     "1s": -2.01,
+     "1m": -3.67,
+     "3m": -12.21
     },
-    "score": -5.6,
-    "volume_relatif": 0.62
+    "score": -5.96,
+    "volume_relatif": 0.61
+   },
+   {
+    "ticker": "REMX",
+    "nom": "terres rares",
+    "famille": "thème",
+    "relatif_pct": {
+     "1s": 2.47,
+     "1m": 2.91,
+     "3m": -23.32
+    },
+    "score": -5.98,
+    "volume_relatif": 1.66
+   },
+   {
+    "ticker": "URA",
+    "nom": "nucléaire et uranium",
+    "famille": "thème",
+    "relatif_pct": {
+     "1s": -1.03,
+     "1m": 1.98,
+     "3m": -21.13
+    },
+    "score": -6.73,
+    "volume_relatif": 0.77
+   },
+   {
+    "ticker": "GDX",
+    "nom": "mines d'or",
+    "famille": "thème",
+    "relatif_pct": {
+     "1s": -2.2,
+     "1m": -6.28,
+     "3m": -11.9
+    },
+    "score": -6.79,
+    "volume_relatif": 0.58
    },
    {
     "ticker": "LIT",
     "nom": "batteries et lithium",
     "famille": "thème",
     "relatif_pct": {
-     "1s": -2.44,
-     "1m": 1.12,
-     "3m": -15.73
+     "1s": -3.23,
+     "1m": -2.18,
+     "3m": -16.44
     },
-    "score": -5.68,
-    "volume_relatif": 0.97
-   },
-   {
-    "ticker": "SMH",
-    "nom": "semi-conducteurs",
-    "famille": "thème",
-    "relatif_pct": {
-     "1s": -5.59,
-     "1m": 3.68,
-     "3m": -21.24
-    },
-    "score": -7.72,
-    "volume_relatif": 0.69
+    "score": -7.28,
+    "volume_relatif": 0.86
    },
    {
     "ticker": "KRE",
     "nom": "banques régionales US",
     "famille": "thème",
     "relatif_pct": {
-     "1s": -1.14,
-     "1m": -15.25,
-     "3m": -9.41
+     "1s": 0.19,
+     "1m": -14.35,
+     "3m": -8.77
     },
-    "score": -8.6,
+    "score": -7.64,
+    "volume_relatif": 0.52
+   },
+   {
+    "ticker": "SMH",
+    "nom": "semi-conducteurs",
+    "famille": "thème",
+    "relatif_pct": {
+     "1s": -5.3,
+     "1m": -0.41,
+     "3m": -23.22
+    },
+    "score": -9.64,
     "volume_relatif": 0.62
    },
    {
@@ -2517,61 +2517,51 @@
     "nom": "mines de cuivre",
     "famille": "thème",
     "relatif_pct": {
-     "1s": -2.1,
-     "1m": 0.17,
-     "3m": -25.37
+     "1s": -2.38,
+     "1m": -3.82,
+     "3m": -26.43
     },
-    "score": -9.1,
-    "volume_relatif": 0.54
+    "score": -10.88,
+    "volume_relatif": 0.62
    },
    {
     "ticker": "WGMI",
     "nom": "mineurs de bitcoin",
     "famille": "thème",
     "relatif_pct": {
-     "1s": -5.89,
-     "1m": 8.1,
-     "3m": -46.25
+     "1s": -3.08,
+     "1m": 1.67,
+     "3m": -47.69
     },
-    "score": -14.68,
-    "volume_relatif": 0.54
+    "score": -16.37,
+    "volume_relatif": 0.52
    }
   ],
   "tickers_invalides": [],
   "rotations": [
-   "santé européenne entre dans le top 5",
-   "cloud et data centers sort du top 5"
+   "transport maritime entre dans le top 5",
+   "communication US sort du top 5"
   ]
  },
  "polymarket": [
   {
    "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
    "probabilites": {
-    "Yes": 86.5,
-    "No": 13.5
+    "Yes": 87.5,
+    "No": 12.5
    },
-   "variation_24h_pts": -3.0,
-   "volume_24h_usd": 674523,
-   "echeance": "2027-01-28T04:59:00Z"
-  },
-  {
-   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-   "probabilites": {
-    "Yes": 12.5,
-    "No": 87.5
-   },
-   "variation_24h_pts": 3.0,
-   "volume_24h_usd": 548286,
+   "variation_24h_pts": 1.0,
+   "volume_24h_usd": 345800,
    "echeance": "2027-01-28T04:59:00Z"
   },
   {
    "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
    "probabilites": {
-    "Yes": 0.4,
-    "No": 99.7
+    "Yes": 0.2,
+    "No": 99.8
    },
    "variation_24h_pts": 0.0,
-   "volume_24h_usd": 441287,
+   "volume_24h_usd": 251278,
    "echeance": "2027-01-28T04:59:00Z"
   },
   {
@@ -2581,365 +2571,411 @@
     "No": 99.4
    },
    "variation_24h_pts": 0.0,
-   "volume_24h_usd": 345813,
+   "volume_24h_usd": 197715,
    "echeance": "2027-01-28T04:59:00Z"
+  },
+  {
+   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+   "probabilites": {
+    "Yes": 11.5,
+    "No": 88.5
+   },
+   "variation_24h_pts": -1.0,
+   "volume_24h_usd": 189971,
+   "echeance": "2027-01-28T04:59:00Z"
+  },
+  {
+   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+   "probabilites": {
+    "Yes": 0.5,
+    "No": 99.5
+   },
+   "variation_24h_pts": -1.1,
+   "volume_24h_usd": 173080,
+   "echeance": "2027-01-01T05:00:00Z"
+  },
+  {
+   "question": "Will Satoshi move any Bitcoin in 2026?",
+   "probabilites": {
+    "Yes": 0.3,
+    "No": 99.7
+   },
+   "variation_24h_pts": -0.1,
+   "volume_24h_usd": 156260,
+   "echeance": "2027-01-01T04:59:00Z"
   },
   {
    "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
    "probabilites": {
     "Yes": 0.4,
-    "No": 99.6
-   },
-   "variation_24h_pts": 0.0,
-   "volume_24h_usd": 221785,
-   "echeance": "2027-01-28T04:59:00Z"
-  },
-  {
-   "question": "Will Satoshi move any Bitcoin in 2026?",
-   "probabilites": {
-    "Yes": 0.4,
     "No": 99.7
    },
    "variation_24h_pts": -0.1,
-   "volume_24h_usd": 213824,
-   "echeance": "2027-01-01T04:59:00Z"
+   "volume_24h_usd": 116204,
+   "echeance": "2027-01-28T04:59:00Z"
   },
   {
-   "question": "Will Bitcoin reach $110,000 by December 31, 2026?",
+   "question": "Will Bitcoin dip to $47,500 in December?",
    "probabilites": {
-    "Yes": 0.1,
-    "No": 99.9
+    "Yes": 45.0,
+    "No": 55.0
    },
-   "variation_24h_pts": -0.1,
-   "volume_24h_usd": 165035,
+   "variation_24h_pts": -13.0,
+   "volume_24h_usd": 103853,
    "echeance": "2027-01-01T05:00:00Z"
-  },
-  {
-   "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
-   "probabilites": {
-    "Yes": 15.5,
-    "No": 84.5
-   },
-   "variation_24h_pts": 1.0,
-   "volume_24h_usd": 156056,
-   "echeance": "2027-07-01T03:59:00Z"
   }
  ],
  "actus": [
   {
-   "titre": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+   "titre": "What EU crypto users need to know about the Jan. 1 tax deadline",
    "source": "Cointelegraph.com News",
-   "date_utc": 1798532949,
+   "date_utc": 1798618175,
    "resume": ""
   },
   {
-   "titre": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
-   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "date_utc": 1798527923,
-   "resume": ""
-  },
-  {
-   "titre": "U.S. 10-year yield could log its first year-end above 5% since 2001",
-   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "date_utc": 1798527328,
-   "resume": ""
-  },
-  {
-   "titre": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798522200,
-   "resume": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”"
-  },
-  {
-   "titre": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
-   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "date_utc": 1798521002,
-   "resume": ""
-  },
-  {
-   "titre": "Coinbase hacker began prepping 19 months before attack: BitOK",
+   "titre": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
    "source": "Cointelegraph.com News",
-   "date_utc": 1798520250,
+   "date_utc": 1798616657,
    "resume": ""
   },
   {
-   "titre": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+   "titre": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "date_utc": 1798519920,
-   "resume": ""
-  },
-  {
-   "titre": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798518300,
-   "resume": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
-  },
-  {
-   "titre": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798507800,
-   "resume": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
-  },
-  {
-   "titre": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798506900,
-   "resume": "“He has given them until March 2027 to move out.”"
-  },
-  {
-   "titre": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798505400,
-   "resume": "Worried about awkward silence? Make small talk with the best of MarketWatch."
-  },
-  {
-   "titre": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798503645,
+   "date_utc": 1798610460,
    "resume": ""
   },
   {
    "titre": "Here’s what happened in crypto today",
    "source": "Cointelegraph.com News",
-   "date_utc": 1798495147,
+   "date_utc": 1798610400,
    "resume": ""
   },
   {
-   "titre": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798492485,
-   "resume": ""
-  },
-  {
-   "titre": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798491540,
-   "resume": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence."
-  },
-  {
-   "titre": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798491372,
-   "resume": ""
-  },
-  {
-   "titre": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798491300,
-   "resume": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut"
-  },
-  {
-   "titre": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+   "titre": "Here's how bitcoin and XRP bear markets keep getting deeper",
    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "date_utc": 1798490064,
+   "date_utc": 1798609636,
    "resume": ""
   },
   {
-   "titre": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798486806,
-   "resume": ""
-  },
-  {
-   "titre": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798486260,
-   "resume": "When picking dividend stocks, look beyond simply the yield"
-  },
-  {
-   "titre": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798485430,
-   "resume": ""
-  },
-  {
-   "titre": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798485300,
-   "resume": "Coverage for first aid and safety supplies dropped the most, followed by eyewear"
-  },
-  {
-   "titre": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
-   "source": "MarketWatch.com - Top Stories",
-   "date_utc": 1798481580,
-   "resume": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China."
-  },
-  {
-   "titre": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798476209,
-   "resume": ""
-  },
-  {
-   "titre": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798467423,
-   "resume": ""
-  },
-  {
-   "titre": "Vietnam grants first crypto exchange license to SCEX",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798465721,
-   "resume": ""
-  },
-  {
-   "titre": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798462944,
-   "resume": ""
-  },
-  {
-   "titre": "eCash warns Cashtab breach may have exposed users’ seed phrases",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798460169,
-   "resume": ""
-  },
-  {
-   "titre": "Can crypto self-custody survive the next decade?",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798459200,
-   "resume": ""
-  },
-  {
-   "titre": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798458991,
-   "resume": ""
-  },
-  {
-   "titre": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798457987,
-   "resume": ""
-  },
-  {
-   "titre": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-   "source": "Cointelegraph.com News",
-   "date_utc": 1798454195,
-   "resume": ""
-  },
-  {
-   "titre": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+   "titre": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "date_utc": 1798453249,
+   "date_utc": 1798607077,
    "resume": ""
   },
   {
-   "titre": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+   "titre": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+   "date_utc": 1798606201,
+   "resume": ""
+  },
+  {
+   "titre": "Coinbase confirms $87.5M loss from Christmas Day exploit",
    "source": "Cointelegraph.com News",
-   "date_utc": 1798452134,
+   "date_utc": 1798603096,
+   "resume": ""
+  },
+  {
+   "titre": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798595658,
+   "resume": ""
+  },
+  {
+   "titre": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798595100,
+   "resume": "“Both of my brothers have struggled with mental illness throughout their lives.”"
+  },
+  {
+   "titre": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798594380,
+   "resume": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say."
+  },
+  {
+   "titre": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798588800,
+   "resume": "“He has given them until March 2027 to move out.”"
+  },
+  {
+   "titre": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798587900,
+   "resume": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”"
+  },
+  {
+   "titre": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798585860,
+   "resume": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals."
+  },
+  {
+   "titre": "21Shares to shutter 9 US crypto ETFs in January",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798585360,
+   "resume": ""
+  },
+  {
+   "titre": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798582363,
+   "resume": ""
+  },
+  {
+   "titre": "Polygon’s $1T stablecoin year follows shift toward payments",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798582194,
+   "resume": ""
+  },
+  {
+   "titre": "Solana lender Save to shut down after exploit, citing AI security risks",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798581585,
+   "resume": ""
+  },
+  {
+   "titre": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798579513,
+   "resume": ""
+  },
+  {
+   "titre": "Ethereum to pause attester slashing amid AI security concerns",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798576554,
+   "resume": ""
+  },
+  {
+   "titre": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798572780,
+   "resume": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution."
+  },
+  {
+   "titre": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+   "date_utc": 1798571501,
+   "resume": ""
+  },
+  {
+   "titre": "Argentina rules out crypto payments for citizenship amid economic recession",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798571230,
+   "resume": ""
+  },
+  {
+   "titre": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798569780,
+   "resume": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all."
+  },
+  {
+   "titre": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798567500,
+   "resume": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death"
+  },
+  {
+   "titre": "Want to work less but not ready to retire? Here’s how to make the shift.",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798566720,
+   "resume": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move."
+  },
+  {
+   "titre": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798566109,
+   "resume": ""
+  },
+  {
+   "titre": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+   "source": "MarketWatch.com - Top Stories",
+   "date_utc": 1798565160,
+   "resume": "Aptiv’s stock selloff this year just got it booted from the S&amp;P 500 — it is going all the way down to the S&amp;P SmallCap 600."
+  },
+  {
+   "titre": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798563151,
+   "resume": ""
+  },
+  {
+   "titre": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+   "date_utc": 1798558565,
+   "resume": ""
+  },
+  {
+   "titre": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798556400,
+   "resume": ""
+  },
+  {
+   "titre": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798552005,
+   "resume": ""
+  },
+  {
+   "titre": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+   "date_utc": 1798549132,
+   "resume": ""
+  },
+  {
+   "titre": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798548706,
+   "resume": ""
+  },
+  {
+   "titre": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798546314,
+   "resume": ""
+  },
+  {
+   "titre": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+   "date_utc": 1798542928,
+   "resume": ""
+  },
+  {
+   "titre": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798542020,
+   "resume": ""
+  },
+  {
+   "titre": "Crypto’s biggest market winners and losers of 2026",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798542000,
+   "resume": ""
+  },
+  {
+   "titre": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798540556,
+   "resume": ""
+  },
+  {
+   "titre": "Lido plans January governance vote for post-quantum staking transition",
+   "source": "Cointelegraph.com News",
+   "date_utc": 1798537338,
    "resume": ""
   }
  ],
  "bilan_ranges": [
   {
    "actif": "BTC",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "range_annonce": [
-    45889.9429,
-    50567.0571
+    46480.9,
+    50946.7
    ],
-   "haut": 49425.5,
-   "bas": 47647.3,
+   "haut": 49247.9,
+   "bas": 47684.0,
    "verdict": "dans le range"
   },
   {
    "actif": "ETH",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "range_annonce": [
-    1445.5579,
-    1621.9021
+    1474.4436,
+    1647.0764
    ],
-   "haut": 1582.45,
-   "bas": 1520.53,
+   "haut": 1585.64,
+   "bas": 1522.76,
    "verdict": "dans le range"
   },
   {
    "actif": "S&P 500",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "range_annonce": [
-    7314.3773,
-    7547.483
+    7305.6009,
+    7532.3395
    ],
-   "haut": 7422.5498046875,
-   "bas": 7379.10009765625,
+   "haut": 7418.02978515625,
+   "bas": 7376.740234375,
    "verdict": "dans le range"
   },
   {
    "actif": "Nasdaq 100",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "range_annonce": [
-    27404.7471,
-    28602.2725
+    27340.2211,
+    28509.0406
    ],
-   "haut": 27949.279296875,
-   "bas": 27651.7109375,
+   "haut": 27943.5,
+   "bas": 27697.759765625,
    "verdict": "dans le range"
   },
   {
    "actif": "CAC 40",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "range_annonce": [
-    8300.9136,
-    8487.1665
+    8325.6579,
+    8500.0022
    ],
-   "haut": 8402.26953125,
-   "bas": 8372.9599609375,
+   "haut": 8416.330078125,
+   "bas": 8385.5703125,
    "verdict": "dans le range"
   },
   {
    "actif": "DAX",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "range_annonce": [
-    26068.8313,
-    26729.4069
+    26175.357,
+    26833.2641
    ],
-   "haut": 26473.5703125,
-   "bas": 26308.4609375,
+   "haut": 26545.619140625,
+   "bas": 26434.69921875,
    "verdict": "dans le range"
   },
   {
    "actif": "Brent",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "range_annonce": [
-    85.5619,
-    90.9981
+    85.8722,
+    91.2878
    ],
-   "haut": 89.74734053680824,
-   "bas": 87.2584300948975,
+   "haut": 89.0722499107523,
+   "bas": 86.79935722243853,
    "verdict": "dans le range"
   },
   {
    "actif": "or",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "range_annonce": [
-    3525.4216,
-    3702.9783
+    3548.1865,
+    3724.4136
    ],
-   "haut": 3659.915352479023,
-   "bas": 3594.1152700200237,
+   "haut": 3637.7132563114837,
+   "bas": 3550.212936274171,
    "verdict": "dans le range"
   },
   {
    "actif": "cuivre",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "range_annonce": [
-    5.3822,
-    5.5768
+    5.4251,
+    5.6069
    ],
-   "haut": 5.48230656938237,
-   "bas": 5.45147592626305,
+   "haut": 5.435502460259252,
+   "bas": 5.435502460259252,
    "verdict": "dans le range"
   },
   {
    "actif": "blé",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "range_annonce": [
-    530.4824,
-    554.5176
+    531.3572,
+    555.1428
    ],
-   "haut": 549.9991090672509,
-   "bas": 536.7491305306307,
+   "haut": 552.9977819734257,
+   "bas": 537.4978441423442,
    "verdict": "dans le range"
   }
  ],
@@ -2948,8 +2984,8 @@
    "actif": "BTC",
    "horizon": "jour",
    "range": [
-    46480.9,
-    50946.7
+    46577.69,
+    50902.51
    ],
    "raison": "actif principal"
   },
@@ -2957,8 +2993,8 @@
    "actif": "S&P 500",
    "horizon": "jour",
    "range": [
-    7305.6,
-    7532.34
+    7281.67,
+    7505.13
    ],
    "raison": "actif principal"
   },
@@ -2966,8 +3002,8 @@
    "actif": "CAC 40",
    "horizon": "jour",
    "range": [
-    8325.66,
-    8500.0
+    8321.83,
+    8488.59
    ],
    "raison": "actif principal"
   }

@@ -1,0 +1,73 @@
+VIVIENNE : Bonjour Erwan ! Mercredi trente décembre, avant-dernier épisode de l'année. Hier, on t'avait dit de ne garder qu'un seul rendez-vous, l'enchère de la dette américaine. Eh bien, elle s'est mal passée.
+RÉMY : Salut Erwan. C'est notre première histoire, parce qu'elle a fait bouger le dollar, l'or et le bitcoin. La deuxième, c'est un Noël de cambrioleurs : après Coinbase, c'est Google qui s'est fait voler. Et à Paris, un grand patron du luxe paie très cher une phrase sur ses meilleurs clients.
+
+VIVIENNE : On commence par le bitcoin. À première vue, il n'a pas bougé, il est toujours autour de quarante-huit mille sept cents dollars.
+RÉMY : À première vue seulement. Cette nuit, il est repassé sous les quarante-huit mille, après une nouvelle poussée des taux américains, puis il a tout repris ce matin. Il encaisse bien, mais il ne perce pas non plus. Hier, il s'est encore arrêté avant les cinquante mille.
+VIVIENNE : Et les gros investisseurs, qui achetaient ces derniers jours, ils ont levé le pied.
+RÉMY : Oui, la série s'arrête à trois séances. Les ETF américains ont laissé filer une douzaine de millions de dollars hier, après en avoir attiré près de quatre cent cinquante. C'est une pause, pas une fuite. Mais il manque l'acheteur qui ferait sauter le plafond.
+VIVIENNE : Sur Polymarket, en tout cas, l'inquiétude retombe. On donne un peu moins d'une chance sur deux à un passage par quarante-sept mille cinq cents avant la fin de l'année. C'est treize points de moins qu'hier.
+RÉMY : Et ce niveau-là, si on y va, ce ne sera même pas un accident. Pour aujourd'hui, une journée normale peut l'emmener n'importe où entre quarante-six mille six cents et cinquante mille neuf cents dollars. Le moment à surveiller, c'est ce soir, à vingt heures, avec le compte rendu de la Fed. On y vient.
+
+VIVIENNE : Avant ça, un point pratique, si tu as un compte sur une plateforme crypto. À partir de vendredi, elles doivent toutes connaître le numéro fiscal de leurs clients européens.
+RÉMY : C'est une règle européenne, et elle vise surtout les comptes ouverts avant cette année. En France, c'est le numéro à treize chiffres qui figure sur ton avis d'impôt. Rien ne se bloque automatiquement le premier janvier. D'après la presse spécialisée, il faut deux rappels, et au moins soixante jours, avant qu'une plateforme limite tes opérations.
+VIVIENNE : Donc pas de panique, mais autant le faire. Et passe par l'application toi-même, plutôt que par un lien reçu par mail. C'est le genre de date que les escrocs adorent.
+
+VIVIENNE : L'ether fait un peu mieux que le bitcoin ce matin, avec un pour cent de hausse, vers mille cinq cent soixante-quinze dollars. Mais la vraie nouvelle est technique, et elle est assez étonnante.
+RÉMY : Oui, le réseau va désactiver une de ses propres sécurités, le sept janvier. Normalement, un validateur qui vote deux fois de façon contradictoire perd automatiquement une partie de son argent. Les développeurs craignent qu'une intelligence artificielle apprenne un jour à imiter les signatures. Un pirate pourrait alors faire punir plus de cent mille innocents d'un seul coup.
+VIVIENNE : Donc on débranche l'alarme, parce qu'un voleur pourrait s'en servir contre les habitants.
+RÉMY : C'est exactement ça. C'est temporaire, le temps de passer à des signatures plus solides, et toi, si tu as de l'ether, tu n'as rien à faire. Personne n'a réussi cette attaque pour l'instant. Mais ils ont avancé la mise à jour de presque trois semaines, ça dit bien qu'ils prennent le sujet au sérieux.
+
+VIVIENNE : Et ça nous amène tout droit aux cambriolages de Noël. Hier, Google a reconnu qu'un pirate avait copié le code de deux de ses modèles d'intelligence artificielle, les vingt-quatre et vingt-cinq décembre.
+RÉMY : Il est entré avec les identifiants d'un salarié, dans un espace de test. Google dit que les données des clients n'ont pas été touchées, et que ses prochains modèles, ceux qui ne sont pas encore sortis, non plus. Le FBI est sur le coup. L'action Alphabet a perdu un peu plus d'un et demi pour cent.
+VIVIENNE : C'est une petite baisse, pour le vol d'une technologie qui coûte des milliards.
+RÉMY : Sans doute parce que ces deux modèles sont déjà largement accessibles. Le secret le plus précieux, c'est la génération suivante. Par contre, ça pose une question à tout le secteur. Si on peut repartir avec le code sous le bras, combien vaut vraiment l'avance de celui qui l'a payé ?
+VIVIENNE : Le même jour, Coinbase a fini par donner le montant de son propre vol. Quatre-vingt-sept millions et demi de dollars. Au départ, l'entreprise parlait d'une petite somme.
+RÉMY : L'enquête dont on te parlait hier avait donc vu juste. Et on sait maintenant comment il a fait. Il envoyait de faux dépôts, Coinbase les croyait vrais, et il ressortait avec du vrai argent. Il a été repéré en huit minutes, mais il en a fallu trente-quatre pour couper le robinet.
+VIVIENNE : Une grosse demi-heure, ça suffit largement pour vider un tiroir. Pour Coinbase, ça représente à peu près un pour cent de sa trésorerie, donc elle s'en remettra.
+RÉMY : Et tu devines qui se frotte les mains. À New York, Fortinet a gagné plus de deux et demi pour cent hier, et CrowdStrike un et demi, alors que le reste de la tech baissait. La cybersécurité était déjà en tête de notre classement. Ce genre de semaine, c'est sa meilleure publicité.
+
+VIVIENNE : Passons à l'argent, avec cette fameuse enchère d'hier soir. Les États-Unis cherchaient quarante-quatre milliards de dollars, sur sept ans.
+RÉMY : Ils les ont trouvés, mais il a fallu payer. Pratiquement cinq pour cent, alors que le mois dernier, c'était quatre virgule sept. Et surtout, la demande n'avait pas été aussi faible depuis décembre deux mille vingt et un. La catégorie qui regroupe beaucoup d'acheteurs étrangers s'est faite discrète, et les banques ont dû en prendre plus que d'habitude.
+VIVIENNE : Il faut dire que c'était entre Noël et le jour de l'An. Il n'y avait peut-être personne au bureau.
+RÉMY : Ça joue, c'est vrai. Mais ce n'est pas la première qui déçoit cette semaine. Et BlackRock prévient depuis un mois : les États empruntent énormément, l'intelligence artificielle aussi, et tout ce monde se dispute les mêmes prêteurs. Quand il y a trop d'emprunteurs, l'argent devient plus cher.
+VIVIENNE : Et ça a un effet direct pour nous, parce que ces taux attirent les capitaux vers le dollar. Ce matin, l'euro est tombé à son plus bas de l'année.
+RÉMY : Un dollar et six cents, à peine. Il a perdu plus de neuf pour cent en deux mille vingt-six, sa pire année depuis deux mille quinze. Si tu pars aux États-Unis, tu vas le sentir passer. Et tout ce que l'Europe paie en dollars, le pétrole, le gaz, les puces, coûte plus cher à l'arrivée.
+VIVIENNE : À l'inverse, pour Airbus ou pour le luxe, qui vendent beaucoup en dollars, c'est plutôt un cadeau.
+RÉMY : Voilà. L'or, lui, a reculé hier, et il fait du surplace ce matin. Tout le monde attend ce soir. La dernière hausse a été votée à l'unanimité, tu t'en souviens, et le marché s'attend déjà à au moins deux autres l'an prochain. Donc la surprise, ce serait de découvrir des membres de la Fed qui hésitent. Là, le dollar soufflerait un peu, et le bitcoin aussi.
+
+VIVIENNE : Du côté de Cuba, on nage en pleine confusion. Hier, Donald Trump a parlé de discussions « extrêmement bonnes » avec La Havane, menées par Marco Rubio, son chef de la diplomatie.
+RÉMY : Et l'ambassadeur cubain à l'ONU répond qu'il n'y a aucune discussion. Le soir même, en Floride, Trump promettait de libérer l'île. Le Conseil de sécurité, lui, s'est séparé sans rien voter. En clair, pas de nouvelle frappe, mais pas de sortie de crise non plus.
+VIVIENNE : L'autre dossier, l'Iran, n'avance pas davantage. Téhéran refuse de parler directement aux Américains tant que les sanctions et le blocus ne sont pas levés. Et pourtant, le pétrole baisse.
+RÉMY : Oui, le Brent est revenu vers quatre-vingt-un euros le baril, six pour cent de moins en une semaine. Cette fois, c'est une affaire de stocks. Aux États-Unis, on attendait une baisse des réserves, et elles ont gonflé de huit millions et demi de barils. C'est une première estimation, le chiffre officiel est attendu cet après-midi.
+VIVIENNE : Et ce qui nous intéresse, nous, c'est le plein. À New York, le fioul, qui est le cousin du gazole, a perdu plus de dix pour cent en une semaine.
+RÉMY : C'est encourageant pour début janvier. Le gazole était déjà redescendu vers un euro quatre-vingt-dix le litre avant Noël, d'après les comparateurs. L'euro faible va manger une partie de la baisse, mais la direction est bonne. Le risque, c'est une reprise des combats. D'après le site Axios, Trump y réfléchit encore pour les prochaines semaines.
+
+VIVIENNE : Cette situation au Moyen-Orient fait aussi des gagnants. Dans nos marchés porteurs, le transport maritime vient d'entrer dans les cinq premiers.
+RÉMY : Il a pris plus de sept points d'avance sur l'indice américain en une semaine. Quand des pétroliers se font attaquer près d'Ormuz, les bateaux disponibles se font rares, et ceux qui acceptent d'y aller se font payer très cher. D'après le Financial Times, les vingt plus gros armateurs pétroliers ont gagné vingt-sept milliards de dollars en neuf mois. C'est plus du double de l'an dernier.
+VIVIENNE : Donc c'est un secteur qui parie, sans le dire, sur le fait que le calme ne revienne pas.
+RÉMY : C'est bien le piège. Le jour où un accord est signé, ces tarifs peuvent fondre très vite.
+
+VIVIENNE : À Wall Street, deuxième petite baisse de suite. Le S&P cinq cents a perdu un tiers de pour cent, et le Nasdaq à peu près le double.
+RÉMY : Le rebond des puces n'a pas traversé l'Atlantique. Micron a lâché plus de quatre et demi pour cent, Nvidia un peu plus d'un, toujours à cause de la loi contre la Chine.
+VIVIENNE : Et il y a une suite au feuilleton d'hier, sur Oracle, qui s'endette pour servir OpenAI.
+RÉMY : Une suite assez incroyable. D'après le site The Information, Oracle emprunterait près de seize milliards de dollars pour acheter des puces conçues par OpenAI, et les lui relouer ensuite. Et le prêteur, c'est Broadcom, le groupe qui a mis ces puces au point avec OpenAI.
+VIVIENNE : Attends. Le vendeur prête l'argent au client, pour que le client lui achète sa marchandise ?
+RÉMY : Tu as tout compris. Ça marche très bien tant qu'OpenAI paie ses loyers. S'il cale, Oracle et Broadcom trinquent ensemble. Les trois entreprises n'ont pas commenté, et Oracle a déjà perdu presque quarante pour cent cette année.
+VIVIENNE : Tu vas aussi entendre parler d'une « croix de la mort » sur le S&P. C'est un nom affreux, pour quelque chose d'assez banal.
+RÉMY : Ça veut dire que la moyenne des cinquante derniers jours est passée sous celle des deux cents derniers. C'est arrivé hier, pour la première fois depuis avril deux mille vingt-cinq. Mais ça décrit la faiblesse de cet automne, ça ne prédit pas la suite. L'indice est à moins de six pour cent de son record, on est loin du cimetière.
+VIVIENNE : Et ce matin, les futures dorment encore.
+RÉMY : Cet après-midi, tant que le S&P reste au-dessus de sept mille deux cent quatre-vingts points et sous sept mille cinq cents, ne cherche pas d'explication compliquée, c'est le bruit habituel. Le vrai test arrive en fin de séance, avec la Fed.
+
+VIVIENNE : À Paris, la huitième hausse de suite n'a pas eu lieu. Il a manqué cinq points hier soir, c'est rageant.
+RÉMY : Et ce matin, le CAC quarante repart doucement, un peu au-dessus de huit mille quatre cents. Au quotidien, on ne voit rien. Mais sur le mois, il gagne trois pour cent, et les Bourses européennes s'offrent leur meilleur mois depuis avril. Pour s'écarter vraiment de sa routine aujourd'hui, il devrait descendre sous huit mille trois cent vingt, ou grimper au-dessus de huit mille quatre cent quatre-vingt-dix.
+VIVIENNE : Le grand perdant, c'est Kering, avec trois pour cent de baisse. Et là, pas besoin de chercher longtemps. Son patron, Luca de Meo, a été filmé en train de parler de ses clients les plus riches.
+RÉMY : La vidéo a été obtenue par le journal américain Women's Wear Daily. Il y décrit des fous, je cite, capables de dépenser jusqu'à cent mille euros par an, et « que l'on trait comme des vaches jusqu'à l'épuisement ». Kering ne conteste pas la vidéo, mais assure que ces mots ne reflètent pas l'esprit de la discussion.
+VIVIENNE : Le problème, c'est que dans le luxe, on vend justement l'impression d'être traité comme quelqu'un d'unique.
+RÉMY : Et ça tombe au pire moment. Les ventes de Gucci baissaient encore de six pour cent au troisième trimestre, et l'action a perdu près de la moitié de sa valeur cette année. De Meo a été recruté chez Renault pour redresser la maison. Il avait besoin de temps, et de la patience des actionnaires. Il vient d'en perdre un peu.
+VIVIENNE : Dans l'automobile, c'est mieux. Stellantis, qui était dernier de la classe lundi, gagne un pour cent ce matin.
+RÉMY : Il vend à Samsung sa part de quarante-neuf pour cent dans une usine de batteries, dans l'Indiana. Ça lui rapporte un peu plus de sept cent soixante millions d'euros, et ça lui donne un peu d'air. Samsung, lui, veut s'en servir aussi pour stocker de l'électricité, pas seulement pour des voitures. Washington doit encore donner son feu vert.
+
+VIVIENNE : Pour la suite, note deux horaires. Ce soir, vingt heures, le compte rendu de la Fed. Et demain, la Bourse de Paris ferme juste après quatorze heures, pour la dernière fois de l'année.
+RÉMY : Et entre les deux, garde un œil sur l'euro. S'il casse encore son plancher après la Fed, c'est que le marché se prépare à une année deux mille vingt-sept avec de l'argent cher.
+VIVIENNE : Merci Rémy. Bonne route Erwan. Et demain, on se retrouve pour le dernier de l'année.
+RÉMY : Promis, je mets une cravate. À demain Erwan !
