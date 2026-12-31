@@ -1,0 +1,77 @@
+VIVIENNE : Bonjour Erwan ! Jeudi trente et un décembre, dernier épisode de l'année. Et pour un jour où tout le monde devrait déjà être au champagne, il s'est passé énormément de choses cette nuit.
+RÉMY : Salut Erwan. Oui, j'ai mis la cravate, comme promis, et j'ai bien fait. Donald Trump réfléchit à de nouvelles frappes sur l'Iran, et le pétrole s'envole. Il a aussi signé une taxe sur le cuivre, et là, c'est carrément l'explosion. Et le bitcoin, lui, a enfin fait sauter son plafond.
+
+VIVIENNE : On commence par lui, justement. Le bitcoin vaut cinquante et un mille dollars ce matin. Ça fait des jours qu'on te parle de la barre des cinquante mille, et cette nuit, elle a cédé.
+RÉMY : Et le plus surprenant, c'est le moment. Hier soir, la Fed a publié un compte rendu très dur sur les taux, on y revient. D'habitude, ça fait plonger le bitcoin. Là, il a pris plus de quatre pour cent en vingt-quatre heures.
+VIVIENNE : Donc il y a autre chose. Et cette autre chose, c'est un accord entre développeurs.
+RÉMY : Oui. Depuis début décembre, tout le secteur a peur que des machines très puissantes finissent par casser les signatures qui protègent les bitcoins. Il y avait deux plans de protection concurrents, et leurs auteurs se disputaient. L'un voulait obliger les nouvelles adresses à utiliser des signatures plus solides, l'autre laissait le choix. Hier, le premier camp a cédé : ce sera au choix.
+VIVIENNE : Et personne ne verra ses bitcoins gelés, c'était la grande crainte.
+RÉMY : Exactement. Attention quand même, ce n'est qu'un brouillon, sans date d'activation, et les auteurs déconseillent eux-mêmes de garder l'ancienne signature toute seule. Mais les marchés préfèrent un compromis imparfait à une guerre de clans.
+VIVIENNE : Il y a aussi un effet mécanique, non ? Beaucoup de gens avaient parié sur la baisse.
+RÉMY : Beaucoup, oui. Quand le prix monte trop, leurs positions sont fermées de force, donc rachetées, et ça pousse encore le prix. D'après Cointelegraph, il y en a eu pour trois cent cinquante millions de dollars. C'est du carburant qui brûle vite. Les ETF, eux, n'ont attiré qu'une cinquantaine de millions hier, c'est correct, sans plus.
+VIVIENNE : Donc la question du jour, c'est de savoir si ça tient une fois le carburant brûlé.
+RÉMY : Voilà. S'il redescend sous quarante-huit mille huit cents dollars, il sort d'une journée normale et le coup de cette nuit est annulé. Vers le haut, la limite est à cinquante-trois mille deux cents. C'est aussi là, à peu de chose près, que passe sa moyenne des cinquante derniers jours, donc ça peut coincer.
+VIVIENNE : Sur Polymarket, on donne maintenant une chance sur quatre qu'il touche cinquante-deux mille cinq cents avant minuit, heure de New York. Hier, presque personne n'y croyait.
+
+VIVIENNE : L'ether profite du même vent. Il est à mille six cent trente-cinq dollars, et cette nuit, il a touché son plus haut depuis début décembre.
+RÉMY : Et lui aussi avance sur la sécurité. Son fondateur, Vitalik Buterin, explique que chacun pourra passer à une signature résistante en une seule transaction, sans changer d'adresse. Pour toi, ce serait presque invisible.
+VIVIENNE : C'est rassurant, mais le même jour, un chercheur de la fondation Ethereum a jeté un petit froid.
+RÉMY : Il affirme qu'une intelligence artificielle l'a aidé à attaquer plus vite des signatures de la même famille que celles des portefeuilles. Personne n'a encore vérifié, et les spécialistes disent que ni le bitcoin ni l'ether ne sont menacés aujourd'hui. Ça explique surtout pourquoi tout le monde se dépêche.
+
+VIVIENNE : On passe à l'Iran, et là, le ton a changé depuis hier. On te disait que Trump réfléchissait à une reprise des combats dans les prochaines semaines. Maintenant, on parle des prochains jours.
+RÉMY : C'est ce qu'écrit le site Axios, et le New York Times confirme qu'il y pense très sérieusement. Hier soir, il a réuni son équipe de sécurité pendant trois heures, dans sa résidence de Floride. Israël a mis son armée en alerte. Mais un responsable américain insiste, aucune décision n'est prise.
+VIVIENNE : Et le but affiché, c'est de ramener Téhéran à la table des négociations.
+RÉMY : Oui, parce que Washington s'agace de deux choses. L'Iran continue d'attaquer des bateaux dans le détroit d'Ormuz, et il ne répond pas aux propositions de discussion. Sauf que même à la Maison Blanche, ils ne sont pas d'accord entre eux sur la méthode.
+VIVIENNE : Résultat, le pétrole a fait demi-tour. Hier, il tombait encore, parce que les réserves américaines avaient gonflé de cinq millions de barils. Et ce matin, il bondit de quatre pour cent.
+RÉMY : Le Brent est à quatre-vingt-trois euros le baril. Et sur l'année entière, il gagne plus de quarante pour cent, c'est son plus gros bond depuis deux mille vingt et un. Il faut garder ça en tête, parce que ça explique presque tout le reste : l'inflation, les taux, et la mauvaise humeur des Bourses.
+VIVIENNE : Et ton plein, Erwan. Hier, Rémy était plutôt optimiste sur le gazole.
+RÉMY : Oui, et je dois me corriger. Les derniers relevés des comparateurs donnent plutôt un euro quatre-vingt-quinze le litre, un peu plus que ce que je te disais. Et si le baril reste là, la baisse que j'espérais pour début janvier va se faire attendre. Si tu as un long trajet ce week-end, au moins, tu sais à quoi t'en tenir.
+
+VIVIENNE : Deuxième décision de Trump dans la nuit, le cuivre. À partir de demain, les États-Unis taxent à quinze pour cent le cuivre raffiné qui entre chez eux. Et ce sera le double en deux mille vingt-huit.
+RÉMY : Et à New York, le prix a pris treize pour cent d'un coup. C'est énorme, pour un métal qui bouge d'habitude d'un ou deux pour cent par jour. La raison, c'est que presque personne ne s'y attendait. Hier encore, le cuivre valait presque le même prix à New York et à Londres. Ça veut dire que le marché avait rangé cette menace au placard.
+VIVIENNE : Explique-moi un truc. La taxe est américaine. Pourquoi est-ce que ça monte aussi à Londres ?
+RÉMY : C'est un peu étrange, oui. Londres a pris jusqu'à neuf pour cent, alors qu'en théorie, le cuivre qui n'ira plus en Amérique devrait rester disponible pour nous. D'autant que les Américains ont fait des réserves, de quoi tenir à peu près un an, d'après le cabinet CRU. Donc la hausse de New York a une logique, la nôtre ressemble plus à un réflexe.
+VIVIENNE : Le premier concerné, c'est le Chili, qui est leur grand fournisseur. Le texte laisse une porte ouverte aux pays qui négocient.
+RÉMY : Et il va sûrement frapper à cette porte. C'est ce qu'il faudra suivre en janvier. Si le Chili obtient une exemption, une bonne partie de cette hausse peut s'évaporer.
+VIVIENNE : En attendant, il y a des gagnants. À Londres, le géant minier Glencore gagne sept pour cent ce matin.
+RÉMY : Et ceux qui paient, ce sont les fabricants de câbles, de voitures, de pompes à chaleur. Le cuivre, il y en a partout dès qu'il y a de l'électricité. Un jour comme aujourd'hui ne change pas ta facture. Mais si ça dure, tu le retrouveras dans le devis de l'électricien.
+
+VIVIENNE : Maintenant, la Fed. Hier, tu disais que la surprise, ce serait de trouver des membres qui hésitent. Alors, ils hésitent ?
+RÉMY : Oui, mais dans l'autre sens ! Presque tous pensent qu'il faudra encore monter les taux. Et deux d'entre eux voyaient même des arguments pour une hausse deux fois plus forte en décembre. On cherchait des prudents, on a trouvé des pressés.
+VIVIENNE : Et sur Polymarket, une nouvelle hausse fin janvier est donnée à près de neuf chances sur dix.
+RÉMY : C'est quasiment acquis pour les parieurs. Ce qui est nouveau, c'est l'argument. Plusieurs membres disent que l'économie supporte des taux plus hauts qu'avant, parce que les entreprises investissent énormément. Autrement dit, la course à l'intelligence artificielle fait aussi monter le prix de ton crédit.
+VIVIENNE : Du coup, le dollar grimpe encore, et l'euro est passé ce matin sous un dollar et six cents.
+RÉMY : Oui, le plancher de l'année a cassé, c'était le signal qu'on t'avait demandé de surveiller. Le marché se prépare bien à de l'argent cher l'an prochain.
+
+VIVIENNE : À Wall Street, forcément, ça n'a pas plu. Troisième baisse de suite pour le S&P cinq cents, avec un peu plus de huit dixièmes, et aucun secteur n'a fini dans le vert.
+RÉMY : Parmi les géants, le plus touché, c'est Nvidia, avec deux et demi pour cent de baisse. La loi qui limite ses ventes de puces à la Chine doit entrer en vigueur dès demain. Et l'histoire d'hier, Oracle qui achèterait des puces conçues par OpenAI, a continué à travailler les esprits. Si ses plus gros clients fabriquent leurs propres puces, Nvidia ne perd pas seulement la Chine.
+VIVIENNE : Avec Pékin, d'ailleurs, ça ne s'arrange pas. Hier, Trump a signé une autre loi, qui interdit les voitures chinoises aux États-Unis jusqu'en deux mille quarante-deux.
+RÉMY : La Chine proteste, elle promet de défendre son industrie, mais toujours sans mesure concrète. Le rendez-vous du dix janvier, sur les terres rares, devient de plus en plus intéressant.
+VIVIENNE : Au milieu de tout ce rouge, un groupe a fait la fête. La cybersécurité.
+RÉMY : Et quelle fête ! Rubrik, qui protège les sauvegardes des entreprises, a bondi de dix pour cent. CrowdStrike a pris plus de trois pour cent, et Palantir, qui travaille beaucoup avec l'armée, a touché un record. Le vol chez Google continue de faire peur, et un distributeur industriel britannique, RS Group, vient d'annoncer qu'il s'est fait pirater aussi.
+VIVIENNE : Sur l'année, le secteur a gagné plus de soixante-dix pour cent. À ce prix-là, on se demande ce qu'il reste à espérer.
+RÉMY : C'est la bonne question. Quand une action a doublé, il ne suffit plus d'avoir de bonnes nouvelles, il en faut de meilleures que prévu. Pour l'instant, les pirates s'en chargent.
+VIVIENNE : Et dans nos marchés porteurs, il y a un nouveau venu parmi les cinq premiers, le matériel médical.
+RÉMY : C'est un secteur calme, qui monte surtout parce que les autres tombent. Mais il a sa vedette du jour, Abbott, avec quatre pour cent de hausse. L'assurance santé publique américaine va payer beaucoup mieux son test de dépistage du cancer du côlon, alors qu'elle avait d'abord parlé de le payer moins.
+VIVIENNE : Pour ce soir, Wall Street fait une séance complète, et les futures sont encore un peu dans le rouge.
+RÉMY : Il y aura très peu de monde, donc méfie-toi des grands gestes. Le S&P a de la place entre sept mille deux cent vingt et sept mille quatre cent quarante points sans que ça veuille dire quoi que ce soit. L'indice joue aussi son mois de décembre, il est pratiquement à zéro.
+
+VIVIENNE : À Paris, la fin d'année est un peu gâchée. Le CAC quarante perd sept dixièmes ce matin, autour de huit mille trois cent quarante-cinq points, et presque toutes ses valeurs reculent.
+RÉMY : C'est l'addition de la nuit : le pétrole, la Fed, les taxes. Rien de dramatique pour autant. Il faudrait passer sous huit mille deux cent soixante-cinq pour que la baisse devienne vraiment inhabituelle, et de l'autre côté, au-dessus de huit mille quatre cent vingt-cinq. Et il n'a que jusqu'à quatorze heures pour le faire. Francfort, de son côté, est déjà en vacances.
+VIVIENNE : Dans le luxe, il y a une vraie nouvelle, et c'est un feuilleton digne d'une série. LVMH et un héritier d'Hermès ont enterré la hache de guerre.
+RÉMY : Il s'appelle Nicolas Puech. Il possédait environ six millions d'actions Hermès, une fortune, et il dit qu'elles ont disparu. Il accusait LVMH et Bernard Arnault d'y être pour quelque chose, et il leur réclamait plus de quatorze milliards d'euros. LVMH a toujours nié.
+VIVIENNE : Et hier soir, après une médiation, les deux camps ont tout arrêté. Mais sans dire à quelles conditions.
+RÉMY : Et l'enquête pénale, elle, continue. Parce que la question de départ n'a toujours pas de réponse : où sont passées ces actions ? Pour LVMH, c'est quand même un gros risque en moins. Ça n'empêche pas le titre de perdre près d'un et demi pour cent ce matin, avec tout le luxe.
+VIVIENNE : Kering baisse d'autant, et les propos de son patron n'ont pas fini de coûter cher.
+RÉMY : Plusieurs banques ont revu leurs ambitions hier. Barclays, par exemple, visait deux cent trente euros pour l'action, et n'en voit plus que cent soixante. Elle en vaut cent quarante-cinq.
+
+VIVIENNE : Comme c'est le dernier jour, on s'offre un petit coup d'œil dans le rétroviseur. Il y a un an, si on t'avait demandé où mettre ton argent, tu aurais sans doute dit l'or, ou le bitcoin.
+RÉMY : Et tu aurais eu tout faux ! L'or perd environ dix-huit pour cent sur l'année, et le bitcoin un peu plus de quarante. Les deux placements censés protéger des crises ont baissé, l'année d'une guerre au Moyen-Orient et du retour de l'inflation. BlackRock le notait déjà début décembre : quand tout tombe, ils tombent aussi.
+VIVIENNE : Pendant ce temps, les actions européennes, que personne ne regarde, ont gagné douze pour cent. C'est mieux que l'Amérique, qui en fait sept.
+RÉMY : Et pour la deuxième année de suite. D'après Reuters, ce n'est arrivé que quatre fois en quarante ans. Seul bémol, la France n'est pas vraiment de la fête. Le CAC finit à peine deux pour cent au-dessus de son point de départ, plombé par le luxe. LVMH a perdu plus de quarante pour cent.
+VIVIENNE : Avec une présidentielle en avril, et un État qui emprunte cher, il faudra peut-être encore un peu de patience.
+
+VIVIENNE : Pour la suite, trois choses à suivre. L'Iran d'abord, parce que les marchés sont fermés demain, et qu'une décision peut tomber pendant le long week-end.
+RÉMY : Le bitcoin, lui, ne ferme jamais. C'est donc lui qui réagira le premier, et on verra vite si les cinquante mille sont devenus un sol. Et vendredi prochain, le huit janvier, les chiffres de l'emploi américain diront si la Fed a raison d'être aussi pressée.
+VIVIENNE : Merci Rémy, et merci à toi, Erwan, de nous avoir écoutés cette année. Passe un très bon réveillon, et si tu as bu, laisse la voiture au garage. Tu nous écouteras à pied.
+RÉMY : On ne le prendra pas mal. Bonne fin d'année Erwan, et à demain, donc à l'année prochaine !
