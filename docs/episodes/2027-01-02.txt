@@ -1,0 +1,55 @@
+VIVIENNE : Bonjour Erwan. Samedi deux janvier, et on va aller droit au but, parce que la nuit a tout changé. Les États-Unis et Israël ont recommencé à bombarder l'Iran, et l'Iran a riposté dans toute la région.
+RÉMY : Bonjour Erwan. Les Bourses sont fermées jusqu'à lundi, donc le seul grand marché qui a pu réagir, c'est le bitcoin, et il a lâché. On te raconte aussi la menace qui pèse sur les pétroliers dès cet après-midi, et un groupe du CAC quarante qui s'est fait attaquer, lui, par des pirates informatiques.
+
+VIVIENNE : Le bitcoin d'abord. Il vaut un peu moins de quarante-six mille huit cents dollars ce matin. C'est cinq pour cent de perdus en vingt-quatre heures.
+RÉMY : Et il est sorti de ce qu'on appelait hier une journée banale, par le bas. Ça s'est joué très vite, cette nuit, quand Donald Trump a annoncé les frappes. Le bitcoin a perdu d'un coup plus de deux mille cinq cents dollars. Depuis, il a essayé de remonter, et il est retombé.
+VIVIENNE : Hier, on te disait que si Trump changeait d'avis, ça se verrait d'abord là. On aurait préféré avoir tort.
+RÉMY : Oui. Et il y a une raison toute simple. Quand quelqu'un prend peur en plein jour férié, il ne peut vendre ni ses actions, ni son pétrole. Il vend ce qui est ouvert. Et comme beaucoup avaient emprunté pour parier sur la hausse, leurs positions ont sauté en chaîne, pour plus de trois cents millions de dollars en quatre heures, d'après ChainCatcher.
+VIVIENNE : C'est exactement l'inverse de mercredi soir, en fait. Là, c'étaient ceux qui pariaient sur la baisse qui s'étaient fait piéger.
+RÉMY : Tu as tout compris. En trois jours, les deux camps se sont fait nettoyer. Le bon côté, c'est qu'il reste moins de paris fragiles. Le mauvais, c'est que ça ne fait pas revenir les acheteurs pour autant.
+VIVIENNE : Et justement, les gros acheteurs, on vient d'avoir leur bulletin de l'année. Pour la première fois depuis leur création, les ETF bitcoin américains ont vu sortir plus d'argent qu'il n'en est entré sur un an. La différence dépasse sept milliards de dollars.
+RÉMY : Et l'essentiel est parti en novembre, d'un seul coup. Avant ça, l'année était à peu près à l'équilibre. Ce qui veut dire que le bitcoin aborde cette crise sans son principal soutien des deux dernières années. Lundi après-midi, quand ces fonds rouvriront, leur réaction comptera plus que tout ce qui se passe ce week-end.
+VIVIENNE : D'ici là, qu'est-ce qui serait encore normal ?
+RÉMY : Avec la nervosité actuelle, il peut se promener entre quarante-quatre mille cinq cents et quarante-neuf mille dollars sans que ça nous apprenne grand-chose. Le haut, c'est à peu près son prix d'avant les frappes. S'il y retourne, c'est que le marché croit à un épisode court. Sous le bas, il dirait qu'il s'installe dans une vraie guerre.
+VIVIENNE : Les parieurs de Polymarket, eux, ne croient pas au retour rapide. Le voir au-dessus de quarante-huit mille ce soir, hier, c'était largement le scénario favori. Ce matin, on lui donne une chance sur vingt.
+
+VIVIENNE : L'ether a suivi, sans se distinguer cette fois. Il est à un peu plus de mille cinq cents dollars, et il a perdu la marche des mille six cents à laquelle il s'accrochait.
+RÉMY : Il a eu droit en plus à son premier piratage de l'année, dès le jour de l'an. Ça touche Relay, un service qui sert à déplacer ses cryptos d'un réseau à l'autre. Environ onze millions de dollars seraient partis, d'après l'enquêteur ZachXBT. Relay a tout mis en pause, et assure que l'argent des utilisateurs n'est pas menacé.
+VIVIENNE : Si tu avais un transfert en cours par là, il faut attendre. Ils disent avoir trouvé la faille, mais ils ne donnent pas de date de reprise.
+
+VIVIENNE : Alors, l'Iran. Remettons les choses dans l'ordre, parce que jeudi soir, Trump disait encore qu'il n'y avait rien d'imminent.
+RÉMY : Et vingt-quatre heures plus tard, les bombes tombaient. C'est la reprise de la guerre, après plusieurs mois d'accalmie. L'une des frappes visait le guide suprême, Mojtaba Khamenei, à Machhad, dans le nord-est. L'armée israélienne l'a confirmé ce matin. On ne sait pas s'il est vivant. Trump, lui, a dit au New York Times qu'il y avait de bonnes chances qu'il soit mort, mais rien ne le prouve.
+VIVIENNE : Les médias officiels iraniens parlent déjà d'une vingtaine de morts au moins. Et Téhéran a répondu en tirant sur Israël, mais aussi sur les Émirats, le Koweït, le Qatar et l'Arabie saoudite. À Riyad, l'ambassade américaine a été touchée par des drones.
+RÉMY : Et c'est là que l'économie entre en jeu, parce que ce sont les voisins qui produisent le pétrole. Les Gardiens de la révolution ont lancé un ultimatum. À partir de quatorze heures trente, heure de Paris, tout pétrolier qui vient charger dans le Golfe devient une cible.
+VIVIENNE : C'est plus large que ce qu'on connaissait, non ? Jusqu'ici, le problème, c'était de traverser le détroit d'Ormuz.
+RÉMY : Oui, c'est ça, la nouveauté. Certains pays avaient trouvé des parades, avec des ports et des oléoducs qui évitent le détroit. Là, l'Iran menace aussi les terminaux de la mer d'Oman, donc une partie de ces portes de sortie. Maintenant, menacer et faire, ce n'est pas pareil. Ce matin, aucune attaque contre une installation pétrolière du Golfe n'était confirmée.
+VIVIENNE : Et Trump a prévenu que si l'Iran s'en prenait à l'énergie de ses voisins, il détruirait la sienne.
+RÉMY : Voilà, chacun tient le pétrole de l'autre en otage. C'est ce qui peut éviter le pire, et c'est aussi ce qui peut le déclencher.
+VIVIENNE : On a quand même une première idée du prix. Le vrai marché est fermé, mais sur Hyperliquid, une plateforme crypto, on peut parier sur le Brent jour et nuit.
+RÉMY : Et cette nuit, il y tournait autour de quatre-vingt-quinze dollars, à peu près cinq de plus que jeudi soir. Ça fait près de quatre-vingt-dix euros le baril. Prends-le comme un thermomètre, pas comme un vrai prix, parce qu'il y a peu de monde dessus. Mais ça dit une chose, c'est une grosse inquiétude, pas encore la panique. Au pire de la guerre, l'an dernier, le baril était monté à cent vingt-six.
+VIVIENNE : Pour ta voiture, rien n'a bougé ce matin à la pompe. Les stations suivent avec quelques jours de retard, donc si le baril ouvre en forte hausse, c'est plutôt la semaine prochaine que tu le verras.
+RÉMY : Et il y a le gaz, dont on parle moins. Le Qatar en est un très gros vendeur, et il a été visé cette nuit. Je n'ai rien vu qui dise que ses usines sont touchées. Mais le gaz européen avait déjà pris quatre pour cent jeudi, avant tout ça. En plein hiver, c'est à surveiller autant que le pétrole.
+VIVIENNE : Et si tu connais quelqu'un qui doit voyager par là, qu'il vérifie son vol. British Airways a tout annulé aujourd'hui vers Dubaï, Doha, Tel-Aviv et Amman, et l'Irak a fermé son ciel.
+RÉMY : Reste la diplomatie, et elle est mal partie. Demain, Téhéran devait recevoir ses voisins pour relancer la discussion. L'Arabie saoudite et le Qatar étaient invités, et ils viennent de recevoir des missiles. Je n'ai pas vu d'annulation officielle, mais Trump dit qu'il ne cherche plus à négocier, et que les frappes vont durer plusieurs jours.
+
+VIVIENNE : Pour les Bourses, du coup, tout se joue lundi. Et Paris va devoir avaler deux mauvaises nouvelles d'un coup, la fin d'année ratée de Wall Street, et maintenant la guerre.
+RÉMY : Le premier signal, tu l'auras dans la nuit de dimanche à lundi, à minuit, quand le pétrole et les contrats à terme américains rouvriront. Sur Hyperliquid, toujours, le S&P cinq cents ne perdait qu'un petit pour cent. C'est une secousse, pas un krach.
+VIVIENNE : Et toutes les entreprises ne sont pas dans le même bateau.
+RÉMY : Non. Jeudi, quand le pétrole montait déjà, Chevron et Exxon ont été les deux plus fortes hausses parmi les géants américains. À Paris, l'équivalent, c'est TotalEnergies. Mais attention, il produit aussi dans le Golfe, donc si les bateaux restent à quai, ça le gêne. L'autre nom à suivre, c'est Thales. Il a déjà pris vingt pour cent en un mois, avec tout le secteur de la défense.
+VIVIENNE : Et en face, il y a les compagnies aériennes, qui souffraient déjà du prix du kérosène. Maintenant, elles perdent aussi des lignes.
+RÉMY : Il y a enfin l'or, et là, j'ai remarqué un détail. Jeudi, les taux américains ont bondi, et normalement, ça le fait baisser. Il a pris presque deux pour cent quand même. Des gens se couvraient déjà contre ce qui vient d'arriver. Lundi, on verra s'il joue enfin son rôle d'abri, parce que l'an dernier, il l'a très mal joué.
+
+VIVIENNE : À Paris, il y a aussi un souci qui n'a rien à voir avec l'Iran. Michelin a reconnu hier qu'il était victime d'un incident de cybersécurité.
+RÉMY : Le groupe a coupé une partie de ses systèmes pour éviter que ça se propage, et il prévient que certains services peuvent être perturbés. Il l'aurait repéré dès le week-end dernier, d'après l'AFP. En revanche, il ne dit ni qui a fait le coup, ni si des données ont été volées.
+VIVIENNE : Et l'action, elle, n'a pas pu réagir, puisque l'annonce est tombée un jour férié.
+RÉMY : Exactement, donc ce sera lundi aussi. Ce qui compte, c'est de savoir si les usines tournent. Des bureaux bloqués quelques jours, ça se rattrape. Des lignes de production arrêtées, ça coûte tout de suite très cher.
+
+VIVIENNE : On finit par une bataille plus pacifique, celle de la voiture électrique. Tesla devrait donner ses ventes cet après-midi, mais son grand rival chinois, BYD, a déjà rendu sa copie.
+RÉMY : Et elle est étonnante. BYD a vendu quatre millions six cent mille voitures, électriques et hybrides, soit quasiment autant que l'année d'avant. Derrière ce calme, tout a changé. Il recule chez lui, en Chine, et il a bondi de plus de soixante-quinze pour cent à l'étranger.
+VIVIENNE : Donc les voitures qu'il ne vend plus là-bas, il vient nous les vendre ici.
+RÉMY : En partie, oui. L'Amérique a verrouillé sa porte cette semaine, donc il lui reste l'Europe, l'Amérique latine et l'Asie. Pour toi, ça peut vouloir dire des électriques moins chères. Pour Renault et Stellantis, c'est un concurrent de plus en plus pressé. Et même si Tesla bat son record aujourd'hui, BYD gardera sa couronne dans le tout électrique.
+
+VIVIENNE : Pour la suite, deux heures à retenir aujourd'hui. Quatorze heures trente, quand l'interdiction iranienne démarre pour les pétroliers. Et quinze heures, la conférence de presse de Donald Trump.
+RÉMY : Si un seul pétrolier est touché après ça, le prix de lundi n'aura plus rien à voir avec celui de cette nuit. Et garde mercredi dans un coin de ta tête, avec l'inflation de la zone euro. Si l'énergie repart, la Banque centrale européenne aura du mal à nous laisser souffler sur les taux.
+VIVIENNE : Merci Rémy. Erwan, prends soin de toi, et roule tranquille.
+RÉMY : On se retrouve demain, en espérant avoir des nouvelles plus calmes à te raconter. À demain !
